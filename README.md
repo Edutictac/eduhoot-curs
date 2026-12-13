@@ -2,7 +2,7 @@
 
 Curs obert, en línia i al teu ritme, per a aprendre a usar EduHoot a classe. Bilingüe (valencià / castellà), amb vídeos en valencià i veu sintètica. No té inscripció, comptes, tasques puntuades ni seguiment: cada mòdul té apunts, vídeos, una pràctica i un qüestionari d'autoavaluació en EduHoot, en el mode individual.
 
-**Estat (13-12-2026):** esborrany dels mòduls en valencià i en castellà, i dels guions. Falten les captures, els vídeos, els qüestionaris d'autoavaluació i la pàgina web.
+**Estat (13-12-2026):** esborrany dels mòduls en valencià i en castellà, i dels guions. Fetes 36 de les 39 captures (`imatges/`). Falten tres captures (Copilot i Aules), els vídeos, els qüestionaris d'autoavaluació i la pàgina web.
 
 | Mòdul | Contingut | Temps orientatiu | Vídeos |
 |---|---|---|---|
@@ -21,7 +21,8 @@ Total: unes 10 hores.
 - `estudi-eduhoot.md`: estudi funcional d'EduHoot 2.1 i 2.2 (base del curs). Rutes, selectors i dubtes per comprovar.
 - `contenido/mN.va.md` i `contenido/mN.es.md`: text de cada mòdul en valencià i en castellà. Les captures són en valencià; el text en castellà usa els literals de la interfície en castellà.
 - `guions-video-va/`: guions dels vídeos. El `.md` porta les indicacions de gravació (`[MOSTRAR]`, `NO LLEGIR`); el `.txt` serà el text per a la veu.
-- `captures.md`: llista de captures que cal fer, amb el nom del fitxer i què s'ha de marcar.
+- `captures.md`: llista de captures, amb el nom del fitxer i què s'ha de marcar.
+- `imatges/`: captures dels mòduls (PNG comprimides amb pngquant).
 
 ## Decisions
 
@@ -34,10 +35,10 @@ Total: unes 10 hores.
 ## Pendent
 
 1. Revisió dels textos en valencià.
-3. Crear a Stage els qüestionaris de demostració (vegeu `captures.md`) i fer les captures.
-4. Gravar els 11 vídeos i publicar-los a PeerTube (no llistats fins que el curs s'obri).
-5. Crear els qüestionaris d'autoavaluació a producció.
-6. Generador de la web (`build.py` → HTML estàtic amb selector VA/ES) i configuració del nginx per a `/curs/`.
+2. Les tres captures que falten: `m3-copilot-csv` (Copilot amb compte educatiu) i `m5-aules-importa-xml` i `m5-aules-scorm` (curs de proves d'Aules).
+3. Gravar els 11 vídeos i publicar-los a PeerTube (no llistats fins que el curs s'obri).
+4. Crear els qüestionaris d'autoavaluació a producció.
+5. Generador de la web (`build.py` → HTML estàtic amb selector VA/ES) i configuració del nginx per a `/curs/`.
 
 ## Vídeos
 
