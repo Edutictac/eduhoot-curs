@@ -2,7 +2,7 @@
 
 Curs obert, en línia i al teu ritme, per a aprendre a usar EduHoot a classe. Bilingüe (valencià / castellà), amb vídeos en valencià i veu sintètica. No té inscripció, comptes, tasques puntuades ni seguiment: cada mòdul té apunts, vídeos, una pràctica i un qüestionari d'autoavaluació en EduHoot, en el mode individual.
 
-**Estat (13-12-2026):** esborrany dels mòduls en valencià i dels guions. Falten la versió en castellà, les captures, els vídeos, els qüestionaris d'autoavaluació i la pàgina web.
+**Estat (13-12-2026):** esborrany dels mòduls en valencià i en castellà, i dels guions. Falten les captures, els vídeos, els qüestionaris d'autoavaluació i la pàgina web.
 
 | Mòdul | Contingut | Temps orientatiu | Vídeos |
 |---|---|---|---|
@@ -19,7 +19,7 @@ Total: unes 10 hores.
 ## Fitxers
 
 - `estudi-eduhoot.md`: estudi funcional d'EduHoot 2.1 i 2.2 (base del curs). Rutes, selectors i dubtes per comprovar.
-- `contenido/mN.va.md`: text de cada mòdul en valencià. Pendent: `mN.es.md`.
+- `contenido/mN.va.md` i `contenido/mN.es.md`: text de cada mòdul en valencià i en castellà. Les captures són en valencià; el text en castellà usa els literals de la interfície en castellà.
 - `guions-video-va/`: guions dels vídeos. El `.md` porta les indicacions de gravació (`[MOSTRAR]`, `NO LLEGIR`); el `.txt` serà el text per a la veu.
 - `captures.md`: llista de captures que cal fer, amb el nom del fitxer i què s'ha de marcar.
 
@@ -29,12 +29,11 @@ Total: unes 10 hores.
 - **Publicació:** `eduhoot.edutictac.es/curs/`, pàgines estàtiques servides pel nginx. Les fonts passaran al repo d'EduHoot quan es munte la web.
 - **Autoavaluació:** un qüestionari públic d'EduHoot per mòdul, en el mode individual (`/solo/?id=`), creat a producció quan s'hi publique la 2.2.0.
 - **Errors trobats en l'estudi:** issue https://github.com/Edutictac/EduHoot/issues/40. Convé tancar els punts 1 (valencià en el generador IA), 2 (QR extern) i 5 (textos `va`) abans de gravar.
-- **Llicència del curs:** CC BY-SA 4.0 (proposta, per confirmar).
+- **Llicència del curs:** CC BY-SA 4.0 (decidit el 13-12-2026). Vegeu `LICENSE`.
 
 ## Pendent
 
 1. Revisió dels textos en valencià.
-2. Versió en castellà (`mN.es.md`).
 3. Crear a Stage els qüestionaris de demostració (vegeu `captures.md`) i fer les captures.
 4. Gravar els 11 vídeos i publicar-los a PeerTube (no llistats fins que el curs s'obri).
 5. Crear els qüestionaris d'autoavaluació a producció.
@@ -57,3 +56,7 @@ Total: unes 10 hores.
 | 6.1 · Bones preguntes i inclusió | M6 | `guio-6-1-bones-preguntes-i-inclusio.md` | 4–5 min | Diapositives + plans |
 
 Com en el curs d'IA, els vídeos no porten cap número dins: la numeració només apareix en les pàgines del curs.
+
+## Llicència
+
+El contingut del curs (textos, guions, captures i vídeos) es publica amb la llicència [Creative Commons Reconeixement-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.ca). EduHoot és programari lliure amb llicència AGPL-3.0.
