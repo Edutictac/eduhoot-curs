@@ -2,7 +2,7 @@
 
 Totes de Stage (2.2.0) amb un compte docent de demostració, finestra de 1280×800, interfície en valencià (`?lang=va`), bàner de Stage amagat (F9). Requadre roig en el que diu el text alternatiu que està «marcat». Enllaç i QR de la sala tapats amb `eduhoot.edutictac.es`. Noms d'alumnat fictius. Captures d'Aules en un curs de proves, i de Copilot amb el compte i l'historial difuminats.
 
-**Estat (13-12-2026):** fetes totes menys `m3-copilot-csv`, `m5-aules-importa-xml` i `m5-aules-scorm`. Els noms aleatoris de l'alumnat són els que posa EduHoot. En `m4-nou-deure`, la data es mostra en format local (el navegador de captura la donava en format anglés). En `m1-informe-csv`, el CSV real de la partida es mostra en una graella de full de càlcul amb les columnes A–D amagades.
+**Estat (13-12-2026):** fetes totes menys `m3-copilot-csv`. Les d'Aules, en el curs de proves amb activitats ocultes que es van esborrar després (el curs va quedar igual que abans). Els noms aleatoris de l'alumnat són els que posa EduHoot. En `m4-nou-deure`, la data es mostra en format local (el navegador de captura la donava en format anglés). En `m1-informe-csv`, el CSV real de la partida es mostra en una graella de full de càlcul amb les columnes A–D amagades.
 
 **Qüestionari de demostració (creat a Stage el 13-12-2026):** «Els animals vertebrats · 3r de Primària», amb etiquetes `primaria` i `ciencies-naturals`, que tinga preguntes de quiz, resposta múltiple, cert/fals, resposta curta, numèrica, enquesta, correspondència i ordenació, i almenys una imatge de Wikimedia Commons.
 
@@ -51,8 +51,8 @@ Totes de Stage (2.2.0) amb un compte docent de demostració, finestra de 1280×8
 ## Comprovacions a mà abans de donar el text per bo
 
 1. Codi de recuperació dels deures: permet continuar en un altre dispositiu i fer un altre intent (M4).
-2. Exportació XML de Moodle: què passa amb les preguntes d'ordenació en importar-les a Aules (M5).
-3. Paquet SCORM: es carrega dins d'Aules, la nota arriba al qualificador i els canvis del qüestionari s'hi veuen (M5). Comprovar també amb el paquet generat a Stage.
+2. ~~Exportació XML de Moodle: què passa amb les preguntes d'ordenació en importar-les a Aules (M5).~~ Comprovat el 13-12-2026: s'importen les 9 preguntes, també l'ordenació. Però l'enquesta arriba com a opció múltiple amb «Molt» marcada com a correcta, i Aules avisa que la de cert/fals no indica la resposta (EduHoot escriu «Vertader»/«Fals» en lloc de `true`/`false`) i l'importa com a «Vertader».
+3. Paquet SCORM: es carrega dins d'Aules (comprovat el 13-12-2026 amb el paquet de Stage, en mode d'exploració). Falta comprovar amb el rol d'estudiant que la nota arriba al qualificador.
 4. «Al seu ritme» amb compte: tancar la finestra i recuperar la partida des de «Partides» (M4).
 5. Quin missatge rep l'alumnat en la resposta parcial: «Parcialment correcte» (M1).
 6. Si el generador IA ja té «Valencià» (issue #40): si la té, canviar el M3 i el guió 3.1.
