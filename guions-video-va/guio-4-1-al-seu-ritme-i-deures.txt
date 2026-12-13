@@ -1,0 +1,21 @@
+En una partida en directe, tothom respon la mateixa pregunta alhora. Però no tot l'alumnat necessita el mateix temps. Per a això hi ha el mode Al seu ritme.
+
+L'alumnat entra igual, amb el PIN. Però quan iniciem la partida, cada alumne avança sol, amb el botó Pregunta següent.
+
+En la nostra pantalla veiem per quina pregunta va cadascú. Per defecte, sense puntuacions, perquè no es convertisca en una carrera. I així podem acostar-nos a qui va més lent o s'ha encallat.
+
+Un avantatge més: si hem entrat amb el compte, podem tancar esta finestra i la partida continua. La recuperem després des de Partides. Quan vulguem acabar, premem Acabar partida i descarreguem l'informe.
+
+I si volem que el facen a casa? Per a això, els deures. En la biblioteca, premem el botó de deures del qüestionari.
+
+Posem un títol, la data límit i quants intents tindrà cada alumne. Dos intents, per exemple.
+
+Si és un repàs, convé marcar Mostrar la resposta correcta: l'alumnat aprén de l'error en el mateix moment. I amb Barrejar les respostes, cada intent és un poc diferent.
+
+Premem Crear deure. EduHoot ens dona un enllaç, que copiem i publiquem en Aules o on solem compartir les tasques.
+
+L'alumne obri l'enllaç i escriu el seu nom. En començar, rep un codi de recuperació. Si tanca el navegador o canvia de dispositiu, amb este codi pot continuar o fer el segon intent.
+
+Quan l'alumnat l'ha fet, en la secció Deures veiem l'estat de cada deure i els resultats: per alumne, per pregunta, i tots els intents. També els podem descarregar.
+
+Un detall: el deure fa una còpia de les preguntes. Si després editem el qüestionari, el deure no canvia.

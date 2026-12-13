@@ -1,0 +1,25 @@
+Quan una partida acaba, les respostes de l'alumnat continuen sent útils. Si hem entrat amb el compte, les trobem en Partides.
+
+Cada targeta és una partida. Amb Resultats veiem el detall per alumne i per pregunta, i el podem descarregar. EduHoot les guarda noranta dies, però quan ja no les necessitem, convé esborrar-les.
+
+Més que la classificació, mirem quines preguntes ha fallat més gent, i quina resposta incorrecta s'ha triat més. Eixa és la idea que cal tornar a treballar.
+
+Un qüestionari d'EduHoot també es pot portar a altres llocs. El botó d'exportar té cinc grups d'opcions: CSV i Moodle, PDF, Word, LibreOffice i SCORM.
+
+Per a portar les preguntes al banc d'Aules, triem Exportar XML de Moodle.
+
+En Aules, obrim el banc de preguntes, triem Importa, el format XML de Moodle, i pugem el fitxer.
+
+Les preguntes ja són en Aules, i les podem usar en qualsevol qüestionari, amb les opcions d'Aules.
+
+L'altra opció és el paquet SCORM. L'alumnat juga dins d'Aules en el mode individual, i la nota passa al qualificador. El qüestionari ha de ser públic o per enllaç.
+
+En Aules afegim una activitat Paquet SCORM i hi pugem el fitxer.
+
+I si a l'aula no hi ha dispositius per a l'alumnat? Tenim el mode paper. Primer, la plantilla. Triem Plantilla de paper.
+
+Triem l'ordre del qüestionari, perquè coincidisca amb la projecció, i el marcatge: per exemple, per formes. Generem el PDF i l'imprimim.
+
+Després, en la sala, triem el mode Només projecció. No hi ha PIN: projectem les preguntes i l'alumnat respon en el paper. O alçant una targeta amb la forma de la resposta.
+
+Del mateix desplegable podem traure també un PDF sense respostes per a una prova escrita, o un document de Word o de LibreOffice per a editar-lo.

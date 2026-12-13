@@ -1,0 +1,15 @@
+Si ja tens preguntes en Aules o en un full de càlcul, no cal tornar-les a escriure: les pots importar.
+
+EduHoot accepta tres formats de fitxer. GIFT i XML de Moodle, que són els que exporta el banc de preguntes d'Aules. I CSV, una taula que podem fer amb un full de càlcul.
+
+En Aules, el banc de preguntes té l'opció Exporta. Triem el format GIFT i descarreguem el fitxer.
+
+En EduHoot, triem el fitxer, li posem un nom i premem Pujar fitxer.
+
+En uns segons, el qüestionari ja està en la biblioteca. Podem jugar-lo o editar-lo. Convé revisar-lo sempre: alguns tipus de pregunta de Moodle no existixen en EduHoot.
+
+El CSV és el mateix format que genera la IA. Cada fila és una pregunta, amb les columnes separades per punt i coma: el tipus, l'enunciat, les respostes, el temps i el número de la correcta.
+
+El pugem igual que el GIFT.
+
+Per últim, Kahoot. Si tens qüestionaris propis en Kahoot i són públics, pots enganxar-ne l'enllaç ací i importar-los. Està pensat per als teus propis Kahoots: respecta l'autoria dels qüestionaris d'altres persones.

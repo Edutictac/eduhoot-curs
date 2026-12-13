@@ -1,0 +1,23 @@
+EduHoot té huit tipus de pregunta. Triar bé el tipus fa que la pregunta comprove el que volem comprovar.
+
+El més conegut és el de resposta única, que en EduHoot es diu Quiz. La resposta múltiple permet que n'hi haja diverses. Si l'alumnat només en marca algunes, té punts parcials. I el cert o fals té només dues opcions.
+
+En la resposta curta, l'alumnat escriu. Podem acceptar diverses formes, separades per una barra vertical: per exemple, mamífer i mamífers.
+
+En la numèrica, escriu un número, i podem acceptar un marge. Quantes potes té una aranya? Huit, sense marge.
+
+L'enquesta no té resposta correcta i no puntua. Va molt bé per a començar: què en sabeu, d'este tema?
+
+Ara, dos tipus que fan pensar més. En la correspondència, l'alumnat ha d'unir els elements de dues columnes. Unim cada animal amb el seu grup: dofí, mamífer; àguila, au; serp, rèptil. I podem afegir un element impostor, sense parella, perquè no es puga resoldre per descart.
+
+En l'ordenació, cal posar els elements en ordre. El cicle de la granota: ou, cullerot, granota jove, granota adulta. Els escrivim en l'ordre correcte, i EduHoot els barreja en la partida.
+
+Estes dues preguntes necessiten més temps per a llegir i moure els elements. EduHoot ja n'afig automàticament, i ho podem ajustar en la sala.
+
+Per a afegir una imatge, enganxem la seua adreça web. EduHoot no guarda la imatge: la mostra des d'on està. Per això convé usar llocs estables i imatges amb llicència lliure, com Wikimedia Commons.
+
+En el camp de vídeo, podem posar un enllaç de YouTube. En la partida, el vídeo es reprodueix i, després, l'alumnat respon.
+
+Abans d'usar-lo a classe, el provem en un mòbil. Així veiem com queda cada tipus en una pantalla menuda.
+
+Guardem. El qüestionari ja té preguntes de sis tipus diferents.

@@ -1,0 +1,29 @@
+En este vídeo llançarem una partida amb un qüestionari que ja està fet. No cal compte ni preparar res.
+
+Obrim eduhoot punt edutictac punt es i entrem en la Biblioteca.
+
+Baixem fins al catàleg de qüestionaris. Podem buscar per paraules, ordenar, o prémer una etiqueta per a filtrar. Triem primària.
+
+Abans de jugar-lo, mirem les preguntes amb el botó de l'ull. És un qüestionari d'una altra persona, i hem de comprovar que és adequat per al nostre grup.
+
+Ara premem el botó de jugar. S'obri la sala, la pantalla que projectarem mentre l'alumnat entra.
+
+A dalt tenim el PIN, un número de cinc xifres, l'enllaç directe i un codi QR. L'alumnat pot usar qualsevol de les tres coses per a entrar.
+
+Davall, les opcions, en quatre blocs. Cada opció té un interrogant que explica què fa.
+
+En Mostrar a l'alumnat decidim si les preguntes es veuen també en el dispositiu de l'alumnat. Si desmarquem Mostra les preguntes, només veuran colors i formes, i hauran de mirar la pantalla de la classe.
+
+En Puntuació, podem llevar el rànquing si volem un repàs sense competició.
+
+En Preguntes, podem barrejar l'ordre o posar el mateix temps a totes.
+
+I en Ritme hi ha tres opcions importants. La primera, el nom de l'alumnat. Si triem Aleatori, EduHoot posa un nom a cada alumne i ningú no ha d'escriure el seu. Cal decidir-ho abans que entre el primer alumne, perquè després es bloqueja.
+
+La segona, el mode de partida: en directe, al seu ritme o només projecció. Ara deixem En directe. Els altres dos els veurem més avant.
+
+I la tercera, l'avanç automàtic. En manual, som nosaltres qui passem cada pregunta, i això ens deixa temps per a comentar els resultats.
+
+Un avís important. Mentre dura una partida en directe, no hem de tancar esta finestra: és la que manté viva la partida.
+
+Ja tenim la sala preparada. En el vídeo següent, l'alumnat entra i juguem la partida.

@@ -1,0 +1,31 @@
+Tenim la sala oberta. Ara entrem com ho faria l'alumnat, des d'un mòbil.
+
+L'alumne obri eduhoot punt edutictac punt es, prem Jugar ara i escriu el PIN. També podria escanejar el codi QR.
+
+Com que hem triat noms aleatoris, el nom ja ve posat. Només ha de triar una icona i prémer Entrar.
+
+A la sala apareixen els noms a mesura que entren. Si algú posara un nom inadequat, el podríem expulsar.
+
+Quan tothom ha entrat, premem Inicia partida.
+
+Després d'un compte enrere, apareix la pregunta. En la pantalla de la classe veiem l'enunciat i les quatre respostes, cada una amb un color i una forma. En el mòbil, l'alumnat veu els mateixos colors i formes.
+
+Mentre responen, veiem quants han respost i el temps que queda. Podem posar en pausa el temps, afegir quinze segons o saltar la pregunta.
+
+L'alumne respon, i el mòbil li diu si ha encertat.
+
+Quan s'acaba el temps, apareix la gràfica amb el percentatge de cada resposta, i la correcta marcada. Este és el moment més valuós de la partida. Si molts han triat la mateixa resposta incorrecta, convé parar i preguntar per què semblava correcta.
+
+Després, el rànquing. Premem Següent pregunta quan vulguem continuar.
+
+En esta pregunta, l'alumne té un dubte i alça la mà. A la pantalla del docent apareix una mà al costat del seu nom.
+
+I en esta altra s'equivoca. Fixa't que el missatge li diu que no és correcte.
+
+En acabar l'última pregunta, apareix el podi. L'alumnat veu una animació segons la posició.
+
+I ara, el més important per al docent: Descarregar informe. És un fitxer CSV que s'obri amb qualsevol full de càlcul.
+
+Té un resum per alumne, amb els encerts i els errors, i el detall de cada pregunta: què ha respost cada alumne i quant ha tardat. L'informe només es conserva unes hores, així que convé descarregar-lo en acabar.
+
+Ja has jugat la primera partida. Ara et toca a tu: en la pràctica del mòdul ho faràs amb dos dispositius.

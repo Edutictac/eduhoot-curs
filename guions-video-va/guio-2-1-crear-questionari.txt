@@ -1,0 +1,29 @@
+Per a guardar els teus qüestionaris i editar-los quan vulgues, cal entrar amb el compte d'EduTicTac. Ho fem amb el botó Entrar, a dalt a la dreta.
+
+S'obri la pantalla d'EduTicTac. Escrivim l'usuari i la contrasenya, i continuem. És el mateix accés que el de la resta d'aplicacions d'EduTicTac.
+
+Ja hem entrat. A dalt apareixen el nostre nom i el rol de professorat, i tres seccions noves: Partides, Deures i Preferències.
+
+Per a crear un qüestionari nou, premem Crear.
+
+Primer, les dades del qüestionari. Un títol descriptiu, que ens permeta trobar-lo després: Els animals vertebrats, tercer de Primària.
+
+Les etiquetes són obligatòries. En lloc d'escriure-les, triem les que ja existixen: primària, ciències naturals. Així evitem crear variants de la mateixa etiqueta.
+
+La visibilitat decidix qui el veu. Amb Només jo, només el veiem nosaltres. Amb Per enllaç, no ix en el catàleg, però el pot jugar qui tinga l'enllaç. I amb Públic, apareix en el catàleg per a tots els docents. Mentre el preparem, el deixem en Només jo.
+
+Si algun dia el fem públic, convé omplir les dades opcionals: l'idioma, la llicència i una descripció breu.
+
+Ara, les preguntes. Escrivim l'enunciat: Quin d'estos animals és un mamífer?
+
+Escrivim les quatre respostes: dofí, tauró, pingüí i tortuga marina. Tots viuen en l'aigua, i això obliga a pensar. Marquem la correcta, el dofí, dins de la mateixa resposta.
+
+El temps, per defecte, és de vint segons. Per a esta pregunta, n'hi ha prou.
+
+Afegim una segona pregunta, de cert o fals: Les aus tenen plomes.
+
+Abans de guardar, el provem. Jugar sense guardar l'obri directament per a jugar-lo, i podem comprovar com es veu en un mòbil.
+
+Quan estiga bé, premem Guardar quiz. Si faltara alguna cosa, un avís ens diria què.
+
+Ja el tenim en la biblioteca, amb la seua fila de botons: jugar, mode individual, targetes, multijugador, deures, exportar, editar, copiar i esborrar. Els anirem veient al llarg del curs.

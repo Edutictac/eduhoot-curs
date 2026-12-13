@@ -1,0 +1,29 @@
+EduHoot té un generador que ens ajuda a preparar un qüestionari amb IA. No és una IA dins d'EduHoot: prepara les instruccions perquè les copiem en la IA que usem habitualment. En este vídeo, Copilot amb el compte educatiu.
+
+Treballem en la vista Assistent, que té tres passos: descriure, copiar el prompt, i enganxar el resultat.
+
+Primer pas. El nom del qüestionari i el nivell, que són obligatoris. Com més concrets, millor: tercer de Primària.
+
+El tema, també concret. No n'hi ha prou amb escriure animals; millor animals vertebrats, els cinc grups, les seues característiques i exemples.
+
+Atenció a l'idioma. Per defecte, ix espanyol. Per al valencià, triem Un altre i l'escrivim.
+
+Huit preguntes són suficients: després les haurem de revisar una a una. Afegim un tipus de pregunta més, correspondència, i unes instruccions: frases curtes, i distractors que siguen errors habituals, no respostes absurdes.
+
+Segon pas. EduHoot ha preparat el prompt. El copiem.
+
+L'enganxem en Copilot i l'enviem. No cal entendre el prompt: demana a la IA les preguntes en un format de taula que EduHoot sap llegir.
+
+Copilot ens torna un bloc de text. El copiem sencer amb el botó de copiar.
+
+Tercer pas. L'enganxem en EduHoot i premem Vista prèvia. Veiem les huit preguntes amb la correcta marcada.
+
+I ara, la part que no podem saltar: revisar. Per a cada pregunta fem cinc comprovacions. Respon a l'objectiu? Té una sola resposta correcta? Els distractors són versemblants? El nivell i la llengua són adequats? I el temps, és suficient?
+
+Mirem esta pregunta. La resposta correcta està bé, però hi ha un distractor que no triaria ningú. No fa pensar. El canviarem per un animal que també puga confondre.
+
+Importem el qüestionari. Es crea en la biblioteca, públic i amb còpia permesa. Com que encara l'hem de revisar, el passarem a privat de seguida.
+
+I amb Editar al creador corregim les preguntes que calga.
+
+La IA ens ha estalviat escriure, però no pensar. Revisar cada pregunta és responsabilitat nostra.
