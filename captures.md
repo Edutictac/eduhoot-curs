@@ -52,7 +52,7 @@ Totes de Stage (2.2.0) amb un compte docent de demostració, finestra de 1280×8
 
 1. Codi de recuperació dels deures: permet continuar en un altre dispositiu i fer un altre intent (M4).
 2. ~~Exportació XML de Moodle: què passa amb les preguntes d'ordenació en importar-les a Aules (M5).~~ Comprovat el 13-12-2026: s'importen les 9 preguntes, també l'ordenació. Però l'enquesta arriba com a opció múltiple amb «Molt» marcada com a correcta, i Aules avisa que la de cert/fals no indica la resposta (EduHoot escriu «Vertader»/«Fals» en lloc de `true`/`false`) i l'importa com a «Vertader».
-3. Paquet SCORM: es carrega dins d'Aules (comprovat el 13-12-2026 amb el paquet de Stage, en mode d'exploració). Falta comprovar amb el rol d'estudiant que la nota arriba al qualificador.
+3. ~~Paquet SCORM: es carrega dins d'Aules i la nota arriba al qualificador.~~ Comprovat el 13-12-2026 amb el paquet de Stage i el rol d'estudiant: una partida de 3 preguntes (1 enquesta i 2 encerts) envia un 100 %, que apareix en el qualificador amb el mètode «Intent més alt». Només obrir l'activitat ja registra un intent amb un 0 %.
 4. «Al seu ritme» amb compte: tancar la finestra i recuperar la partida des de «Partides» (M4).
 5. Quin missatge rep l'alumnat en la resposta parcial: «Parcialment correcte» (M1).
 6. Si el generador IA ja té «Valencià» (issue #40): si la té, canviar el M3 i el guió 3.1.
