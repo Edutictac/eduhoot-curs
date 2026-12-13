@@ -1,0 +1,9 @@
+Tipo;Pregunta;R1;R2;R3;R4;Tiempo;Correcta;URL Imagen;Video;Texto;Numero;Tolerancia
+matching;Relaciona cada situació amb el mode més adequat;;;;;60;;;;Grup amb ritmes molt diferents, a classe->Al seu ritme|Repàs a casa amb data límit->Deures|Una sola pantalla per a tres alumnes->Multijugador|Memoritzar vocabulari->Targetes de repàs;;
+quiz;En «Al seu ritme», amb el compte, què passa si tanques el navegador?;La partida s'acaba;La partida continua i la recuperes des de Partides;L'alumnat ha de tornar a començar;Es convertix en un deure;30;2;;;;;
+numeric;Quants dies pot durar, com a màxim, un deure?;;;;;30;;;;;30;0
+quiz;Per a què servix el codi de recuperació de sis caràcters dels deures?;Per a entrar en una partida en directe;Per a esborrar el deure;Per a veure les respostes correctes;Per a continuar o fer un altre intent, també des d'un altre dispositiu;30;4;;;;;
+true-false;Si edites el qüestionari després de crear un deure, el deure també canvia.;Vertader;Fals;;;20;2;;;;;
+quiz;Què fa «Repetir les no sabudes» en les targetes de repàs?;Envia els resultats al docent;Torna a començar totes les targetes;Barreja les respostes;Torna a mostrar només les targetes fallades;30;4;;;;;
+multiple;Quins tipus de pregunta queden fora del multijugador en una pantalla?;Cert / Fals;Numèrica;Quiz (1 correcta);Resposta curta;40;2,4;;;;;
+quiz;Per a compartir un qüestionari en el mode individual, com ha de ser el qüestionari?;Un deure;Privat;Públic o per enllaç;Només públic;30;3;;;;;

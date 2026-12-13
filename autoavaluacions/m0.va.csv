@@ -1,0 +1,8 @@
+Tipo;Pregunta;R1;R2;R3;R4;Tiempo;Correcta;URL Imagen;Video;Texto;Numero;Tolerancia
+poll;Has usat alguna vegada una eina de qüestionaris en joc (Kahoot, Quizizz, Socrative…)?;Sí, sovint;Alguna vegada;Mai;No ho recorde;20;;;;;;
+quiz;Què necessita l'alumnat per a entrar en una partida d'EduHoot?;Instal·lar una aplicació;Un correu electrònic;Un compte d'EduTicTac;El PIN, un nom i una icona;30;4;;;;;
+true-false;EduHoot és programari lliure i gratuït.;Vertader;Fals;;;20;1;;;;;
+multiple;Quins d'estos tipus de pregunta té EduHoot?;Àudio;Numèrica;Correspondència;Ordenació;40;2,3,4;;;;;
+quiz;Què passa si tanques la finestra del docent durant una partida en directe?;La partida continua sola;Es guarda com a deure;La partida s'acaba;Passa al mode individual;30;3;;;;;
+quiz;Quina és la manera més recomanable perquè l'alumnat s'identifique en una partida?;El nom i els cognoms;Un sobrenom, les inicials o noms aleatoris;El correu electrònic;El número d'identificació de l'alumne;30;2;;;;;
+poll;Per a què t'agradaria usar EduHoot primer?;Repassar a classe;Deures i repàs a casa;Saber què sap el grup;Encara no ho sé;20;;;;;;

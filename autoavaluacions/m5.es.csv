@@ -1,0 +1,9 @@
+Tipo;Pregunta;R1;R2;R3;R4;Tiempo;Correcta;URL Imagen;Video;Texto;Numero;Tolerancia
+numeric;¿Cuántos días guarda EduHoot el historial de partidas si has entrado con la cuenta?;;;;;30;;;;;90;0
+multiple;¿Qué conviene mirar en los resultados de una partida?;Las preguntas sin respuesta;Las preguntas con más errores;Las respuestas incorrectas más elegidas;Solo quién ha quedado primero;40;1,2,3;;;;;
+matching;Relaciona cada objetivo con la exportación;;;;;60;;;;Llevar las preguntas al banco de Aules->XML de Moodle|Una actividad calificable en Aules->Paquete SCORM|Editarlo en un procesador de textos->DOCX u ODT|Una hoja de respuestas para proyectar->Plantilla de papel;;
+true-false;El paquete SCORM lleva dentro todas las preguntas y funciona sin conexión.;Verdadero;Falso;;;20;2;;;;;
+quiz;¿Qué pasa con las encuestas al importar el XML de Moodle en Aules?;No se importan;Llegan como encuestas de Aules;Se convierten en verdadero o falso;Llegan como opción múltiple con una respuesta marcada como correcta;30;4;;;;;
+quiz;¿Qué pasa en el modo «Solo proyección»?;El alumnado entra con el PIN;Hay puntos y clasificación;Se descarga un informe CSV;El alumnado responde en papel y no se guarda ningún informe;30;4;;;;;
+quiz;Para proyectar con una plantilla de papel, ¿qué orden de preguntas eliges?;Aleatorio;El del quiz;Por tipo de pregunta;Por dificultad;30;2;;;;;
+numeric;¿A partir de qué porcentaje de aciertos se considera superado el paquete SCORM?;;;;;30;;;;;50;0

@@ -1,0 +1,9 @@
+Tipo;Pregunta;R1;R2;R3;R4;Tiempo;Correcta;URL Imagen;Video;Texto;Numero;Tolerancia
+numeric;Quants dies guarda EduHoot l'historial de partides si has entrat amb el compte?;;;;;30;;;;;90;0
+multiple;Què convé mirar en els resultats d'una partida?;Les preguntes sense resposta;Les preguntes amb més errors;Les respostes incorrectes més triades;Només qui ha quedat primer;40;1,2,3;;;;;
+matching;Relaciona cada objectiu amb l'exportació;;;;;60;;;;Portar les preguntes al banc d'Aules->XML de Moodle|Una activitat qualificable en Aules->Paquet SCORM|Editar-lo en un processador de textos->DOCX o ODT|Un full de respostes per a projectar->Plantilla de paper;;
+true-false;El paquet SCORM porta dins totes les preguntes i funciona sense connexió.;Vertader;Fals;;;20;2;;;;;
+quiz;Què passa amb les enquestes en importar l'XML de Moodle en Aules?;No s'importen;Arriben com a enquestes d'Aules;Es convertixen en cert o fals;Arriben com a opció múltiple amb una resposta marcada com a correcta;30;4;;;;;
+quiz;Què passa en el mode «Només projecció»?;L'alumnat entra amb el PIN;Hi ha punts i rànquing;Es descarrega un informe CSV;L'alumnat respon en paper i no es guarda cap informe;30;4;;;;;
+quiz;Per a projectar amb una plantilla de paper, quin ordre de preguntes tries?;Aleatori;El del quiz;Per tipus de pregunta;Per dificultat;30;2;;;;;
+numeric;A partir de quin percentatge d'encerts es considera superat el paquet SCORM?;;;;;30;;;;;50;0

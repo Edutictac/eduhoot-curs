@@ -1,0 +1,9 @@
+Tipo;Pregunta;R1;R2;R3;R4;Tiempo;Correcta;URL Imagen;Video;Texto;Numero;Tolerancia
+quiz;On trobes els qüestionaris públics d'altres docents?;En Partides;En Deures;En Jugar ara;En la Biblioteca, en el Catàleg de qüestionaris;30;4;;;;;
+numeric;Quantes xifres té el PIN d'una partida?;;;;;30;;;;;5;0
+multiple;Com pot entrar l'alumnat en una partida en directe?;Amb l'enllaç de la partida;Escanejant el codi QR;Amb Jugar ara i el PIN;Amb el seu compte de Google;40;1,2,3;;;;;
+quiz;Si desmarques «Mostra les preguntes», què veu l'alumnat en el seu dispositiu?;Només el rànquing;L'enunciat sense les respostes;Només els colors i les formes;Res fins al final;30;3;;;;;
+true-false;L'opció «Nom de l'alumnat: Aleatori» es pot canviar quan ja han entrat alumnes.;Vertader;Fals;;;20;2;;;;;
+quiz;La gràfica mostra que molta gent ha triat la mateixa resposta incorrecta. Què convé fer?;Repetir tota la partida;Parar i preguntar per què semblava correcta;Llevar la pregunta del qüestionari;Passar de pressa a la següent;30;2;;;;;
+order;Ordena els passos d'una partida en directe;;;;;60;;;;Prémer Jugar en un qüestionari|L'alumnat entra amb el PIN|Prémer Inicia partida|Descarregar l'informe;;
+quiz;Si no has entrat amb el compte, quant de temps es pot descarregar l'informe d'una partida?;Sempre;90 dies;Unes hores;Una setmana;30;3;;;;;

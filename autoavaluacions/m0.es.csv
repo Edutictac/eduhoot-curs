@@ -1,0 +1,8 @@
+Tipo;Pregunta;R1;R2;R3;R4;Tiempo;Correcta;URL Imagen;Video;Texto;Numero;Tolerancia
+poll;¿Has usado alguna vez una herramienta de cuestionarios en juego (Kahoot, Quizizz, Socrative…)?;Sí, a menudo;Alguna vez;Nunca;No lo recuerdo;20;;;;;;
+quiz;¿Qué necesita el alumnado para entrar en una partida de EduHoot?;Instalar una aplicación;Un correo electrónico;Una cuenta de EduTicTac;El PIN, un nombre y un icono;30;4;;;;;
+true-false;EduHoot es software libre y gratuito.;Verdadero;Falso;;;20;1;;;;;
+multiple;¿Qué tipos de pregunta tiene EduHoot?;Audio;Numérica;Correspondencia;Ordenar;40;2,3,4;;;;;
+quiz;¿Qué pasa si cierras la ventana del docente durante una partida en directo?;La partida sigue sola;Se guarda como deber;La partida termina;Pasa al modo individual;30;3;;;;;
+quiz;¿Cuál es la forma más recomendable de que el alumnado se identifique en una partida?;El nombre y los apellidos;Un apodo, las iniciales o nombres aleatorios;El correo electrónico;El número de identificación del alumno;30;2;;;;;
+poll;¿Para qué te gustaría usar EduHoot primero?;Repasar en clase;Deberes y repaso en casa;Saber qué sabe el grupo;Todavía no lo sé;20;;;;;;

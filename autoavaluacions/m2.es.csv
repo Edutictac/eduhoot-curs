@@ -1,0 +1,9 @@
+Tipo;Pregunta;R1;R2;R3;R4;Tiempo;Correcta;URL Imagen;Video;Texto;Numero;Tolerancia
+quiz;¿Qué pasa con un cuestionario privado creado sin cuenta?;Pasa a Deberes;Desaparece en 24 horas;Se hace público;Se guarda para siempre;30;2;;;;;
+matching;Relaciona cada visibilidad con lo que significa;;;;;60;;;;Solo yo (privado)->Solo lo ves tú|Por enlace/ID->No sale en el catálogo pero lo juega quien tiene el enlace|Público en la biblioteca->Sale en el catálogo para todos los docentes;;
+quiz;¿Qué botón de la tarjeta de un cuestionario hace una copia para adaptarla?;👁️;📤;✏️;📋;30;4;;;;;
+matching;Relaciona cada necesidad con el tipo de pregunta;;;;;60;;;;Unir países y capitales->Correspondencia|Poner en orden las fases de un proceso->Ordenar|Saber qué piensa el grupo->Encuesta|Escribir una palabra de vocabulario->Respuesta corta;;
+numeric;¿Cuál es el tiempo límite máximo de una pregunta, en segundos?;;;;;30;;;;;120;0
+true-false;EduHoot guarda en el servidor las imágenes que pones en las preguntas.;Verdadero;Falso;;;20;2;;;;;
+multiple;¿Qué sitios son buenos para encontrar imágenes con licencia para uso educativo?;ARASAAC;Cualquier resultado de un buscador de imágenes;Wikimedia Commons;Openverse;40;1,3,4;;;;;
+quiz;Cuando has entrado con la cuenta, ¿cómo es por defecto un cuestionario nuevo?;Por enlace;Privado;Público y sin copia;Público y con copia permitida;30;4;;;;;

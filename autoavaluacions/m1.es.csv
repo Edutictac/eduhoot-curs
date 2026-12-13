@@ -1,0 +1,9 @@
+Tipo;Pregunta;R1;R2;R3;R4;Tiempo;Correcta;URL Imagen;Video;Texto;Numero;Tolerancia
+quiz;¿Dónde encuentras los cuestionarios públicos de otros docentes?;En Partidas;En Deberes;En Jugar ahora;En la Biblioteca, en el Catálogo de cuestionarios;30;4;;;;;
+numeric;¿Cuántas cifras tiene el PIN de una partida?;;;;;30;;;;;5;0
+multiple;¿Cómo puede entrar el alumnado en una partida en directo?;Con el enlace de la partida;Escaneando el código QR;Con Jugar ahora y el PIN;Con su cuenta de Google;40;1,2,3;;;;;
+quiz;Si desmarcas «Mostrar preguntas», ¿qué ve el alumnado en su dispositivo?;Solo la clasificación;El enunciado sin las respuestas;Solo los colores y las formas;Nada hasta el final;30;3;;;;;
+true-false;La opción «Nombre del alumnado: Aleatorio» se puede cambiar cuando ya han entrado alumnos.;Verdadero;Falso;;;20;2;;;;;
+quiz;El gráfico muestra que mucha gente ha elegido la misma respuesta incorrecta. ¿Qué conviene hacer?;Repetir toda la partida;Parar y preguntar por qué parecía correcta;Quitar la pregunta del cuestionario;Pasar deprisa a la siguiente;30;2;;;;;
+order;Ordena los pasos de una partida en directo;;;;;60;;;;Pulsar Jugar en un cuestionario|El alumnado entra con el PIN|Pulsar Iniciar partida|Descargar el informe;;
+quiz;Si no has entrado con la cuenta, ¿cuánto tiempo se puede descargar el informe de una partida?;Siempre;90 días;Unas horas;Una semana;30;3;;;;;

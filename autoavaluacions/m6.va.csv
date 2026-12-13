@@ -1,0 +1,11 @@
+Tipo;Pregunta;R1;R2;R3;R4;Tiempo;Correcta;URL Imagen;Video;Texto;Numero;Tolerancia
+quiz;Quina d'estes preguntes fa aplicar el que se sap, i no només recordar?;Quina d'estes afirmacions no és incorrecta?;Escriu la definició de mamífer;El dofí viu en l'aigua i respira per pulmons: quin tipus d'animal és?;Què és un mamífer?;30;3;;;;;
+quiz;En la gràfica, el grup està dividit entre dues respostes. Què fas?;Dius la solució i continues;Passes de seguida a la següent;Pares i demanes que algú defenga cada resposta;Llances una altra partida;30;3;;;;;
+multiple;Quines opcions rebaixen la pressió de la competició?;Avanç automàtic de 3 segons;Desmarcar «Puntuacions i rànquing»;Noms aleatoris;Al seu ritme;40;2,3,4;;;;;
+matching;Relaciona cada recurs d'EduHoot amb el principi del DUA;;;;;60;;;;Botó 🔊 que llig la pregunta->Representació|Respondre en paper amb targetes de colors->Acció i expressió|Repetir les no sabudes sense penalització->Implicació;;
+true-false;Les respostes tenen forma i color, així que qui no distingix bé els colors es pot guiar per la forma.;Vertader;Fals;;;20;1;;;;;
+quiz;Per què convé omplir l'idioma del contingut en el creador?;Perquè la IA el traduïsca;Perquè la lectura en veu alta (🔊) use eixe idioma;Perquè el qüestionari isca en el catàleg;Perquè sense idioma no es pot guardar;30;2;;;;;
+multiple;Què has de fer després d'una partida, pensant en la privacitat?;Esborrar els deures que ja no uses;Publicar l'informe en el blog de classe;Esborrar de Partides el que ja no necessites;Guardar l'informe on guardes les qualificacions, no en un dispositiu compartit;40;1,3,4;;;;;
+order;Ordena la tècnica «votar, discutir i tornar a votar»;;;;;60;;;;L'alumnat vota|Mostres la gràfica sense dir la solució|Discutixen en parelles|Tornen a votar;;
+quiz;Comparada amb una de quiz, quant de temps necessita una pregunta de correspondència?;Menys temps;El mateix;Només 5 segons;Més temps;30;4;;;;;
+poll;Com de preparat et sents per a usar EduHoot amb el teu grup?;Molt;Bastant;Una mica;Gens;20;;;;;;

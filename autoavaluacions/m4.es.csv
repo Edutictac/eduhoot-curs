@@ -1,0 +1,9 @@
+Tipo;Pregunta;R1;R2;R3;R4;Tiempo;Correcta;URL Imagen;Video;Texto;Numero;Tolerancia
+matching;Relaciona cada situación con el modo más adecuado;;;;;60;;;;Grupo con ritmos muy diferentes, en clase->A su ritmo|Repaso en casa con fecha límite->Deberes|Una sola pantalla para tres alumnos->Multijugador|Memorizar vocabulario->Tarjetas de repaso;;
+quiz;En «A su ritmo», con la cuenta, ¿qué pasa si cierras el navegador?;La partida termina;La partida sigue y la recuperas desde Partidas;El alumnado tiene que volver a empezar;Se convierte en un deber;30;2;;;;;
+numeric;¿Cuántos días puede durar, como máximo, un deber?;;;;;30;;;;;30;0
+quiz;¿Para qué sirve el código de recuperación de seis caracteres de los deberes?;Para entrar en una partida en directo;Para borrar el deber;Para ver las respuestas correctas;Para continuar o hacer otro intento, también desde otro dispositivo;30;4;;;;;
+true-false;Si editas el cuestionario después de crear un deber, el deber también cambia.;Verdadero;Falso;;;20;2;;;;;
+quiz;¿Qué hace «Repetir las no sabidas» en las tarjetas de repaso?;Envía los resultados al docente;Vuelve a empezar todas las tarjetas;Mezcla las respuestas;Vuelve a mostrar solo las tarjetas falladas;30;4;;;;;
+multiple;¿Qué tipos de pregunta quedan fuera del multijugador en una pantalla?;Verdadero / Falso;Numérica;Quiz (1 correcta);Respuesta corta;40;2,4;;;;;
+quiz;Para compartir un cuestionario en el modo individual, ¿cómo tiene que ser el cuestionario?;Un deber;Privado;Público o por enlace;Solo público;30;3;;;;;
