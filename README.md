@@ -27,6 +27,7 @@ Total: unes 10 hores.
 - `build.py`: generador de la web estàtica (`build/web/`, fora de git) a partir de `contenido/`, `imatges/` i `web/`. `python3 build.py --check` comprova la paritat VA/ES i avisa del que falta. Vegeu `web/README.md`.
 - `web/`: full d'estil i identificadors dels vídeos (`videos.json`) i de les autoavaluacions (`autoavaluacions.json`).
 - `CHANGELOG.md`: registre de canvis del curs. Afig-hi una línia en cada canvi que es publique.
+- `contenido/novetats.va.md` i `novetats.es.md`: la pàgina «Novetats» de la web, per al professorat.
 - `deploy/`: `publica.sh`, que genera la web i la publica en el servidor amb versions i marxa enrere. Vegeu `deploy/README.md`.
 
 ## Decisions

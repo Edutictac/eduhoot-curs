@@ -15,6 +15,7 @@ Canvis del curs obert «EduHoot a l'aula» (https://eduhoot.edutictac.es/curs/).
 - **Vídeos:** 10 dels 11 vídeos en PeerTube, públics, CC BY-SA 4.0, amb subtítols en valencià opcionals, en la llista «Curs d'EduHoot». Incrustats en la pàgina de cada mòdul.
 - Scripts de gravació automàtica dels vídeos (`guions-video-va/automatics/`).
 - Este registre de canvis.
+- Pàgina «Novetats» en la web (`contenido/novetats.va.md` i `.es.md`), enllaçada des de la capçalera i la portada.
 
 ### Canviat
 - Guions 1.1, 1.2 i 2.2 ajustats a la gravació real (lectura de l'adreça, resposta equivocada, qüestionari de demostració).

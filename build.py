@@ -63,6 +63,8 @@ TEXT = {
                      "EduHoot és programari lliure amb llicència AGPL-3.0. "
                      f"<a href=\"{REPO}\">Fonts del curs</a> · <a href=\"{EDUHOOT}\">EduHoot</a>",
         "salta": "Salta al contingut",
+        "novetats": "Novetats",
+        "novetats_veure": "Què hi ha de nou en el curs",
     },
     "es": {
         "lang": "es",
@@ -92,6 +94,8 @@ TEXT = {
                      "EduHoot es software libre con licencia AGPL-3.0. "
                      f"<a href=\"{REPO}\">Fuentes del curso</a> · <a href=\"{EDUHOOT}\">EduHoot</a>",
         "salta": "Saltar al contenido",
+        "novetats": "Novedades",
+        "novetats_veure": "Qué hay de nuevo en el curso",
     },
 }
 
@@ -106,6 +110,10 @@ IMATGE_MD = re.compile(r"!\[[^\]]*\]\((imatges/[^)\s]+)\)")
 def llig_json(nom):
     f = WEB / nom
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+
+
+def llig_novetats(lang):
+    return (CONTINGUT / f"novetats.{lang}.md").read_text(encoding="utf-8")
 
 
 def llig_modul(m, lang):
@@ -216,7 +224,8 @@ def capcalera(lang, titol, altra):
 <a class="salta" href="#contingut">{t['salta']}</a>
 <header class="barra">
   <a class="marca" href="index.html"><span class="logo" aria-hidden="true">▶</span> {t['curs']}</a>
-  <a class="llengua" href="{altra}" hreflang="{TEXT['es' if lang == 'va' else 'va']['lang']}" title="{t['llengua_titol']}">{t['llengua']}</a>
+  <span class="accions"><a class="enllac-novetats" href="novetats.html">{t['novetats']}</a>
+  <a class="llengua" href="{altra}" hreflang="{TEXT['es' if lang == 'va' else 'va']['lang']}" title="{t['llengua_titol']}">{t['llengua']}</a></span>
 </header>
 """
 
@@ -275,7 +284,8 @@ def portada(lang, info):
     return (capcalera(lang, t["curs"], altra)
             + f'<main id="contingut" class="portada"><section class="heroi"><h1>{t["curs"]}</h1>'
             + f'<p class="subtitol">{t["subtitol"]}</p><p>{t["intro"]}</p>'
-            + f'<p><a class="boto" href="m0.html">{t["comenca"]} →</a></p></section>'
+            + f'<p><a class="boto" href="m0.html">{t["comenca"]} →</a></p>'
+            + f'<p class="novetats-portada"><a href="novetats.html">{t["novetats_veure"]} →</a></p></section>'
             + f'<section><h2>{t["moduls"]}</h2><ol class="targetes">{"".join(targetes)}</ol></section></main>\n'
             + peu(lang))
 
@@ -332,12 +342,27 @@ def comprova():
             for a in MARCA_AUTO.findall(md[lang]):
                 if lang == "va" and not (autos.get(a) or {}).get("va"):
                     avisos.append(f"{m}: autoavaluació {a} sense qüestionari (es mostra «en preparació»)")
+    nov = {lang: llig_novetats(lang) for lang in LLENGUES}
+    for nivell in ("# ", "## "):
+        nva, nes = (len(re.findall(rf"^{nivell}", nov[l], flags=re.M)) for l in LLENGUES)
+        if nva != nes:
+            errors.append(f"novetats: nombre de títols «{nivell.strip()}» diferent (VA {nva}, ES {nes})")
     for e in errors:
         print("ERROR:", e)
     for a in sorted(set(avisos)):
         print("avís:", a)
     print(f"{len(errors)} errors, {len(set(avisos))} avisos")
     return not errors
+
+
+def pagina_novetats(lang, info, videos, autos):
+    t = TEXT[lang]
+    cos = postprocessa(pandoc(llig_novetats(lang)), "novetats", lang, videos, autos)
+    altra = f"../{'es' if lang == 'va' else 'va'}/novetats.html"
+    return (capcalera(lang, f"{t['novetats']} · {t['curs']}", altra)
+            + f'<div class="pagina"><aside class="lateral">{menu_moduls(lang, None, info)}</aside>'
+            + f'<main id="contingut" class="contingut novetats">{cos}</main></div>\n'
+            + peu(lang))
 
 
 # ---------------------------------------------------------------- principal
@@ -352,6 +377,7 @@ def genera():
         (EIX / lang / "index.html").write_text(portada(lang, info), encoding="utf-8")
         for m in MODULS:
             (EIX / lang / f"{m}.html").write_text(pagina_modul(m, lang, info, videos, autos), encoding="utf-8")
+        (EIX / lang / "novetats.html").write_text(pagina_novetats(lang, info, videos, autos), encoding="utf-8")
     shutil.copytree(IMATGES, EIX / "imatges")
     shutil.copy(WEB / "estil.css", EIX / "estil.css")
     (EIX / "index.html").write_text(ARREL, encoding="utf-8")

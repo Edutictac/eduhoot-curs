@@ -11,4 +11,4 @@ Curs obert per al professorat sobre EduHoot (https://eduhoot.edutictac.es). Est�
 - **Captures i vídeos:** es fan en Stage amb un compte docent de demostració. Cap dada real: alumnat fictiu, enllaç i QR de Stage tapats, bàner de Stage amagat.
 - **Dades internes:** el repo és públic. No hi poses IP, usuaris de servidor, rutes internes, rutes de gestors de contrasenyes, noms de comptes reals ni identificadors de cursos d'Aules.
 - **Remots:** GitHub `Edutictac/eduhoot-curs` (origin) i Forgejo `Edutictac/eduhoot-curs`. El push va als dos.
-- **Registre de canvis:** cada canvi que es publique en la web o en PeerTube s'anota en `CHANGELOG.md` (en valencià, els més nous a dalt; secció «Pendent» al principi).
+- **Registre de canvis:** cada canvi que es publique en la web o en PeerTube s'anota en `CHANGELOG.md` (en valencià, els més nous a dalt; secció «Pendent» al principi). Si afecta el professorat, afig-ho també a `contenido/novetats.va.md` i `novetats.es.md` (llenguatge senzill, sense detalls tècnics, mateixos títols `##` en les dues llengües).
