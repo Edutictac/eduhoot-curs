@@ -12,6 +12,7 @@ Ací anotem els canvis del curs: mòduls nous o revisats, vídeos, autoavaluacio
 
 - **Vídeos:** ja hi ha 10 dels 11 vídeos del curs, en valencià i amb subtítols. Els trobaràs en cada mòdul i també en la llista [Curs d'EduHoot](https://videos.edutictac.es/w/p/vw5914cB5PMfwtR8APNU2R) de PeerTube.
 - **Autoavaluacions:** cada mòdul té el seu qüestionari d'autoavaluació en EduHoot, en valencià i en castellà. No cal compte i no es guarda cap nota. Pots copiar-los i adaptar-los per al teu alumnat.
+- **Curs al dia amb EduHoot:** cada dia es comprova automàticament si els botons, els menús i les pantalles que expliquen els apunts i els vídeos continuen igual en EduHoot. Si una versió nova canvia alguna cosa, ho sabrem de seguida i actualitzarem el curs.
 - **Correcció:** ara els vídeos mostren bé els subtítols.
 
 ## 13 de desembre de 2026

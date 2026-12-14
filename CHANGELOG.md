@@ -16,6 +16,7 @@ Canvis del curs obert «EduHoot a l'aula» (https://eduhoot.edutictac.es/curs/).
 - Scripts de gravació automàtica dels vídeos (`guions-video-va/automatics/`).
 - Este registre de canvis.
 - Comprovació automàtica amb EduHoot (`comprova/`): detecta literals de la interfície i identificadors dels vídeos que canvien en una versió nova, amb referència EduHoot 2.2.0.
+- La pàgina «Novetats» explica la comprovació automàtica.
 - Pàgina «Novetats» en la web (`contenido/novetats.va.md` i `.es.md`), enllaçada des de la capçalera i la portada.
 
 ### Canviat
