@@ -1,0 +1,630 @@
+{
+ "musica": true,
+ "veu": {
+  "motor": "matxa",
+  "veu": 7
+ },
+ "viewport": [
+  1280,
+  720
+ ],
+ "locale": "ca-ES",
+ "cursor": true,
+ "pronuncia": {
+  "eduhoot.edutictac.es": "eduhoot punt edutictac punt es",
+  "SCORM": "escorm",
+  "CSV": "ce ese ve",
+  "GIFT": "guift",
+  "XML": "ics eme ele",
+  "QR": "cu erra",
+  "PIN": "pin",
+  "PDF": "pe de efa",
+  "DOCX": "doc x",
+  "ODT": "o de te",
+  "DUA": "dua",
+  "IA": "i a",
+  "Time Attack": "tàim atac",
+  "Copilot": "Còupailot",
+  "LibreOffice": "Libre-Ofis",
+  "Word": "Güord",
+  "Quiz": "quis",
+  "quiz": "quis",
+  "Moodle": "Múdel"
+ },
+ "privacitat_js": "() => { try { (() => {\n  const st = document.getElementById('__cap_style') || Object.assign(document.createElement('style'), {id:'__cap_style'});\n  st.textContent = `[class*=stage-banner],[id*=stage-banner],.env-badge,.env-badge-tint,#stage-badge,#stage-notice,.stage-notice,#library-pagination-fixed,#creator-pager-fixed,.pagination-fixed{display:none!important}\n   .game-card:not(:has(a[href*=\"id=76\"])) .game-meta,.game-card:not(:has(a[href*=\"id=76\"])) .tag-wrap{filter:blur(7px)}`;\n  if (document.head && !st.parentNode) document.head.appendChild(st);\n  if (!document.body) return;\n  { const w2=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m; while((m=w2.nextNode())) if(/stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/.test(m.nodeValue)) m.nodeValue=m.nodeValue.replace(/\\s*·?\\s*stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/,''); }\n  { const w3=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m3; while((m3=w3.nextNode())) if(m3.nodeValue.includes('[Prova curs] ')) m3.nodeValue=m3.nodeValue.split('[Prova curs] ').join(''); }\n  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;\n  while ((n = w.nextNode())) if (n.nodeValue.includes('eduhoot-stage.edutictac.es')) n.nodeValue = n.nodeValue.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es');\n  document.querySelectorAll('input,textarea').forEach(i => { if (i.value && i.value.includes('eduhoot-stage.edutictac.es')) i.value = i.value.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  document.querySelectorAll('img').forEach(i => { if (i.src.includes('qrserver') && i.src.includes('eduhoot-stage')) i.src = i.src.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  { const OK = new Set(['1eso','2bat','2eso','3eso','4eso','angles','basica','biologia-geologia','catalan','ciencies-naturals','ciencies-socials','educacio-fisica','eso','espanol','fisica-quimica','geografia-historia','informatica','llengua-castellana','llengua-literatura','llengua-valenciana','matematiques','musica','primaria','secundaria','tecnologia','Tots']);\n    document.querySelectorAll('#tag-suggestions button.tag').forEach(b => { const t = b.textContent.trim(); if (!OK.has(t) && !/^Veure/.test(t)) b.style.display = 'none'; }); }\n})(); } catch (e) {} try { (() => { const amaga = e => e && e.style.setProperty('visibility','hidden','important');\n ['#nav-notification-popover-container','#nav-message-popover-container','.usermenu','.avatars','[data-region=courseindex]','#theme_boost-drawers-courseindex','.popover-region','[data-region=notifications]','[data-region=messages]','.userpicture','.theme-alert, .alert-info.alert-block'].forEach(s => document.querySelectorAll(s).forEach(amaga)); })(); } catch (e) {} }",
+ "blur": [],
+ "hide": [],
+ "portada": {
+  "titol": "Importar les preguntes que ja tens",
+  "subtitol": "Mòdul 3 · Curs obert d'EduHoot"
+ },
+ "final": {
+  "titol": "Curs d'EduHoot · CC BY-SA 4.0",
+  "subtitol": "Veu sintètica: Matxa-TTS (BSC · Projecte AINA)"
+ },
+ "blocs": [
+  {
+   "text": "Si ja tens preguntes en Aules o en un full de càlcul, no cal tornar-les a escriure: les pots importar.",
+   "passos": [
+    {
+     "at": "Si ja tens",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "details#csv-import > summary"
+    },
+    {
+     "at": "Si ja tens",
+     "wait": 1500
+    },
+    {
+     "at": "Si ja tens",
+     "mark": [
+      "details#csv-import > summary"
+     ]
+    },
+    {
+     "at": "Si ja tens",
+     "wait": 800
+    },
+    {
+     "at": "Si ja tens",
+     "mark": [
+      "details#csv-import > summary"
+     ]
+    },
+    {
+     "at": "Si ja tens",
+     "wait": 800
+    },
+    {
+     "at": "Si ja tens",
+     "click": "details#csv-import > summary"
+    },
+    {
+     "at": "Si ja tens",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "EduHoot accepta tres formats de fitxer. GIFT i XML de Moodle, que són els que exporta el banc de preguntes d'Aules. I CSV, una taula que podem fer amb un full de càlcul.",
+   "passos": [
+    {
+     "at": "tres formats",
+     "mark": [
+      ".eh-dialog__panel"
+     ]
+    },
+    {
+     "at": "tres formats",
+     "wait": 800
+    },
+    {
+     "at": "GIFT i XML",
+     "mark": [
+      ".eh-dialog__items"
+     ]
+    },
+    {
+     "at": "GIFT i XML",
+     "wait": 800
+    },
+    {
+     "at": "GIFT i XML",
+     "wait": 4000
+    },
+    {
+     "at": "una taula",
+     "wait": 1500
+    },
+    {
+     "at": "una taula",
+     "js": "()=>{const b=document.querySelector('.eh-dialog__ok'); if(b) b.click()}"
+    },
+    {
+     "at": "una taula",
+     "wait": 500
+    }
+   ]
+  },
+  {
+   "text": "En Aules, el banc de preguntes té l'opció Exporta. Triem el format GIFT i descarreguem el fitxer.",
+   "passos": [
+    {
+     "at": "En Aules",
+     "goto": "{AULES}/question/edit.php?cmid={AULES_GIFT}&lang=ca_valencia",
+     "until": "load",
+     "espera": "#region-main"
+    },
+    {
+     "at": "En Aules",
+     "wait": 2500
+    },
+    {
+     "at": "el banc de preguntes",
+     "mark": [
+      ".tertiary-navigation"
+     ]
+    },
+    {
+     "at": "el banc de preguntes",
+     "wait": 800
+    },
+    {
+     "at": "el banc de preguntes",
+     "wait": 1500
+    },
+    {
+     "at": "té l'opció Exporta",
+     "goto": "{AULES}/question/bank/exportquestions/export.php?cmid={AULES_GIFT}&lang=ca_valencia",
+     "until": "load",
+     "espera": "#id_format_gift"
+    },
+    {
+     "at": "té l'opció Exporta",
+     "wait": 2500
+    },
+    {
+     "at": "Triem el format GIFT",
+     "mark": [
+      "label:has(#id_format_gift)"
+     ]
+    },
+    {
+     "at": "Triem el format GIFT",
+     "wait": 800
+    },
+    {
+     "at": "Triem el format GIFT",
+     "click": "label:has(#id_format_gift)"
+    },
+    {
+     "at": "Triem el format GIFT",
+     "wait": 900
+    },
+    {
+     "at": "descarreguem el fitxer",
+     "mark": [
+      "#id_submitbutton"
+     ]
+    },
+    {
+     "at": "descarreguem el fitxer",
+     "wait": 800
+    },
+    {
+     "at": "descarreguem el fitxer",
+     "click": "#id_submitbutton"
+    },
+    {
+     "at": "descarreguem el fitxer",
+     "wait": 3500
+    }
+   ]
+  },
+  {
+   "text": "En EduHoot, triem el fitxer, li posem un nom i premem Pujar fitxer.",
+   "passos": [
+    {
+     "at": "En EduHoot",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "details#csv-import > summary"
+    },
+    {
+     "at": "En EduHoot",
+     "wait": 1500
+    },
+    {
+     "at": "En EduHoot",
+     "mark": [
+      "details#csv-import > summary"
+     ]
+    },
+    {
+     "at": "En EduHoot",
+     "wait": 800
+    },
+    {
+     "at": "En EduHoot",
+     "mark": [
+      "details#csv-import > summary"
+     ]
+    },
+    {
+     "at": "En EduHoot",
+     "wait": 800
+    },
+    {
+     "at": "En EduHoot",
+     "click": "details#csv-import > summary"
+    },
+    {
+     "at": "En EduHoot",
+     "wait": 1500
+    },
+    {
+     "at": "triem el fitxer",
+     "wait": 600
+    },
+    {
+     "at": "triem el fitxer",
+     "js": "()=>{const b=document.querySelector('.eh-dialog__ok'); if(b) b.click()}"
+    },
+    {
+     "at": "triem el fitxer",
+     "wait": 800
+    },
+    {
+     "at": "triem el fitxer",
+     "scroll": "#csv-form"
+    },
+    {
+     "at": "triem el fitxer",
+     "mark": [
+      "#csv-file"
+     ]
+    },
+    {
+     "at": "triem el fitxer",
+     "wait": 800
+    },
+    {
+     "at": "triem el fitxer",
+     "wait": 800
+    },
+    {
+     "at": "triem el fitxer",
+     "puja": {
+      "clic": "#csv-file",
+      "fitxer": "{FITXERS}/vertebrats.gift"
+     }
+    },
+    {
+     "at": "triem el fitxer",
+     "wait": 800
+    },
+    {
+     "at": "triem el fitxer",
+     "mark": [
+      "#csv-name"
+     ]
+    },
+    {
+     "at": "triem el fitxer",
+     "wait": 800
+    },
+    {
+     "at": "triem el fitxer",
+     "fill": "#csv-name",
+     "text": "[Prova curs] GIFT d'Aules"
+    },
+    {
+     "at": "triem el fitxer",
+     "wait": 600
+    },
+    {
+     "at": "triem el fitxer",
+     "mark": [
+      "#csv-form button[type=submit]"
+     ]
+    },
+    {
+     "at": "triem el fitxer",
+     "wait": 800
+    },
+    {
+     "at": "triem el fitxer",
+     "click": "#csv-form button[type=submit]"
+    },
+    {
+     "at": "triem el fitxer",
+     "wait": 4000
+    }
+   ]
+  },
+  {
+   "text": "En uns segons, el qüestionari ja està en la biblioteca. Podem jugar-lo o editar-lo. Convé revisar-lo sempre: alguns tipus de pregunta de Moodle no existixen en EduHoot.",
+   "passos": [
+    {
+     "at": "ja està en la biblioteca",
+     "mark": [
+      "#csv-status"
+     ]
+    },
+    {
+     "at": "ja està en la biblioteca",
+     "wait": 800
+    },
+    {
+     "at": "ja està en la biblioteca",
+     "wait": 1500
+    },
+    {
+     "at": "Podem jugar-lo",
+     "mark": [
+      "#csv-status button:has-text('Jugar')"
+     ]
+    },
+    {
+     "at": "Podem jugar-lo",
+     "wait": 800
+    },
+    {
+     "at": "editar-lo",
+     "mark": [
+      "#csv-status button:has-text('Editar')"
+     ]
+    },
+    {
+     "at": "editar-lo",
+     "wait": 800
+    },
+    {
+     "at": "editar-lo",
+     "mark": [
+      "#csv-status button:has-text('Editar')"
+     ]
+    },
+    {
+     "at": "editar-lo",
+     "wait": 800
+    },
+    {
+     "at": "editar-lo",
+     "click": "#csv-status button:has-text('Editar')"
+    },
+    {
+     "at": "editar-lo",
+     "wait": 3500
+    },
+    {
+     "at": "Convé revisar-lo",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "El CSV és el mateix format que genera la IA. Cada fila és una pregunta, amb les columnes separades per punt i coma: el tipus, l'enunciat, les respostes, el temps i el número de la correcta.",
+   "passos": [
+    {
+     "at": "El CSV",
+     "py": "carrega_csv"
+    },
+    {
+     "at": "El CSV",
+     "py": "mostra_csv",
+     "nom": "csv"
+    },
+    {
+     "at": "Cada fila",
+     "mark": [
+      "#__csv"
+     ]
+    },
+    {
+     "at": "Cada fila",
+     "wait": 800
+    },
+    {
+     "at": "el temps i el número",
+     "wait": 3500
+    }
+   ]
+  },
+  {
+   "text": "El pugem igual que el GIFT.",
+   "passos": [
+    {
+     "at": "El pugem",
+     "py": "tanca_csv"
+    },
+    {
+     "at": "El pugem",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "details#csv-import > summary"
+    },
+    {
+     "at": "El pugem",
+     "wait": 1500
+    },
+    {
+     "at": "El pugem",
+     "mark": [
+      "details#csv-import > summary"
+     ]
+    },
+    {
+     "at": "El pugem",
+     "wait": 800
+    },
+    {
+     "at": "El pugem",
+     "mark": [
+      "details#csv-import > summary"
+     ]
+    },
+    {
+     "at": "El pugem",
+     "wait": 800
+    },
+    {
+     "at": "El pugem",
+     "click": "details#csv-import > summary"
+    },
+    {
+     "at": "El pugem",
+     "wait": 1500
+    },
+    {
+     "at": "El pugem",
+     "wait": 600
+    },
+    {
+     "at": "El pugem",
+     "js": "()=>{const b=document.querySelector('.eh-dialog__ok'); if(b) b.click()}"
+    },
+    {
+     "at": "El pugem",
+     "wait": 800
+    },
+    {
+     "at": "El pugem",
+     "scroll": "#csv-form"
+    },
+    {
+     "at": "El pugem",
+     "mark": [
+      "#csv-file"
+     ]
+    },
+    {
+     "at": "El pugem",
+     "wait": 800
+    },
+    {
+     "at": "El pugem",
+     "wait": 800
+    },
+    {
+     "at": "El pugem",
+     "puja": {
+      "clic": "#csv-file",
+      "fitxer": "{FITXERS}/vertebrats.csv"
+     }
+    },
+    {
+     "at": "El pugem",
+     "wait": 800
+    },
+    {
+     "at": "El pugem",
+     "mark": [
+      "#csv-name"
+     ]
+    },
+    {
+     "at": "El pugem",
+     "wait": 800
+    },
+    {
+     "at": "El pugem",
+     "fill": "#csv-name",
+     "text": "[Prova curs] CSV"
+    },
+    {
+     "at": "El pugem",
+     "wait": 600
+    },
+    {
+     "at": "El pugem",
+     "mark": [
+      "#csv-form button[type=submit]"
+     ]
+    },
+    {
+     "at": "El pugem",
+     "wait": 800
+    },
+    {
+     "at": "El pugem",
+     "click": "#csv-form button[type=submit]"
+    },
+    {
+     "at": "El pugem",
+     "wait": 4000
+    }
+   ]
+  },
+  {
+   "text": "Per últim, Kahoot. Si tens qüestionaris propis en Kahoot i són públics, pots enganxar-ne l'enllaç ací i importar-los. Està pensat per als teus propis Kahoots: respecta l'autoria dels qüestionaris d'altres persones.",
+   "passos": [
+    {
+     "at": "Per últim",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "details#csv-import > summary"
+    },
+    {
+     "at": "Per últim",
+     "wait": 1500
+    },
+    {
+     "at": "Per últim",
+     "mark": [
+      "details#csv-import > summary"
+     ]
+    },
+    {
+     "at": "Per últim",
+     "wait": 800
+    },
+    {
+     "at": "Per últim",
+     "mark": [
+      "details#csv-import > summary"
+     ]
+    },
+    {
+     "at": "Per últim",
+     "wait": 800
+    },
+    {
+     "at": "Per últim",
+     "click": "details#csv-import > summary"
+    },
+    {
+     "at": "Per últim",
+     "wait": 1500
+    },
+    {
+     "at": "Per últim",
+     "js": "()=>{const b=document.querySelector('.eh-dialog__ok'); if(b) b.click()}"
+    },
+    {
+     "at": "Per últim",
+     "wait": 800
+    },
+    {
+     "at": "Per últim",
+     "scroll": "#kahoot-url"
+    },
+    {
+     "at": "Per últim",
+     "mark": [
+      "#kahoot-url"
+     ]
+    },
+    {
+     "at": "Per últim",
+     "wait": 800
+    },
+    {
+     "at": "pots enganxar-ne",
+     "mark": [
+      "#kahoot-url"
+     ]
+    },
+    {
+     "at": "pots enganxar-ne",
+     "wait": 800
+    },
+    {
+     "at": "importar-los",
+     "mark": [
+      "button:has-text('Importar des de Kahoot')"
+     ]
+    },
+    {
+     "at": "importar-los",
+     "wait": 800
+    },
+    {
+     "at": "respecta l'autoria",
+     "wait": 3000
+    }
+   ]
+  }
+ ]
+}

@@ -14,11 +14,11 @@ El més conegut és el de resposta única, que en EduHoot es diu Quiz. La respos
 
 [MOSTRAR — Pregunta de resposta múltiple amb dues correctes marcades.]
 
-En la resposta curta, l'alumnat escriu. Podem acceptar diverses formes, separades per una barra vertical: per exemple, mamífer i mamífers.
+En la resposta curta, l'alumnat escriu. Podem acceptar diverses formes, separades per una barra vertical: per exemple, vertebrats i vertebrat.
 
-[MOSTRAR — Pregunta de resposta curta amb «mamífer|mamífers».]
+[MOSTRAR — Pregunta de resposta curta amb «vertebrats|vertebrat».]
 
-En la numèrica, escriu un número, i podem acceptar un marge. Quantes potes té una aranya? Huit, sense marge.
+En la numèrica, escriu un número, i podem acceptar un marge. Quantes potes té una granota adulta? Quatre, sense marge.
 
 [MOSTRAR — Pregunta numèrica: número i tolerància.]
 
@@ -48,6 +48,6 @@ Abans d'usar-lo a classe, el provem en un mòbil. Així veiem com queda cada tip
 
 [MOSTRAR — Mòbil: la pregunta de correspondència i la d'ordenació.]
 
-Guardem. El qüestionari ja té preguntes de sis tipus diferents.
+Guardem. El qüestionari ja té preguntes dels huit tipus.
 
 [MOSTRAR — «Guardar quiz».]

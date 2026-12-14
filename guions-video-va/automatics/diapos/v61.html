@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ca"><head><meta charset="utf-8"><title>Bones preguntes i inclusió</title>
+<link rel="stylesheet" href="diapos.css"><script src="diapos.js"></script>
+<style>
+.punts{list-style:none;padding:0;margin:0}
+.punts li{font-size:34px;margin:.45em 0;padding:14px 24px;border-left:10px solid var(--acc);background:#eef4f5;border-radius:10px}
+.preg{font-size:34px;font-weight:700;margin-bottom:18px}
+.ops{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.op{font-size:32px;padding:16px 22px;border-radius:12px;background:#f4f8f8;border:2px solid #d5dde2}
+.op.err{background:#fff7ec;border-color:#b45309}.op.err small{display:block;font-size:22px;color:#b45309;font-weight:700}
+.op.ok{background:#ecfdf3;border-color:#15803d}
+.graf{display:flex;gap:34px;align-items:flex-end;height:330px;margin-top:10px}
+.graf div.b{flex:1;text-align:center;font-size:26px}
+.graf .bar{margin:0 auto;width:100%;border-radius:10px 10px 0 0;color:#fff;font-weight:700;padding-top:8px}
+.nota{font-size:22px;color:var(--suau);margin-top:14px}
+.fl{display:flex;align-items:center;gap:20px;font-size:34px}
+.fl .pas{flex:1;text-align:center;padding:28px 12px;border-radius:14px;background:#eef4f5;border:3px solid var(--acc)}
+.fl .sg{font-size:48px;color:var(--acc)}
+.priv li{font-size:32px}
+</style></head><body>
+<!-- 1 -->
+<section>
+  <span class="etiqueta">Mòdul 6</span>
+  <h1>Bones preguntes i inclusió</h1>
+  <p class="gran">Com fem que una partida servisca per a aprendre.</p>
+</section>
+<!-- 2 -->
+<section>
+  <p class="paso">Una bona pregunta</p>
+  <h2>Tres criteris</h2>
+  <ul class="punts">
+    <li data-f>Comprova <strong>una sola idea</strong></li>
+    <li data-f>Té un <strong>enunciat curt i clar</strong></li>
+    <li data-f>Els <strong>distractors diagnostiquen</strong>: cada resposta incorrecta és un error habitual</li>
+  </ul>
+</section>
+<!-- 3 -->
+<section>
+  <p class="paso">Exemple</p>
+  <div class="preg">Quina fracció és més gran, un terç o un quart?</div>
+  <div class="ops">
+    <div class="op ok" data-f>1/3</div>
+    <div class="op err" data-f>1/4<small>Error habitual: «el 4 és més gran que el 3»</small></div>
+  </div>
+  <p class="nota" data-f>Si molta gent tria 1/4, sabem què pensa i què cal treballar.</p>
+</section>
+<!-- 4 -->
+<section>
+  <p class="paso">La gràfica de resultats · exemple fictici</p>
+  <h2>El moment més important</h2>
+  <div class="graf">
+    <div class="b"><div class="bar" style="height:240px;background:#15803d">45 %</div>A (correcta)</div>
+    <div class="b"><div class="bar" style="height:210px;background:#b45309">40 %</div>B</div>
+    <div class="b"><div class="bar" style="height:40px;background:#5b6770">8 %</div>C</div>
+    <div class="b"><div class="bar" style="height:30px;background:#5b6770">7 %</div>D</div>
+  </div>
+  <p class="nota">Divisió: parem i que cada grup defenga la seua resposta.</p>
+</section>
+<!-- 5 -->
+<section>
+  <p class="paso">Una tècnica que funciona</p>
+  <h2>Votar, discutir, tornar a votar</h2>
+  <div class="fl">
+    <div class="pas" data-f>Votar</div><div class="sg">→</div>
+    <div class="pas" data-f>Discutir en parelles<br><small>2 minuts</small></div><div class="sg">→</div>
+    <div class="pas" data-f>Tornar a votar</div>
+  </div>
+  <p class="nota" data-f>Si la resposta correcta puja, la discussió ha servit.</p>
+</section>
+<!-- 6 -->
+<section>
+  <p class="paso">Disseny Universal per a l'Aprenentatge</p>
+  <h2>Formes de representació</h2>
+  <ul class="punts">
+    <li data-f>El botó d'altaveu llig la pregunta en veu alta</li>
+    <li data-f>Les respostes tenen forma i color</li>
+    <li data-f>Podem afegir imatges i vídeo</li>
+  </ul>
+</section>
+<!-- 7 -->
+<section>
+  <p class="paso">Disseny Universal per a l'Aprenentatge</p>
+  <h2>Formes d'expressió</h2>
+  <ul class="punts">
+    <li data-f>Triar</li><li data-f>Escriure</li><li data-f>Relacionar i ordenar</li><li data-f>Respondre en paper</li>
+  </ul>
+</section>
+<!-- 8 -->
+<section>
+  <p class="paso">Disseny Universal per a l'Aprenentatge</p>
+  <h2>Formes d'implicació</h2>
+  <ul class="punts">
+    <li data-f>Triar el mode segons el grup</li>
+    <li data-f>Repetir sense penalització: deures i targetes</li>
+    <li data-f>Donar veu al grup: enquestes</li>
+  </ul>
+</section>
+<!-- 9 -->
+<section>
+  <p class="paso">Privacitat</p>
+  <h2>Llista de comprovació</h2>
+  <ul class="punts priv">
+    <li data-f>Sobrenom o nom aleatori</li>
+    <li data-f>Preguntes sense dades personals</li>
+    <li data-f>Esborrar els resultats quan ja no calguen</li>
+  </ul>
+</section>
+<!-- 10 -->
+<section>
+  <p class="paso">Per acabar</p>
+  <h1>Comparteix el que t'ha funcionat</h1>
+  <p class="gran">Fes el qüestionari públic, permet que el copien i posa-li una llicència.</p>
+</section>
+</body></html>

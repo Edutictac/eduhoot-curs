@@ -1,0 +1,517 @@
+{
+ "musica": true,
+ "veu": {
+  "motor": "matxa",
+  "veu": 7
+ },
+ "viewport": [
+  1280,
+  720
+ ],
+ "locale": "ca-ES",
+ "cursor": true,
+ "pronuncia": {
+  "eduhoot.edutictac.es": "eduhoot punt edutictac punt es",
+  "SCORM": "escorm",
+  "CSV": "ce ese ve",
+  "GIFT": "guift",
+  "XML": "ics eme ele",
+  "QR": "cu erra",
+  "PIN": "pin",
+  "PDF": "pe de efa",
+  "DOCX": "doc x",
+  "ODT": "o de te",
+  "DUA": "dua",
+  "IA": "i a",
+  "Time Attack": "tàim atac",
+  "Copilot": "Còupailot",
+  "LibreOffice": "Libre-Ofis",
+  "Word": "Güord",
+  "Quiz": "quis",
+  "quiz": "quis",
+  "Moodle": "Múdel"
+ },
+ "privacitat_js": "() => {\n  const st = document.getElementById('__cap_style') || Object.assign(document.createElement('style'), {id:'__cap_style'});\n  st.textContent = `[class*=stage-banner],[id*=stage-banner],.env-badge,.env-badge-tint,#stage-badge,#stage-notice,.stage-notice,#library-pagination-fixed,#creator-pager-fixed,.pagination-fixed{display:none!important}\n   .game-card:not(:has(a[href*=\"id=76\"])) .game-meta,.game-card:not(:has(a[href*=\"id=76\"])) .tag-wrap{filter:blur(7px)}`;\n  if (document.head && !st.parentNode) document.head.appendChild(st);\n  if (!document.body) return;\n  { const w2=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m; while((m=w2.nextNode())) if(/stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/.test(m.nodeValue)) m.nodeValue=m.nodeValue.replace(/\\s*·?\\s*stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/,''); }\n  { const w3=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m3; while((m3=w3.nextNode())) if(m3.nodeValue.includes('[Prova curs] ')) m3.nodeValue=m3.nodeValue.split('[Prova curs] ').join(''); }\n  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;\n  while ((n = w.nextNode())) if (n.nodeValue.includes('eduhoot-stage.edutictac.es')) n.nodeValue = n.nodeValue.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es');\n  document.querySelectorAll('input,textarea').forEach(i => { if (i.value && i.value.includes('eduhoot-stage.edutictac.es')) i.value = i.value.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  document.querySelectorAll('img').forEach(i => { if (i.src.includes('qrserver') && i.src.includes('eduhoot-stage')) i.src = i.src.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  { const OK = new Set(['1eso','2bat','2eso','3eso','4eso','angles','basica','biologia-geologia','catalan','ciencies-naturals','ciencies-socials','educacio-fisica','eso','espanol','fisica-quimica','geografia-historia','informatica','llengua-castellana','llengua-literatura','llengua-valenciana','matematiques','musica','primaria','secundaria','tecnologia','Tots']);\n    document.querySelectorAll('#tag-suggestions button.tag').forEach(b => { const t = b.textContent.trim(); if (!OK.has(t) && !/^Veure/.test(t)) b.style.display = 'none'; }); }\n}",
+ "blur": [],
+ "hide": [],
+ "portada": {
+  "titol": "La sala: el PIN i les opcions",
+  "subtitol": "Mòdul 1 · Curs obert d'EduHoot"
+ },
+ "final": {
+  "titol": "Curs d'EduHoot · CC BY-SA 4.0",
+  "subtitol": "Veu sintètica: Matxa-TTS (BSC · Projecte AINA)"
+ },
+ "blocs": [
+  {
+   "text": "En este vídeo llançarem una partida amb un qüestionari que ja està fet. No cal compte ni preparar res. Obrim eduhoot.edutictac.es i entrem en la Biblioteca.",
+   "passos": [
+    {
+     "at": "En este vídeo",
+     "goto": "https://eduhoot-stage.edutictac.es/?lang=va",
+     "until": "load",
+     "espera": "a.btn.primary[href='/create/']"
+    },
+    {
+     "at": "En este vídeo",
+     "wait": 1500
+    },
+    {
+     "at": "Obrim",
+     "mark": [
+      "a.btn.ghost[href='/create/']"
+     ]
+    },
+    {
+     "at": "Obrim",
+     "wait": 800
+    },
+    {
+     "at": "Obrim",
+     "click": "a.btn.ghost[href='/create/']"
+    },
+    {
+     "at": "Obrim",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Baixem fins al catàleg de qüestionaris. Podem buscar per paraules, ordenar, o prémer una etiqueta per a filtrar. Triem primària.",
+   "passos": [
+    {
+     "at": "Baixem",
+     "js": "()=>document.querySelector('#library').scrollIntoView({behavior:'smooth',block:'start'})"
+    },
+    {
+     "at": "Baixem",
+     "wait": 1200
+    },
+    {
+     "at": "buscar per paraules",
+     "mark": [
+      "#library-search"
+     ]
+    },
+    {
+     "at": "buscar per paraules",
+     "wait": 800
+    },
+    {
+     "at": "ordenar",
+     "mark": [
+      "#library-sort"
+     ]
+    },
+    {
+     "at": "ordenar",
+     "wait": 800
+    },
+    {
+     "at": "etiqueta",
+     "mark": [
+      "button.tag:text-is('primaria')"
+     ]
+    },
+    {
+     "at": "etiqueta",
+     "wait": 800
+    },
+    {
+     "at": "Triem primària",
+     "mark": [
+      "button.tag:text-is('primaria')"
+     ]
+    },
+    {
+     "at": "Triem primària",
+     "wait": 800
+    },
+    {
+     "at": "Triem primària",
+     "click": "button.tag:text-is('primaria')"
+    },
+    {
+     "at": "Triem primària",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "Abans de jugar-lo, mirem les preguntes amb el botó de l'ull. És un qüestionari d'una altra persona, i hem de comprovar que és adequat per al nostre grup.",
+   "passos": [
+    {
+     "at": "Abans de jugar-lo",
+     "mark": [
+      ".game-card:has(a[href*='id=76']) button[aria-label^='Veure les preguntes']"
+     ]
+    },
+    {
+     "at": "Abans de jugar-lo",
+     "wait": 1200
+    },
+    {
+     "at": "Abans de jugar-lo",
+     "mark": [
+      ".game-card:has(a[href*='id=76']) button[aria-label^='Veure les preguntes']"
+     ]
+    },
+    {
+     "at": "Abans de jugar-lo",
+     "wait": 800
+    },
+    {
+     "at": "Abans de jugar-lo",
+     "click": ".game-card:has(a[href*='id=76']) button[aria-label^='Veure les preguntes']"
+    },
+    {
+     "at": "Abans de jugar-lo",
+     "wait": 3000
+    },
+    {
+     "at": "És un qüestionari",
+     "scroll": "h1, h2"
+    },
+    {
+     "at": "És un qüestionari",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "Ara premem el botó de jugar. S'obri la sala, la pantalla que projectarem mentre l'alumnat entra.",
+   "passos": [
+    {
+     "at": "Ara premem",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "#game-list .game-card:has(a[href*='id=76'])"
+    },
+    {
+     "at": "Ara premem",
+     "wait": 1800
+    },
+    {
+     "at": "Ara premem",
+     "js": "()=>document.querySelector('#library').scrollIntoView({behavior:'smooth',block:'start'})"
+    },
+    {
+     "at": "Ara premem",
+     "wait": 900
+    },
+    {
+     "at": "Ara premem",
+     "mark": [
+      ".game-card:has(a[href*='id=76']) button[aria-label='Jugar']"
+     ]
+    },
+    {
+     "at": "Ara premem",
+     "wait": 800
+    },
+    {
+     "at": "S'obri la sala",
+     "mark": [
+      ".game-card:has(a[href*='id=76']) button[aria-label='Jugar']"
+     ]
+    },
+    {
+     "at": "S'obri la sala",
+     "wait": 800
+    },
+    {
+     "at": "S'obri la sala",
+     "click": ".game-card:has(a[href*='id=76']) button[aria-label='Jugar']"
+    },
+    {
+     "at": "S'obri la sala",
+     "wait": 3500
+    },
+    {
+     "at": "S'obri la sala",
+     "py": "pin"
+    }
+   ]
+  },
+  {
+   "text": "A dalt tenim el PIN, un número de cinc xifres, l'enllaç directe i un codi QR. L'alumnat pot usar qualsevol de les tres coses per a entrar.",
+   "passos": [
+    {
+     "at": "A dalt tenim",
+     "mark": [
+      "#gamePinText"
+     ]
+    },
+    {
+     "at": "A dalt tenim",
+     "wait": 800
+    },
+    {
+     "at": "un número de cinc",
+     "mark": [
+      "#gamePinText"
+     ]
+    },
+    {
+     "at": "un número de cinc",
+     "wait": 800
+    },
+    {
+     "at": "l'enllaç directe",
+     "mark": [
+      "#join-url-text"
+     ]
+    },
+    {
+     "at": "l'enllaç directe",
+     "wait": 800
+    },
+    {
+     "at": "codi QR",
+     "mark": [
+      "#join-qr"
+     ]
+    },
+    {
+     "at": "codi QR",
+     "wait": 800
+    }
+   ]
+  },
+  {
+   "text": "Davall, les opcions, en quatre blocs. Cada opció té un interrogant que explica què fa.",
+   "passos": [
+    {
+     "at": "Davall",
+     "mark": [
+      "#host-options"
+     ]
+    },
+    {
+     "at": "Davall",
+     "wait": 800
+    },
+    {
+     "at": "Davall",
+     "scroll": "#host-options"
+    },
+    {
+     "at": "Cada opció",
+     "move": "#host-options button.help-btn"
+    },
+    {
+     "at": "Cada opció",
+     "wait": 1200
+    }
+   ]
+  },
+  {
+   "text": "En Mostrar a l'alumnat decidim si les preguntes es veuen també en el dispositiu de l'alumnat. Si desmarquem Mostra les preguntes, només veuran colors i formes, i hauran de mirar la pantalla de la classe.",
+   "passos": [
+    {
+     "at": "En Mostrar",
+     "mark": [
+      "label:has(#opt-send-students)"
+     ]
+    },
+    {
+     "at": "En Mostrar",
+     "wait": 800
+    },
+    {
+     "at": "Si desmarquem",
+     "zoom": "section.opt-card:has(#opt-send-students)",
+     "factor": 1.5
+    },
+    {
+     "at": "Si desmarquem",
+     "wait": 2500
+    },
+    {
+     "at": "hauran de mirar",
+     "zoom": ""
+    }
+   ]
+  },
+  {
+   "text": "En Puntuació, podem llevar el rànquing si volem un repàs sense competició.",
+   "passos": [
+    {
+     "at": "En Puntuació",
+     "mark": [
+      "label:has(#opt-show-scores)"
+     ]
+    },
+    {
+     "at": "En Puntuació",
+     "wait": 800
+    },
+    {
+     "at": "En Puntuació",
+     "wait": 1200
+    }
+   ]
+  },
+  {
+   "text": "En Preguntes, podem barrejar l'ordre o posar el mateix temps a totes.",
+   "passos": [
+    {
+     "at": "En Preguntes",
+     "mark": [
+      "label:has(#opt-rand-q)",
+      "label:has(#opt-time)"
+     ]
+    },
+    {
+     "at": "En Preguntes",
+     "wait": 800
+    },
+    {
+     "at": "En Preguntes",
+     "wait": 1200
+    }
+   ]
+  },
+  {
+   "text": "I en Ritme hi ha tres opcions importants. La primera, el nom de l'alumnat. Si triem Aleatori, EduHoot posa un nom a cada alumne i ningú no ha d'escriure el seu. Cal decidir-ho abans que entre el primer alumne, perquè després es bloqueja.",
+   "passos": [
+    {
+     "at": "I en Ritme",
+     "mark": [
+      "#opt-name-mode"
+     ]
+    },
+    {
+     "at": "I en Ritme",
+     "wait": 800
+    },
+    {
+     "at": "La primera",
+     "mark": [
+      "#opt-name-mode"
+     ]
+    },
+    {
+     "at": "La primera",
+     "wait": 800
+    },
+    {
+     "at": "Si triem Aleatori",
+     "mark": [
+      "#opt-name-mode label:has-text('Aleatori')"
+     ]
+    },
+    {
+     "at": "Si triem Aleatori",
+     "wait": 800
+    },
+    {
+     "at": "Si triem Aleatori",
+     "click": "#opt-name-mode label:has-text('Aleatori')"
+    },
+    {
+     "at": "Si triem Aleatori",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "La segona, el mode de partida: en directe, al seu ritme o només projecció. Ara deixem En directe. Els altres dos els veurem més avant.",
+   "passos": [
+    {
+     "at": "La segona",
+     "mark": [
+      "#opt-mode"
+     ]
+    },
+    {
+     "at": "La segona",
+     "wait": 800
+    },
+    {
+     "at": "en directe",
+     "js": "()=>((e)=>{e.selectedIndex=0; e.dispatchEvent(new Event('change',{bubbles:true}));})(document.querySelector('#opt-mode'))"
+    },
+    {
+     "at": "en directe",
+     "wait": 800
+    },
+    {
+     "at": "al seu ritme",
+     "js": "()=>((e)=>{e.selectedIndex=1; e.dispatchEvent(new Event('change',{bubbles:true}));})(document.querySelector('#opt-mode'))"
+    },
+    {
+     "at": "al seu ritme",
+     "wait": 1000
+    },
+    {
+     "at": "només projecció",
+     "js": "()=>((e)=>{e.selectedIndex=2; e.dispatchEvent(new Event('change',{bubbles:true}));})(document.querySelector('#opt-mode'))"
+    },
+    {
+     "at": "només projecció",
+     "wait": 1000
+    },
+    {
+     "at": "Ara deixem",
+     "js": "()=>((e)=>{e.selectedIndex=0; e.dispatchEvent(new Event('change',{bubbles:true}));})(document.querySelector('#opt-mode'))"
+    },
+    {
+     "at": "Ara deixem",
+     "wait": 800
+    }
+   ]
+  },
+  {
+   "text": "I la tercera, l'avanç automàtic. En manual, som nosaltres qui passem cada pregunta, i això ens deixa temps per a comentar els resultats.",
+   "passos": [
+    {
+     "at": "la tercera",
+     "mark": [
+      "#opt-auto"
+     ]
+    },
+    {
+     "at": "la tercera",
+     "wait": 800
+    },
+    {
+     "at": "En manual",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "Un avís important. Mentre dura una partida en directe, no hem de tancar esta finestra: és la que manté viva la partida.",
+   "passos": [
+    {
+     "at": "Un avís",
+     "mark": [
+      "#live-keep-open"
+     ]
+    },
+    {
+     "at": "Un avís",
+     "wait": 800
+    },
+    {
+     "at": "no hem de tancar",
+     "zoom": "#live-keep-open",
+     "factor": 1.4
+    },
+    {
+     "at": "no hem de tancar",
+     "wait": 2500
+    },
+    {
+     "at": "manté viva",
+     "zoom": ""
+    }
+   ]
+  },
+  {
+   "text": "Ja tenim la sala preparada. En el vídeo següent, l'alumnat entra i juguem la partida.",
+   "passos": []
+  }
+ ]
+}

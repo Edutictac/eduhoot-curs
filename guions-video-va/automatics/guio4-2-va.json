@@ -1,0 +1,738 @@
+{
+ "musica": true,
+ "veu": {
+  "motor": "matxa",
+  "veu": 7
+ },
+ "viewport": [
+  1280,
+  720
+ ],
+ "locale": "ca-ES",
+ "cursor": true,
+ "pronuncia": {
+  "eduhoot.edutictac.es": "eduhoot punt edutictac punt es",
+  "SCORM": "escorm",
+  "CSV": "ce ese ve",
+  "GIFT": "guift",
+  "XML": "ics eme ele",
+  "QR": "cu erra",
+  "PIN": "pin",
+  "PDF": "pe de efa",
+  "DOCX": "doc x",
+  "ODT": "o de te",
+  "DUA": "dua",
+  "IA": "i a",
+  "Time Attack": "tàim atac",
+  "Copilot": "Còupailot",
+  "LibreOffice": "Libre-Ofis",
+  "Word": "Güord",
+  "Quiz": "quis",
+  "quiz": "quis",
+  "Moodle": "Múdel"
+ },
+ "privacitat_js": "() => {\n  const st = document.getElementById('__cap_style') || Object.assign(document.createElement('style'), {id:'__cap_style'});\n  st.textContent = `[class*=stage-banner],[id*=stage-banner],.env-badge,.env-badge-tint,#stage-badge,#stage-notice,.stage-notice,#library-pagination-fixed,#creator-pager-fixed,.pagination-fixed{display:none!important}\n   .game-card:not(:has(a[href*=\"id=76\"])) .game-meta,.game-card:not(:has(a[href*=\"id=76\"])) .tag-wrap{filter:blur(7px)}`;\n  if (document.head && !st.parentNode) document.head.appendChild(st);\n  if (!document.body) return;\n  { const w2=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m; while((m=w2.nextNode())) if(/stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/.test(m.nodeValue)) m.nodeValue=m.nodeValue.replace(/\\s*·?\\s*stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/,''); }\n  { const w3=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m3; while((m3=w3.nextNode())) if(m3.nodeValue.includes('[Prova curs] ')) m3.nodeValue=m3.nodeValue.split('[Prova curs] ').join(''); }\n  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;\n  while ((n = w.nextNode())) if (n.nodeValue.includes('eduhoot-stage.edutictac.es')) n.nodeValue = n.nodeValue.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es');\n  document.querySelectorAll('input,textarea').forEach(i => { if (i.value && i.value.includes('eduhoot-stage.edutictac.es')) i.value = i.value.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  document.querySelectorAll('img').forEach(i => { if (i.src.includes('qrserver') && i.src.includes('eduhoot-stage')) i.src = i.src.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  { const OK = new Set(['1eso','2bat','2eso','3eso','4eso','angles','basica','biologia-geologia','catalan','ciencies-naturals','ciencies-socials','educacio-fisica','eso','espanol','fisica-quimica','geografia-historia','informatica','llengua-castellana','llengua-literatura','llengua-valenciana','matematiques','musica','primaria','secundaria','tecnologia','Tots']);\n    document.querySelectorAll('#tag-suggestions button.tag').forEach(b => { const t = b.textContent.trim(); if (!OK.has(t) && !/^Veure/.test(t)) b.style.display = 'none'; }); }\n}",
+ "blur": [],
+ "hide": [],
+ "portada": {
+  "titol": "A soles, targetes i multijugador",
+  "subtitol": "Mòdul 4 · Curs obert d'EduHoot"
+ },
+ "final": {
+  "titol": "Curs d'EduHoot · CC BY-SA 4.0",
+  "subtitol": "Veu sintètica: Matxa-TTS (BSC · Projecte AINA)"
+ },
+ "blocs": [
+  {
+   "text": "EduHoot també té modes per a jugar sense docent. El primer, A soles: un alumne juga sol, per a repassar o autoavaluar-se.",
+   "passos": [
+    {
+     "at": "EduHoot també",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "#game-list .game-card"
+    },
+    {
+     "at": "EduHoot també",
+     "wait": 1500
+    },
+    {
+     "at": "EduHoot també",
+     "js": "()=>document.querySelector('#library').scrollIntoView({block:'start'})"
+    },
+    {
+     "at": "EduHoot també",
+     "wait": 600
+    },
+    {
+     "at": "El primer",
+     "mark": [
+      ".game-card:has(a[href*='id=76']) button[aria-label='Jugar en solitari']"
+     ]
+    },
+    {
+     "at": "El primer",
+     "wait": 800
+    },
+    {
+     "at": "El primer",
+     "click": ".game-card:has(a[href*='id=76']) button[aria-label='Jugar en solitari']"
+    },
+    {
+     "at": "El primer",
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "text": "Abans de començar, triem quantes preguntes, quant de temps per pregunta i quant de temps per a veure el resultat. També hi ha el mode fantasma, per a competir contra la teua millor marca, i el Time Attack, amb un cronòmetre únic per a tot el qüestionari.",
+   "passos": [
+    {
+     "at": "Abans de començar",
+     "mark": [
+      "#question-count"
+     ]
+    },
+    {
+     "at": "Abans de començar",
+     "wait": 800
+    },
+    {
+     "at": "quantes preguntes",
+     "mark": [
+      "#question-count"
+     ]
+    },
+    {
+     "at": "quantes preguntes",
+     "wait": 800
+    },
+    {
+     "at": "quant de temps per pregunta",
+     "mark": [
+      "#question-time"
+     ]
+    },
+    {
+     "at": "quant de temps per pregunta",
+     "wait": 800
+    },
+    {
+     "at": "per a veure el resultat",
+     "mark": [
+      "#feedback-seconds"
+     ]
+    },
+    {
+     "at": "per a veure el resultat",
+     "wait": 800
+    },
+    {
+     "at": "quantes preguntes",
+     "js": "()=>{const e=document.querySelector('#question-count'); e.value='2'; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}))}"
+    },
+    {
+     "at": "quantes preguntes",
+     "wait": 800
+    },
+    {
+     "at": "mode fantasma",
+     "mark": [
+      "label:has(#opt-ghost)"
+     ]
+    },
+    {
+     "at": "mode fantasma",
+     "wait": 800
+    },
+    {
+     "at": "mode fantasma",
+     "wait": 1500
+    },
+    {
+     "at": "Time Attack",
+     "mark": [
+      "label:has(#opt-time-attack)"
+     ]
+    },
+    {
+     "at": "Time Attack",
+     "wait": 800
+    },
+    {
+     "at": "Time Attack",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "En els qüestionaris públics, en acabar, podem deixar les nostres tres inicials en el rànquing, com en les màquines recreatives.",
+   "passos": [
+    {
+     "at": "En els qüestionaris",
+     "mark": [
+      "#start-btn"
+     ]
+    },
+    {
+     "at": "En els qüestionaris",
+     "wait": 800
+    },
+    {
+     "at": "En els qüestionaris",
+     "wait": 900
+    },
+    {
+     "at": "En els qüestionaris",
+     "mark": [
+      "#start-btn"
+     ]
+    },
+    {
+     "at": "En els qüestionaris",
+     "wait": 800
+    },
+    {
+     "at": "En els qüestionaris",
+     "click": "#start-btn"
+    },
+    {
+     "at": "En els qüestionaris",
+     "wait": 3000
+    },
+    {
+     "at": "En els qüestionaris",
+     "espera_sel": {
+      "sel": "button.answer",
+      "max": 30
+     }
+    },
+    {
+     "at": "En els qüestionaris",
+     "wait": 4500
+    },
+    {
+     "at": "En els qüestionaris",
+     "mark": [
+      "button.answer >> nth=0"
+     ]
+    },
+    {
+     "at": "En els qüestionaris",
+     "wait": 800
+    },
+    {
+     "at": "En els qüestionaris",
+     "click": "button.answer >> nth=0"
+    },
+    {
+     "at": "En els qüestionaris",
+     "wait": 3500
+    },
+    {
+     "at": "en acabar",
+     "espera_sel": {
+      "sel": "button.answer",
+      "max": 30
+     }
+    },
+    {
+     "at": "en acabar",
+     "wait": 4500
+    },
+    {
+     "at": "en acabar",
+     "mark": [
+      "button.answer >> nth=1"
+     ]
+    },
+    {
+     "at": "en acabar",
+     "wait": 800
+    },
+    {
+     "at": "en acabar",
+     "click": "button.answer >> nth=1"
+    },
+    {
+     "at": "en acabar",
+     "wait": 3500
+    },
+    {
+     "at": "les nostres tres inicials",
+     "espera_sel": {
+      "sel": "#player-name",
+      "max": 40
+     }
+    },
+    {
+     "at": "les nostres tres inicials",
+     "mark": [
+      "#player-name"
+     ]
+    },
+    {
+     "at": "les nostres tres inicials",
+     "wait": 800
+    },
+    {
+     "at": "les nostres tres inicials",
+     "fill": "#player-name",
+     "text": "EDU"
+    },
+    {
+     "at": "les nostres tres inicials",
+     "wait": 600
+    },
+    {
+     "at": "rànquing",
+     "mark": [
+      "#name-save"
+     ]
+    },
+    {
+     "at": "rànquing",
+     "wait": 800
+    },
+    {
+     "at": "rànquing",
+     "click": "#name-save"
+    },
+    {
+     "at": "rànquing",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Per a compartir un qüestionari en este mode, només cal copiar l'adreça de la pàgina. L'alumnat el jugarà directament.",
+   "passos": [
+    {
+     "at": "Per a compartir",
+     "js": "()=>{const d=document.createElement('div');d.id='__adr';d.style.cssText='position:fixed;left:50%;top:12px;transform:translateX(-50%);width:62%;background:#fff;color:#222;border-radius:22px;padding:10px 20px;font:16px system-ui;box-shadow:0 4px 18px rgba(0,0,0,.45);z-index:2147483000';d.textContent='\\u{1F512} eduhoot.edutictac.es/solo/?id=76';document.body.appendChild(d)}"
+    },
+    {
+     "at": "Per a compartir",
+     "wait": 600
+    },
+    {
+     "at": "Per a compartir",
+     "mark": [
+      "#__adr"
+     ]
+    },
+    {
+     "at": "Per a compartir",
+     "wait": 800
+    },
+    {
+     "at": "L'alumnat el jugarà",
+     "wait": 2500
+    },
+    {
+     "at": "L'alumnat el jugarà",
+     "js": "()=>{const d=document.getElementById('__adr'); if(d) d.remove()}"
+    },
+    {
+     "at": "L'alumnat el jugarà",
+     "wait": 100
+    }
+   ]
+  },
+  {
+   "text": "El segon mode, les targetes de repàs. Cada pregunta és una targeta. L'alumne pensa la resposta i la gira per a comprovar-la.",
+   "passos": [
+    {
+     "at": "El segon mode",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "#game-list .game-card"
+    },
+    {
+     "at": "El segon mode",
+     "wait": 1500
+    },
+    {
+     "at": "El segon mode",
+     "js": "()=>document.querySelector('#library').scrollIntoView({block:'start'})"
+    },
+    {
+     "at": "El segon mode",
+     "wait": 600
+    },
+    {
+     "at": "Cada pregunta",
+     "mark": [
+      ".game-card:has(a[href*='id=76']) button[aria-label^='Repassar amb targetes']"
+     ]
+    },
+    {
+     "at": "Cada pregunta",
+     "wait": 800
+    },
+    {
+     "at": "Cada pregunta",
+     "click": ".game-card:has(a[href*='id=76']) button[aria-label^='Repassar amb targetes']"
+    },
+    {
+     "at": "Cada pregunta",
+     "wait": 3000
+    },
+    {
+     "at": "Cada pregunta",
+     "mark": [
+      "#cards-start-all"
+     ]
+    },
+    {
+     "at": "Cada pregunta",
+     "wait": 800
+    },
+    {
+     "at": "Cada pregunta",
+     "click": "#cards-start-all"
+    },
+    {
+     "at": "Cada pregunta",
+     "wait": 2000
+    },
+    {
+     "at": "L'alumne pensa",
+     "wait": 1500
+    },
+    {
+     "at": "la gira",
+     "mark": [
+      "#cards-flip"
+     ]
+    },
+    {
+     "at": "la gira",
+     "wait": 800
+    },
+    {
+     "at": "la gira",
+     "click": "#cards-flip"
+    },
+    {
+     "at": "la gira",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Amb Validar en girar, si ha triat una opció, la targeta li diu si era correcta, en verd o en roig.",
+   "passos": [
+    {
+     "at": "Amb Validar",
+     "mark": [
+      "#cards-live-validate-flip"
+     ]
+    },
+    {
+     "at": "Amb Validar",
+     "wait": 800
+    },
+    {
+     "at": "Amb Validar",
+     "eval": "#cards-live-validate-flip",
+     "js": "e=>{if(!e.checked) e.click()}"
+    },
+    {
+     "at": "Amb Validar",
+     "wait": 800
+    },
+    {
+     "at": "ha triat una opció",
+     "mark": [
+      ".flashcard__option >> nth=1"
+     ]
+    },
+    {
+     "at": "ha triat una opció",
+     "wait": 800
+    },
+    {
+     "at": "ha triat una opció",
+     "click": ".flashcard__option >> nth=1"
+    },
+    {
+     "at": "ha triat una opció",
+     "wait": 600
+    },
+    {
+     "at": "si era correcta",
+     "mark": [
+      "#cards-flip"
+     ]
+    },
+    {
+     "at": "si era correcta",
+     "wait": 800
+    },
+    {
+     "at": "si era correcta",
+     "click": "#cards-flip"
+    },
+    {
+     "at": "si era correcta",
+     "wait": 2500
+    },
+    {
+     "at": "en roig",
+     "js": "()=>{const m=document.querySelector('#feedback-modal'); if(m) m.click(); document.querySelectorAll('.solo-modal__content').forEach(e=>e.click())}"
+    },
+    {
+     "at": "en roig",
+     "wait": 600
+    },
+    {
+     "at": "en verd",
+     "mark": [
+      "#cards-next"
+     ]
+    },
+    {
+     "at": "en verd",
+     "wait": 800
+    },
+    {
+     "at": "en verd",
+     "click": "#cards-next"
+    },
+    {
+     "at": "en verd",
+     "wait": 1000
+    },
+    {
+     "at": "en verd",
+     "mark": [
+      ".flashcard__option >> nth=0"
+     ]
+    },
+    {
+     "at": "en verd",
+     "wait": 800
+    },
+    {
+     "at": "en verd",
+     "click": ".flashcard__option >> nth=0"
+    },
+    {
+     "at": "en verd",
+     "wait": 600
+    },
+    {
+     "at": "en verd",
+     "mark": [
+      "#cards-flip"
+     ]
+    },
+    {
+     "at": "en verd",
+     "wait": 800
+    },
+    {
+     "at": "en verd",
+     "click": "#cards-flip"
+    },
+    {
+     "at": "en verd",
+     "wait": 2500
+    },
+    {
+     "at": "en verd",
+     "js": "()=>{const m=document.querySelector('#feedback-modal'); if(m) m.click(); document.querySelectorAll('.solo-modal__content').forEach(e=>e.click())}"
+    },
+    {
+     "at": "en verd",
+     "wait": 600
+    },
+    {
+     "at": "en verd",
+     "mark": [
+      "#cards-next"
+     ]
+    },
+    {
+     "at": "en verd",
+     "wait": 800
+    },
+    {
+     "at": "en verd",
+     "click": "#cards-next"
+    },
+    {
+     "at": "en verd",
+     "wait": 1000
+    },
+    {
+     "at": "en verd",
+     "mark": [
+      ".flashcard__option >> nth=2"
+     ]
+    },
+    {
+     "at": "en verd",
+     "wait": 800
+    },
+    {
+     "at": "en verd",
+     "click": ".flashcard__option >> nth=2"
+    },
+    {
+     "at": "en verd",
+     "wait": 600
+    },
+    {
+     "at": "en verd",
+     "mark": [
+      "#cards-flip"
+     ]
+    },
+    {
+     "at": "en verd",
+     "wait": 800
+    },
+    {
+     "at": "en verd",
+     "click": "#cards-flip"
+    },
+    {
+     "at": "en verd",
+     "wait": 2000
+    },
+    {
+     "at": "en verd",
+     "js": "()=>{const m=document.querySelector('#feedback-modal'); if(m) m.click(); document.querySelectorAll('.solo-modal__content').forEach(e=>e.click())}"
+    },
+    {
+     "at": "en verd",
+     "wait": 600
+    }
+   ]
+  },
+  {
+   "text": "En acabar, Repetir les no sabudes torna a mostrar només les que ha fallat. Així es concentra en el que encara no sap.",
+   "passos": [
+    {
+     "at": "En acabar",
+     "mark": [
+      "#cards-exit"
+     ]
+    },
+    {
+     "at": "En acabar",
+     "wait": 800
+    },
+    {
+     "at": "En acabar",
+     "click": "#cards-exit"
+    },
+    {
+     "at": "En acabar",
+     "wait": 2000
+    },
+    {
+     "at": "Repetir les no sabudes",
+     "mark": [
+      "#cards-start-unknown"
+     ]
+    },
+    {
+     "at": "Repetir les no sabudes",
+     "wait": 800
+    },
+    {
+     "at": "Així es concentra",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "I el tercer, el multijugador: de dos a quatre jugadors en una mateixa pantalla. És ideal per a la pissarra digital, per a racons o per a una tauleta compartida.",
+   "passos": [
+    {
+     "at": "I el tercer",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "#game-list .game-card"
+    },
+    {
+     "at": "I el tercer",
+     "wait": 1500
+    },
+    {
+     "at": "I el tercer",
+     "js": "()=>document.querySelector('#library').scrollIntoView({block:'start'})"
+    },
+    {
+     "at": "I el tercer",
+     "wait": 600
+    },
+    {
+     "at": "de dos a quatre",
+     "mark": [
+      ".game-card:has(a[href*='id=76']) button[aria-label='Multijugador']"
+     ]
+    },
+    {
+     "at": "de dos a quatre",
+     "wait": 800
+    },
+    {
+     "at": "de dos a quatre",
+     "click": ".game-card:has(a[href*='id=76']) button[aria-label='Multijugador']"
+    },
+    {
+     "at": "de dos a quatre",
+     "wait": 3000
+    },
+    {
+     "at": "de dos a quatre",
+     "js": "()=>{const s=document.querySelector('#player-count'); s.value='3'; s.dispatchEvent(new Event('change',{bubbles:true}))}"
+    },
+    {
+     "at": "de dos a quatre",
+     "wait": 1500
+    },
+    {
+     "at": "És ideal",
+     "mark": [
+      "#player-names"
+     ]
+    },
+    {
+     "at": "És ideal",
+     "wait": 800
+    },
+    {
+     "at": "És ideal",
+     "wait": 1500
+    },
+    {
+     "at": "racons",
+     "mark": [
+      "#start-btn"
+     ]
+    },
+    {
+     "at": "racons",
+     "wait": 800
+    },
+    {
+     "at": "racons",
+     "click": "#start-btn"
+    },
+    {
+     "at": "racons",
+     "wait": 4000
+    },
+    {
+     "at": "tauleta compartida",
+     "wait": 2500
+    }
+   ]
+  }
+ ]
+}

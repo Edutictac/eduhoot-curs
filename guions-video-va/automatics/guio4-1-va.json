@@ -1,0 +1,748 @@
+{
+ "musica": true,
+ "veu": {
+  "motor": "matxa",
+  "veu": 7
+ },
+ "viewport": [
+  1280,
+  720
+ ],
+ "locale": "ca-ES",
+ "cursor": true,
+ "pronuncia": {
+  "eduhoot.edutictac.es": "eduhoot punt edutictac punt es",
+  "SCORM": "escorm",
+  "CSV": "ce ese ve",
+  "GIFT": "guift",
+  "XML": "ics eme ele",
+  "QR": "cu erra",
+  "PIN": "pin",
+  "PDF": "pe de efa",
+  "DOCX": "doc x",
+  "ODT": "o de te",
+  "DUA": "dua",
+  "IA": "i a",
+  "Time Attack": "tàim atac",
+  "Copilot": "Còupailot",
+  "LibreOffice": "Libre-Ofis",
+  "Word": "Güord",
+  "Quiz": "quis",
+  "quiz": "quis",
+  "Moodle": "Múdel"
+ },
+ "privacitat_js": "() => {\n  const st = document.getElementById('__cap_style') || Object.assign(document.createElement('style'), {id:'__cap_style'});\n  st.textContent = `[class*=stage-banner],[id*=stage-banner],.env-badge,.env-badge-tint,#stage-badge,#stage-notice,.stage-notice,#library-pagination-fixed,#creator-pager-fixed,.pagination-fixed{display:none!important}\n   .game-card:not(:has(a[href*=\"id=76\"])) .game-meta,.game-card:not(:has(a[href*=\"id=76\"])) .tag-wrap{filter:blur(7px)}`;\n  if (document.head && !st.parentNode) document.head.appendChild(st);\n  if (!document.body) return;\n  { const w2=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m; while((m=w2.nextNode())) if(/stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/.test(m.nodeValue)) m.nodeValue=m.nodeValue.replace(/\\s*·?\\s*stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/,''); }\n  { const w3=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m3; while((m3=w3.nextNode())) if(m3.nodeValue.includes('[Prova curs] ')) m3.nodeValue=m3.nodeValue.split('[Prova curs] ').join(''); }\n  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;\n  while ((n = w.nextNode())) if (n.nodeValue.includes('eduhoot-stage.edutictac.es')) n.nodeValue = n.nodeValue.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es');\n  document.querySelectorAll('input,textarea').forEach(i => { if (i.value && i.value.includes('eduhoot-stage.edutictac.es')) i.value = i.value.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  document.querySelectorAll('img').forEach(i => { if (i.src.includes('qrserver') && i.src.includes('eduhoot-stage')) i.src = i.src.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  { const OK = new Set(['1eso','2bat','2eso','3eso','4eso','angles','basica','biologia-geologia','catalan','ciencies-naturals','ciencies-socials','educacio-fisica','eso','espanol','fisica-quimica','geografia-historia','informatica','llengua-castellana','llengua-literatura','llengua-valenciana','matematiques','musica','primaria','secundaria','tecnologia','Tots']);\n    document.querySelectorAll('#tag-suggestions button.tag').forEach(b => { const t = b.textContent.trim(); if (!OK.has(t) && !/^Veure/.test(t)) b.style.display = 'none'; }); }\n}",
+ "blur": [],
+ "hide": [],
+ "portada": {
+  "titol": "Al seu ritme i deures",
+  "subtitol": "Mòdul 4 · Curs obert d'EduHoot"
+ },
+ "final": {
+  "titol": "Curs d'EduHoot · CC BY-SA 4.0",
+  "subtitol": "Veu sintètica: Matxa-TTS (BSC · Projecte AINA)"
+ },
+ "blocs": [
+  {
+   "text": "En una partida en directe, tothom respon la mateixa pregunta alhora. Però no tot l'alumnat necessita el mateix temps. Per a això hi ha el mode Al seu ritme.",
+   "passos": [
+    {
+     "at": "En una partida",
+     "goto": "https://eduhoot-stage.edutictac.es/host/?id={QUIZ}&lang=va",
+     "until": "load",
+     "espera": "#gamePinText"
+    },
+    {
+     "at": "En una partida",
+     "wait": 2000
+    },
+    {
+     "at": "En una partida",
+     "py": "pin"
+    },
+    {
+     "at": "En una partida",
+     "mark": [
+      "#opt-name-mode label:has-text('Aleatori')"
+     ]
+    },
+    {
+     "at": "En una partida",
+     "wait": 800
+    },
+    {
+     "at": "En una partida",
+     "click": "#opt-name-mode label:has-text('Aleatori')"
+    },
+    {
+     "at": "En una partida",
+     "wait": 400
+    },
+    {
+     "at": "Per a això",
+     "mark": [
+      "#opt-mode"
+     ]
+    },
+    {
+     "at": "Per a això",
+     "wait": 800
+    },
+    {
+     "at": "Per a això",
+     "js": "()=>{const e=document.querySelector('#opt-mode'); e.selectedIndex=1; e.dispatchEvent(new Event('change',{bubbles:true}));}"
+    },
+    {
+     "at": "Per a això",
+     "wait": 1500
+    },
+    {
+     "at": "Per a això",
+     "wait": 2000
+    }
+   ]
+  },
+  {
+   "text": "L'alumnat entra igual, amb el PIN. Però quan iniciem la partida, cada alumne avança sol, amb el botó Pregunta següent.",
+   "passos": [
+    {
+     "at": "L'alumnat entra",
+     "mobil_mostra": 1
+    },
+    {
+     "at": "L'alumnat entra",
+     "goto": "https://eduhoot-stage.edutictac.es/join.html?lang=va",
+     "until": "load",
+     "espera": "#pinModalInput",
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "mark": [
+      "#pinModalInput"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "fill": "#pinModalInput",
+     "text": "{pin}",
+     "delay": 120,
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "mark": [
+      "#pinModalSubmit"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "click": "#pinModalSubmit",
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "wait": 2500,
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "mark": [
+      "#icon-picker button >> nth=5"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "click": "#icon-picker button >> nth=5",
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "mark": [
+      "#joinButton"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "click": "#joinButton",
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "wait": 2500,
+     "on": "m"
+    },
+    {
+     "at": "L'alumnat entra",
+     "py": "fons_entra",
+     "n": 2,
+     "icones": [
+      11,
+      20
+     ]
+    },
+    {
+     "at": "Però quan iniciem",
+     "mark": [
+      "#start"
+     ]
+    },
+    {
+     "at": "Però quan iniciem",
+     "wait": 800
+    },
+    {
+     "at": "Però quan iniciem",
+     "mark": [
+      "#start"
+     ]
+    },
+    {
+     "at": "Però quan iniciem",
+     "wait": 800
+    },
+    {
+     "at": "Però quan iniciem",
+     "click": "#start"
+    },
+    {
+     "at": "Però quan iniciem",
+     "wait": 5000
+    },
+    {
+     "at": "cada alumne",
+     "espera_sel": {
+      "sel": "#answerGrid button:visible",
+      "max": 40
+     },
+     "on": "m"
+    },
+    {
+     "at": "cada alumne",
+     "wait": 4000
+    },
+    {
+     "at": "cada alumne",
+     "click": "#answerGrid button:has-text('Dofí')",
+     "on": "m"
+    },
+    {
+     "at": "cada alumne",
+     "wait": 2500,
+     "on": "m"
+    },
+    {
+     "at": "Pregunta següent",
+     "mark": [
+      "#spNextBtn"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "Pregunta següent",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "Pregunta següent",
+     "wait": 1500
+    },
+    {
+     "at": "Pregunta següent",
+     "click": "#spNextBtn",
+     "on": "m"
+    },
+    {
+     "at": "Pregunta següent",
+     "wait": 1500,
+     "on": "m"
+    }
+   ]
+  },
+  {
+   "text": "En la nostra pantalla veiem per quina pregunta va cadascú. Per defecte, sense puntuacions, perquè no es convertisca en una carrera. I així podem acostar-nos a qui va més lent o s'ha encallat.",
+   "passos": [
+    {
+     "at": "En la nostra pantalla",
+     "mobil_amaga": 1
+    },
+    {
+     "at": "En la nostra pantalla",
+     "py": "fons_ritme",
+     "preguntes": [
+      2,
+      1
+     ]
+    },
+    {
+     "at": "En la nostra pantalla",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #spList"
+     ]
+    },
+    {
+     "at": "En la nostra pantalla",
+     "wait": 800
+    },
+    {
+     "at": "veiem per quina pregunta",
+     "wait": 2500
+    },
+    {
+     "at": "sense puntuacions",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> label:has(#spHostScores)"
+     ]
+    },
+    {
+     "at": "sense puntuacions",
+     "wait": 800
+    },
+    {
+     "at": "sense puntuacions",
+     "wait": 1800
+    },
+    {
+     "at": "acostar-nos",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #spList"
+     ]
+    },
+    {
+     "at": "acostar-nos",
+     "wait": 800
+    },
+    {
+     "at": "acostar-nos",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "Un avantatge més: si hem entrat amb el compte, podem tancar esta finestra i la partida continua. La recuperem després des de Partides. Quan vulguem acabar, premem Acabar partida i descarreguem l'informe.",
+   "passos": [
+    {
+     "at": "podem tancar esta finestra",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #spSummary"
+     ]
+    },
+    {
+     "at": "podem tancar esta finestra",
+     "wait": 800
+    },
+    {
+     "at": "podem tancar esta finestra",
+     "wait": 2500
+    },
+    {
+     "at": "Quan vulguem acabar",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #spEndBtn"
+     ]
+    },
+    {
+     "at": "Quan vulguem acabar",
+     "wait": 800
+    },
+    {
+     "at": "Quan vulguem acabar",
+     "wait": 1500
+    },
+    {
+     "at": "Quan vulguem acabar",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #spEndBtn"
+     ]
+    },
+    {
+     "at": "Quan vulguem acabar",
+     "wait": 800
+    },
+    {
+     "at": "Quan vulguem acabar",
+     "click": "iframe#host-game-frame >> internal:control=enter-frame >> #spEndBtn"
+    },
+    {
+     "at": "Quan vulguem acabar",
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "text": "I si volem que el facen a casa? Per a això, els deures. En la biblioteca, premem el botó de deures del qüestionari.",
+   "passos": [
+    {
+     "at": "I si volem",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "#game-list .game-card"
+    },
+    {
+     "at": "I si volem",
+     "wait": 1500
+    },
+    {
+     "at": "I si volem",
+     "js": "()=>document.querySelector('#library').scrollIntoView({block:'start'})"
+    },
+    {
+     "at": "I si volem",
+     "wait": 600
+    },
+    {
+     "at": "premem el botó de deures",
+     "mark": [
+      ".game-card:has(a[href*='id={QUIZ}']) button[aria-label^='Crear deure']"
+     ]
+    },
+    {
+     "at": "premem el botó de deures",
+     "wait": 800
+    },
+    {
+     "at": "premem el botó de deures",
+     "mark": [
+      ".game-card:has(a[href*='id={QUIZ}']) button[aria-label^='Crear deure']"
+     ]
+    },
+    {
+     "at": "premem el botó de deures",
+     "wait": 800
+    },
+    {
+     "at": "premem el botó de deures",
+     "click": ".game-card:has(a[href*='id={QUIZ}']) button[aria-label^='Crear deure']"
+    },
+    {
+     "at": "premem el botó de deures",
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "text": "Posem un títol, la data límit i quants intents tindrà cada alumne. Dos intents, per exemple.",
+   "passos": [
+    {
+     "at": "Posem un títol",
+     "mark": [
+      "#hwFTitle"
+     ]
+    },
+    {
+     "at": "Posem un títol",
+     "wait": 800
+    },
+    {
+     "at": "Posem un títol",
+     "fill": "#hwFTitle",
+     "text": "Repàs d'animals vertebrats"
+    },
+    {
+     "at": "Posem un títol",
+     "wait": 400
+    },
+    {
+     "at": "la data límit",
+     "mark": [
+      "#hwFDeadline"
+     ]
+    },
+    {
+     "at": "la data límit",
+     "wait": 800
+    },
+    {
+     "at": "la data límit",
+     "wait": 1500
+    },
+    {
+     "at": "quants intents",
+     "mark": [
+      "#hwFAttempts"
+     ]
+    },
+    {
+     "at": "quants intents",
+     "wait": 800
+    },
+    {
+     "at": "Dos intents",
+     "js": "()=>{const e=document.querySelector('#hwFAttempts'); e.value='2'; e.dispatchEvent(new Event('change',{bubbles:true}));}"
+    },
+    {
+     "at": "Dos intents",
+     "wait": 1200
+    }
+   ]
+  },
+  {
+   "text": "Si és un repàs, convé marcar Mostrar la resposta correcta: l'alumnat aprén de l'error en el mateix moment. I amb Barrejar les respostes, cada intent és un poc diferent.",
+   "passos": [
+    {
+     "at": "Mostrar la resposta correcta",
+     "mark": [
+      "label:has(#hwFShow)"
+     ]
+    },
+    {
+     "at": "Mostrar la resposta correcta",
+     "wait": 800
+    },
+    {
+     "at": "Mostrar la resposta correcta",
+     "wait": 2000
+    },
+    {
+     "at": "Barrejar les respostes",
+     "mark": [
+      "label:has(#hwFShuffle)"
+     ]
+    },
+    {
+     "at": "Barrejar les respostes",
+     "wait": 800
+    },
+    {
+     "at": "Barrejar les respostes",
+     "wait": 2000
+    }
+   ]
+  },
+  {
+   "text": "Premem Crear deure. EduHoot ens dona un enllaç, que copiem i publiquem en Aules o on solem compartir les tasques.",
+   "passos": [
+    {
+     "at": "Premem Crear deure",
+     "mark": [
+      "#hwCreateBtn"
+     ]
+    },
+    {
+     "at": "Premem Crear deure",
+     "wait": 800
+    },
+    {
+     "at": "Premem Crear deure",
+     "mark": [
+      "#hwCreateBtn"
+     ]
+    },
+    {
+     "at": "Premem Crear deure",
+     "wait": 800
+    },
+    {
+     "at": "Premem Crear deure",
+     "click": "#hwCreateBtn"
+    },
+    {
+     "at": "Premem Crear deure",
+     "wait": 3500
+    },
+    {
+     "at": "EduHoot ens dona",
+     "py": "llig_codi"
+    },
+    {
+     "at": "publiquem en Aules",
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "text": "L'alumne obri l'enllaç i escriu el seu nom. En començar, rep un codi de recuperació. Si tanca el navegador o canvia de dispositiu, amb este codi pot continuar o fer el segon intent.",
+   "passos": [
+    {
+     "at": "L'alumne obri",
+     "mobil_mostra": 1
+    },
+    {
+     "at": "L'alumne obri",
+     "goto": "https://eduhoot-stage.edutictac.es/homework/?code={codi}&lang=va",
+     "until": "load",
+     "espera": "#hwName",
+     "on": "m"
+    },
+    {
+     "at": "L'alumne obri",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "escriu el seu nom",
+     "mark": [
+      "#hwName"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "escriu el seu nom",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "escriu el seu nom",
+     "fill": "#hwName",
+     "text": "Llebre",
+     "delay": 120,
+     "on": "m"
+    },
+    {
+     "at": "En començar",
+     "mark": [
+      "#hwSubmit"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "En començar",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "En començar",
+     "click": "#hwSubmit",
+     "on": "m"
+    },
+    {
+     "at": "En començar",
+     "wait": 2500,
+     "on": "m"
+    },
+    {
+     "at": "rep un codi",
+     "mark": [
+      "#hwEntry"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "rep un codi",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "Si tanca el navegador",
+     "wait": 3500
+    },
+    {
+     "at": "segon intent",
+     "mark": [
+      "#hwCodeGo"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "segon intent",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "segon intent",
+     "click": "#hwCodeGo",
+     "on": "m"
+    },
+    {
+     "at": "segon intent",
+     "wait": 1500,
+     "on": "m"
+    },
+    {
+     "at": "segon intent",
+     "py": "deure_respon",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "text": "Quan l'alumnat l'ha fet, en la secció Deures veiem l'estat de cada deure i els resultats: per alumne, per pregunta, i tots els intents. També els podem descarregar.",
+   "passos": [
+    {
+     "at": "Quan l'alumnat",
+     "mobil_amaga": 1
+    },
+    {
+     "at": "Quan l'alumnat",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "a.nav-homework"
+    },
+    {
+     "at": "Quan l'alumnat",
+     "wait": 1000
+    },
+    {
+     "at": "Quan l'alumnat",
+     "mark": [
+      "a.nav-homework"
+     ]
+    },
+    {
+     "at": "Quan l'alumnat",
+     "wait": 800
+    },
+    {
+     "at": "Quan l'alumnat",
+     "click": "a.nav-homework"
+    },
+    {
+     "at": "Quan l'alumnat",
+     "wait": 3000
+    },
+    {
+     "at": "per alumne",
+     "wait": 3000
+    },
+    {
+     "at": "També els podem",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Un detall: el deure fa una còpia de les preguntes. Si després editem el qüestionari, el deure no canvia.",
+   "passos": []
+  }
+ ],
+ "mobil": {
+  "viewport": [
+   390,
+   844
+  ]
+ }
+}

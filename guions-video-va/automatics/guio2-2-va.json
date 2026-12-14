@@ -1,0 +1,443 @@
+{
+ "musica": true,
+ "veu": {
+  "motor": "matxa",
+  "veu": 7
+ },
+ "viewport": [
+  1280,
+  720
+ ],
+ "locale": "ca-ES",
+ "cursor": true,
+ "pronuncia": {
+  "eduhoot.edutictac.es": "eduhoot punt edutictac punt es",
+  "SCORM": "escorm",
+  "CSV": "ce ese ve",
+  "GIFT": "guift",
+  "XML": "ics eme ele",
+  "QR": "cu erra",
+  "PIN": "pin",
+  "PDF": "pe de efa",
+  "DOCX": "doc x",
+  "ODT": "o de te",
+  "DUA": "dua",
+  "IA": "i a",
+  "Time Attack": "tàim atac",
+  "Copilot": "Còupailot",
+  "LibreOffice": "Libre-Ofis",
+  "Word": "Güord",
+  "Quiz": "quis",
+  "quiz": "quis",
+  "Moodle": "Múdel"
+ },
+ "privacitat_js": "() => {\n  const st = document.getElementById('__cap_style') || Object.assign(document.createElement('style'), {id:'__cap_style'});\n  st.textContent = `[class*=stage-banner],[id*=stage-banner],.env-badge,.env-badge-tint,#stage-badge,#stage-notice,.stage-notice,#library-pagination-fixed,#creator-pager-fixed,.pagination-fixed{display:none!important}\n   .game-card:not(:has(a[href*=\"id=76\"])) .game-meta,.game-card:not(:has(a[href*=\"id=76\"])) .tag-wrap{filter:blur(7px)}`;\n  if (document.head && !st.parentNode) document.head.appendChild(st);\n  if (!document.body) return;\n  { const w2=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m; while((m=w2.nextNode())) if(/stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/.test(m.nodeValue)) m.nodeValue=m.nodeValue.replace(/\\s*·?\\s*stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/,''); }\n  { const w3=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m3; while((m3=w3.nextNode())) if(m3.nodeValue.includes('[Prova curs] ')) m3.nodeValue=m3.nodeValue.split('[Prova curs] ').join(''); }\n  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;\n  while ((n = w.nextNode())) if (n.nodeValue.includes('eduhoot-stage.edutictac.es')) n.nodeValue = n.nodeValue.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es');\n  document.querySelectorAll('input,textarea').forEach(i => { if (i.value && i.value.includes('eduhoot-stage.edutictac.es')) i.value = i.value.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  document.querySelectorAll('img').forEach(i => { if (i.src.includes('qrserver') && i.src.includes('eduhoot-stage')) i.src = i.src.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  { const OK = new Set(['1eso','2bat','2eso','3eso','4eso','angles','basica','biologia-geologia','catalan','ciencies-naturals','ciencies-socials','educacio-fisica','eso','espanol','fisica-quimica','geografia-historia','informatica','llengua-castellana','llengua-literatura','llengua-valenciana','matematiques','musica','primaria','secundaria','tecnologia','Tots']);\n    document.querySelectorAll('#tag-suggestions button.tag').forEach(b => { const t = b.textContent.trim(); if (!OK.has(t) && !/^Veure/.test(t)) b.style.display = 'none'; }); }\n}",
+ "blur": [],
+ "hide": [],
+ "portada": {
+  "titol": "Els tipus de pregunta, les imatges i els vídeos",
+  "subtitol": "Mòdul 2 · Curs obert d'EduHoot"
+ },
+ "final": {
+  "titol": "Curs d'EduHoot · CC BY-SA 4.0",
+  "subtitol": "Veu sintètica: Matxa-TTS (BSC · Projecte AINA)"
+ },
+ "blocs": [
+  {
+   "text": "EduHoot té huit tipus de pregunta. Triar bé el tipus fa que la pregunta comprove el que volem comprovar.",
+   "passos": [
+    {
+     "at": "EduHoot té huit",
+     "goto": "https://eduhoot-stage.edutictac.es/create/quiz-creator/?id=76&lang=va",
+     "until": "load",
+     "espera": "#q3"
+    },
+    {
+     "at": "EduHoot té huit",
+     "wait": 2500
+    },
+    {
+     "at": "EduHoot té huit",
+     "js": "()=>{const s=document.querySelector('#creator-pager-fixed .page-size select'); s.value='12'; s.dispatchEvent(new Event('change',{bubbles:true})); document.querySelector('#viewList').click()}"
+    },
+    {
+     "at": "EduHoot té huit",
+     "wait": 1500
+    },
+    {
+     "at": "EduHoot té huit",
+     "scroll": ".question-card[data-question='3']"
+    },
+    {
+     "at": "EduHoot té huit",
+     "wait": 600
+    },
+    {
+     "at": "EduHoot té huit",
+     "js": "()=>{const s=document.querySelector('#type3');const r=s.getBoundingClientRect();const d=document.createElement('div');d.id='__llista';d.style.cssText=`position:fixed;left:${r.left}px;top:${r.bottom+2}px;min-width:${r.width}px;background:#fff;color:#111;border:1px solid #888;box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:2147483600;font:16px system-ui`;[...s.options].forEach(o=>{const x=document.createElement('div');x.textContent=o.text;x.style.cssText='padding:7px 14px';d.appendChild(x)});document.body.appendChild(d)}"
+    },
+    {
+     "at": "EduHoot té huit",
+     "wait": 800
+    },
+    {
+     "at": "Triar bé",
+     "wait": 2500
+    },
+    {
+     "at": "Triar bé",
+     "js": "()=>{const d=document.getElementById('__llista'); if(d) d.remove()}"
+    },
+    {
+     "at": "Triar bé",
+     "wait": 100
+    }
+   ]
+  },
+  {
+   "text": "El més conegut és el de resposta única, que en EduHoot es diu Quiz. La resposta múltiple permet que n'hi haja diverses. Si l'alumnat només en marca algunes, té punts parcials. I el cert o fals té només dues opcions.",
+   "passos": [
+    {
+     "at": "El més conegut",
+     "scroll": ".question-card[data-question='3']"
+    },
+    {
+     "at": "El més conegut",
+     "wait": 600
+    },
+    {
+     "at": "El més conegut",
+     "mark": [
+      "#type3"
+     ]
+    },
+    {
+     "at": "El més conegut",
+     "wait": 800
+    },
+    {
+     "at": "El més conegut",
+     "wait": 800
+    },
+    {
+     "at": "La resposta múltiple",
+     "scroll": ".question-card[data-question='4']"
+    },
+    {
+     "at": "La resposta múltiple",
+     "wait": 600
+    },
+    {
+     "at": "La resposta múltiple",
+     "mark": [
+      ".question-card[data-question='4'] .answers"
+     ]
+    },
+    {
+     "at": "La resposta múltiple",
+     "wait": 800
+    },
+    {
+     "at": "I el cert o fals",
+     "scroll": ".question-card[data-question='5']"
+    },
+    {
+     "at": "I el cert o fals",
+     "wait": 600
+    },
+    {
+     "at": "I el cert o fals",
+     "mark": [
+      "#type5"
+     ]
+    },
+    {
+     "at": "I el cert o fals",
+     "wait": 800
+    },
+    {
+     "at": "I el cert o fals",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "En la resposta curta, l'alumnat escriu. Podem acceptar diverses formes, separades per una barra vertical: per exemple, vertebrats i vertebrat.",
+   "passos": [
+    {
+     "at": "En la resposta curta",
+     "scroll": ".question-card[data-question='6']"
+    },
+    {
+     "at": "En la resposta curta",
+     "wait": 600
+    },
+    {
+     "at": "En la resposta curta",
+     "mark": [
+      "#type6"
+     ]
+    },
+    {
+     "at": "En la resposta curta",
+     "wait": 800
+    },
+    {
+     "at": "diverses formes",
+     "mark": [
+      "#short6"
+     ]
+    },
+    {
+     "at": "diverses formes",
+     "wait": 800
+    },
+    {
+     "at": "diverses formes",
+     "wait": 1800
+    }
+   ]
+  },
+  {
+   "text": "En la numèrica, escriu un número, i podem acceptar un marge. Quantes potes té una granota adulta? Quatre, sense marge.",
+   "passos": [
+    {
+     "at": "En la numèrica",
+     "scroll": ".question-card[data-question='7']"
+    },
+    {
+     "at": "En la numèrica",
+     "wait": 600
+    },
+    {
+     "at": "En la numèrica",
+     "mark": [
+      "#num7"
+     ]
+    },
+    {
+     "at": "En la numèrica",
+     "wait": 800
+    },
+    {
+     "at": "podem acceptar un marge",
+     "mark": [
+      "#tol7"
+     ]
+    },
+    {
+     "at": "podem acceptar un marge",
+     "wait": 800
+    },
+    {
+     "at": "Quantes potes",
+     "mark": [
+      "#num7"
+     ]
+    },
+    {
+     "at": "Quantes potes",
+     "wait": 800
+    },
+    {
+     "at": "Quatre",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "L'enquesta no té resposta correcta i no puntua. Va molt bé per a començar: què en sabeu, d'este tema?",
+   "passos": [
+    {
+     "at": "L'enquesta",
+     "scroll": ".question-card[data-question='1']"
+    },
+    {
+     "at": "L'enquesta",
+     "wait": 600
+    },
+    {
+     "at": "L'enquesta",
+     "mark": [
+      "#type1"
+     ]
+    },
+    {
+     "at": "L'enquesta",
+     "wait": 800
+    },
+    {
+     "at": "Va molt bé",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "Ara, dos tipus que fan pensar més. En la correspondència, l'alumnat ha d'unir els elements de dues columnes. Unim cada animal amb el seu grup: dofí, mamífer; àguila, au; serp, rèptil. I podem afegir un element impostor, sense parella, perquè no es puga resoldre per descart.",
+   "passos": [
+    {
+     "at": "Ara, dos tipus",
+     "scroll": ".question-card[data-question='8']"
+    },
+    {
+     "at": "Ara, dos tipus",
+     "wait": 600
+    },
+    {
+     "at": "En la correspondència",
+     "mark": [
+      ".question-card[data-question='8']"
+     ]
+    },
+    {
+     "at": "En la correspondència",
+     "wait": 800
+    },
+    {
+     "at": "Unim cada animal",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "En l'ordenació, cal posar els elements en ordre. El cicle de la granota: ou, cullerot, granota jove, granota adulta. Els escrivim en l'ordre correcte, i EduHoot els barreja en la partida.",
+   "passos": [
+    {
+     "at": "En l'ordenació",
+     "scroll": ".question-card[data-question='9']"
+    },
+    {
+     "at": "En l'ordenació",
+     "wait": 600
+    },
+    {
+     "at": "En l'ordenació",
+     "mark": [
+      ".question-card[data-question='9']"
+     ]
+    },
+    {
+     "at": "En l'ordenació",
+     "wait": 800
+    },
+    {
+     "at": "Els escrivim",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Estes dues preguntes necessiten més temps per a llegir i moure els elements. EduHoot ja n'afig automàticament, i ho podem ajustar en la sala. Per a afegir una imatge, enganxem la seua adreça web. EduHoot no guarda la imatge: la mostra des d'on està. Per això convé usar llocs estables i imatges amb llicència lliure, com Wikimedia Commons.",
+   "passos": [
+    {
+     "at": "Estes dues",
+     "scroll": ".question-card[data-question='9']"
+    },
+    {
+     "at": "Estes dues",
+     "wait": 600
+    },
+    {
+     "at": "Estes dues",
+     "mark": [
+      "#time8",
+      "#time9"
+     ]
+    },
+    {
+     "at": "Estes dues",
+     "wait": 800
+    },
+    {
+     "at": "Per a afegir una imatge",
+     "scroll": ".question-card[data-question='2']"
+    },
+    {
+     "at": "Per a afegir una imatge",
+     "wait": 600
+    },
+    {
+     "at": "Per a afegir una imatge",
+     "mark": [
+      "#img2"
+     ]
+    },
+    {
+     "at": "Per a afegir una imatge",
+     "wait": 800
+    },
+    {
+     "at": "EduHoot no guarda",
+     "wait": 1500
+    },
+    {
+     "at": "Per això convé",
+     "zoom": ".question-card[data-question='2'] .image-preview",
+     "factor": 1.5
+    },
+    {
+     "at": "Per això convé",
+     "wait": 2000
+    },
+    {
+     "at": "Wikimedia",
+     "zoom": ""
+    }
+   ]
+  },
+  {
+   "text": "En el camp de vídeo, podem posar un enllaç de YouTube. En la partida, el vídeo es reprodueix i, després, l'alumnat respon.",
+   "passos": [
+    {
+     "at": "En el camp de vídeo",
+     "scroll": ".question-card[data-question='2']"
+    },
+    {
+     "at": "En el camp de vídeo",
+     "wait": 600
+    },
+    {
+     "at": "En el camp de vídeo",
+     "mark": [
+      "#vid2"
+     ]
+    },
+    {
+     "at": "En el camp de vídeo",
+     "wait": 800
+    },
+    {
+     "at": "el vídeo es reprodueix",
+     "wait": 2000
+    }
+   ]
+  },
+  {
+   "text": "Abans d'usar-lo a classe, el provem en un mòbil. Així veiem com queda cada tipus en una pantalla menuda.",
+   "passos": []
+  },
+  {
+   "text": "Guardem. El qüestionari ja té preguntes dels huit tipus.",
+   "passos": [
+    {
+     "at": "Guardem",
+     "mark": [
+      "#save-bottom"
+     ]
+    },
+    {
+     "at": "Guardem",
+     "wait": 800
+    },
+    {
+     "at": "Guardem",
+     "click": "#save-bottom"
+    },
+    {
+     "at": "Guardem",
+     "wait": 3500
+    }
+   ]
+  }
+ ]
+}

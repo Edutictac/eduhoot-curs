@@ -10,7 +10,7 @@ Tenim la sala oberta. Ara entrem com ho faria l'alumnat, des d'un mòbil.
 
 [MOSTRAR — Pantalla dividida: sala (esquerra) i mòbil (dreta).]
 
-L'alumne obri eduhoot punt edutictac punt es, prem Jugar ara i escriu el PIN. També podria escanejar el codi QR.
+L'alumne obri eduhoot.edutictac.es, prem Jugar ara i escriu el PIN. També podria escanejar el codi QR.
 
 [MOSTRAR — Mòbil: «Jugar ara» → PIN → «Continua».]
 
@@ -50,7 +50,7 @@ En esta pregunta, l'alumne té un dubte i alça la mà. A la pantalla del docent
 
 [MOSTRAR — Mòbil: botó ✋; projector: icona ✋ al costat del nom (zoom).]
 
-I en esta altra s'equivoca. Fixa't que el missatge li diu que no és correcte.
+Després tria una resposta, però s'equivoca. Fixa't que el missatge li diu que no és correcte.
 
 [MOSTRAR — Mòbil: resposta → «Incorrecte!».]
 

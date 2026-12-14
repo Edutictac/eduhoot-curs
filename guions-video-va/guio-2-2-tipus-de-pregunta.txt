@@ -2,9 +2,9 @@ EduHoot té huit tipus de pregunta. Triar bé el tipus fa que la pregunta compro
 
 El més conegut és el de resposta única, que en EduHoot es diu Quiz. La resposta múltiple permet que n'hi haja diverses. Si l'alumnat només en marca algunes, té punts parcials. I el cert o fals té només dues opcions.
 
-En la resposta curta, l'alumnat escriu. Podem acceptar diverses formes, separades per una barra vertical: per exemple, mamífer i mamífers.
+En la resposta curta, l'alumnat escriu. Podem acceptar diverses formes, separades per una barra vertical: per exemple, vertebrats i vertebrat.
 
-En la numèrica, escriu un número, i podem acceptar un marge. Quantes potes té una aranya? Huit, sense marge.
+En la numèrica, escriu un número, i podem acceptar un marge. Quantes potes té una granota adulta? Quatre, sense marge.
 
 L'enquesta no té resposta correcta i no puntua. Va molt bé per a començar: què en sabeu, d'este tema?
 
@@ -20,4 +20,4 @@ En el camp de vídeo, podem posar un enllaç de YouTube. En la partida, el víde
 
 Abans d'usar-lo a classe, el provem en un mòbil. Així veiem com queda cada tipus en una pantalla menuda.
 
-Guardem. El qüestionari ja té preguntes de sis tipus diferents.
+Guardem. El qüestionari ja té preguntes dels huit tipus.

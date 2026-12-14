@@ -8,7 +8,7 @@
 
 En este vídeo llançarem una partida amb un qüestionari que ja està fet. No cal compte ni preparar res.
 
-Obrim eduhoot punt edutictac punt es i entrem en la Biblioteca.
+Obrim eduhoot.edutictac.es i entrem en la Biblioteca.
 
 [MOSTRAR — Portada → botó «Biblioteca».]
 

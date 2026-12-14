@@ -1,0 +1,617 @@
+{
+ "musica": true,
+ "veu": {
+  "motor": "matxa",
+  "veu": 7
+ },
+ "viewport": [
+  1280,
+  720
+ ],
+ "locale": "ca-ES",
+ "cursor": true,
+ "pronuncia": {
+  "eduhoot.edutictac.es": "eduhoot punt edutictac punt es",
+  "SCORM": "escorm",
+  "CSV": "ce ese ve",
+  "GIFT": "guift",
+  "XML": "ics eme ele",
+  "QR": "cu erra",
+  "PIN": "pin",
+  "PDF": "pe de efa",
+  "DOCX": "doc x",
+  "ODT": "o de te",
+  "DUA": "dua",
+  "IA": "i a",
+  "Time Attack": "tàim atac",
+  "Copilot": "Còupailot",
+  "LibreOffice": "Libre-Ofis",
+  "Word": "Güord",
+  "Quiz": "quis",
+  "quiz": "quis",
+  "Moodle": "Múdel"
+ },
+ "privacitat_js": "() => {\n  const st = document.getElementById('__cap_style') || Object.assign(document.createElement('style'), {id:'__cap_style'});\n  st.textContent = `[class*=stage-banner],[id*=stage-banner],.env-badge,.env-badge-tint,#stage-badge,#stage-notice,.stage-notice,#library-pagination-fixed,#creator-pager-fixed,.pagination-fixed{display:none!important}\n   .game-card:not(:has(a[href*=\"id=76\"])) .game-meta,.game-card:not(:has(a[href*=\"id=76\"])) .tag-wrap{filter:blur(7px)}`;\n  if (document.head && !st.parentNode) document.head.appendChild(st);\n  if (!document.body) return;\n  { const w2=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m; while((m=w2.nextNode())) if(/stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/.test(m.nodeValue)) m.nodeValue=m.nodeValue.replace(/\\s*·?\\s*stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/,''); }\n  { const w3=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m3; while((m3=w3.nextNode())) if(m3.nodeValue.includes('[Prova curs] ')) m3.nodeValue=m3.nodeValue.split('[Prova curs] ').join(''); }\n  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;\n  while ((n = w.nextNode())) if (n.nodeValue.includes('eduhoot-stage.edutictac.es')) n.nodeValue = n.nodeValue.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es');\n  document.querySelectorAll('input,textarea').forEach(i => { if (i.value && i.value.includes('eduhoot-stage.edutictac.es')) i.value = i.value.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  document.querySelectorAll('img').forEach(i => { if (i.src.includes('qrserver') && i.src.includes('eduhoot-stage')) i.src = i.src.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  { const OK = new Set(['1eso','2bat','2eso','3eso','4eso','angles','basica','biologia-geologia','catalan','ciencies-naturals','ciencies-socials','educacio-fisica','eso','espanol','fisica-quimica','geografia-historia','informatica','llengua-castellana','llengua-literatura','llengua-valenciana','matematiques','musica','primaria','secundaria','tecnologia','Tots']);\n    document.querySelectorAll('#tag-suggestions button.tag').forEach(b => { const t = b.textContent.trim(); if (!OK.has(t) && !/^Veure/.test(t)) b.style.display = 'none'; }); }\n}",
+ "blur": [],
+ "hide": [],
+ "portada": {
+  "titol": "Entrar i crear el teu qüestionari",
+  "subtitol": "Mòdul 2 · Curs obert d'EduHoot"
+ },
+ "final": {
+  "titol": "Curs d'EduHoot · CC BY-SA 4.0",
+  "subtitol": "Veu sintètica: Matxa-TTS (BSC · Projecte AINA)"
+ },
+ "blocs": [
+  {
+   "text": "Per a guardar els teus qüestionaris i editar-los quan vulgues, cal entrar amb el compte d'EduTicTac. Ho fem amb el botó Entrar, a dalt a la dreta.",
+   "passos": [
+    {
+     "at": "Per a guardar",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "summary.eta-chip"
+    },
+    {
+     "at": "Per a guardar",
+     "wait": 1500
+    },
+    {
+     "at": "Ho fem amb el botó",
+     "mark": [
+      "summary.eta-chip"
+     ]
+    },
+    {
+     "at": "Ho fem amb el botó",
+     "wait": 800
+    },
+    {
+     "at": "Ho fem amb el botó",
+     "mark": [
+      "summary.eta-chip"
+     ]
+    },
+    {
+     "at": "Ho fem amb el botó",
+     "wait": 800
+    },
+    {
+     "at": "Ho fem amb el botó",
+     "click": "summary.eta-chip"
+    },
+    {
+     "at": "Ho fem amb el botó",
+     "wait": 1200
+    }
+   ]
+  },
+  {
+   "text": "S'obri la pantalla d'EduTicTac. Escrivim l'usuari i la contrasenya, i continuem. És el mateix accés que el de la resta d'aplicacions d'EduTicTac.",
+   "passos": [
+    {
+     "at": "S'obri la pantalla",
+     "mark": [
+      "a.eta-item[href*='oidc/login']"
+     ]
+    },
+    {
+     "at": "S'obri la pantalla",
+     "wait": 800
+    },
+    {
+     "at": "S'obri la pantalla",
+     "mark": [
+      "a.eta-item[href*='oidc/login']"
+     ]
+    },
+    {
+     "at": "S'obri la pantalla",
+     "wait": 800
+    },
+    {
+     "at": "S'obri la pantalla",
+     "click": "a.eta-item[href*='oidc/login']"
+    },
+    {
+     "at": "S'obri la pantalla",
+     "wait": 1000
+    },
+    {
+     "at": "Escrivim",
+     "py": "login"
+    },
+    {
+     "at": "És el mateix accés",
+     "wait": 800
+    }
+   ]
+  },
+  {
+   "text": "Ja hem entrat. A dalt apareixen el nostre nom i el rol de professorat, i tres seccions noves: Partides, Deures i Preferències.",
+   "passos": [
+    {
+     "at": "Ja hem entrat",
+     "mark": [
+      "summary.eta-chip"
+     ]
+    },
+    {
+     "at": "Ja hem entrat",
+     "wait": 800
+    },
+    {
+     "at": "el rol de professorat",
+     "zoom": "summary.eta-chip",
+     "factor": 2.2
+    },
+    {
+     "at": "el rol de professorat",
+     "wait": 1500
+    },
+    {
+     "at": "tres seccions",
+     "zoom": ""
+    },
+    {
+     "at": "Partides",
+     "mark": [
+      "a.nav-games",
+      "a.nav-homework",
+      "#open-account"
+     ]
+    },
+    {
+     "at": "Partides",
+     "wait": 800
+    }
+   ]
+  },
+  {
+   "text": "Per a crear un qüestionari nou, premem Crear.",
+   "passos": [
+    {
+     "at": "Per a crear",
+     "mark": [
+      "#library-create"
+     ]
+    },
+    {
+     "at": "Per a crear",
+     "wait": 800
+    },
+    {
+     "at": "Per a crear",
+     "click": "#library-create"
+    },
+    {
+     "at": "Per a crear",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Primer, les dades del qüestionari. Un títol descriptiu, que ens permeta trobar-lo després: Els animals vertebrats, tercer de Primària.",
+   "passos": [
+    {
+     "at": "Un títol",
+     "mark": [
+      "#name"
+     ]
+    },
+    {
+     "at": "Un títol",
+     "wait": 800
+    },
+    {
+     "at": "Un títol",
+     "fill": "#name",
+     "text": "Els animals vertebrats · 3r de Primària"
+    },
+    {
+     "at": "Un títol",
+     "wait": 500
+    }
+   ]
+  },
+  {
+   "text": "Les etiquetes són obligatòries. En lloc d'escriure-les, triem les que ja existixen: primària, ciències naturals. Així evitem crear variants de la mateixa etiqueta.",
+   "passos": [
+    {
+     "at": "Les etiquetes",
+     "mark": [
+      "#tags"
+     ]
+    },
+    {
+     "at": "Les etiquetes",
+     "wait": 800
+    },
+    {
+     "at": "primària",
+     "mark": [
+      "#tag-suggestions button.tag:text-is('primaria')"
+     ]
+    },
+    {
+     "at": "primària",
+     "wait": 800
+    },
+    {
+     "at": "primària",
+     "click": "#tag-suggestions button.tag:text-is('primaria')"
+    },
+    {
+     "at": "primària",
+     "wait": 700
+    },
+    {
+     "at": "ciències naturals",
+     "mark": [
+      "#tag-suggestions button.tag:text-is('ciencies-naturals')"
+     ]
+    },
+    {
+     "at": "ciències naturals",
+     "wait": 800
+    },
+    {
+     "at": "ciències naturals",
+     "click": "#tag-suggestions button.tag:text-is('ciencies-naturals')"
+    },
+    {
+     "at": "ciències naturals",
+     "wait": 900
+    }
+   ]
+  },
+  {
+   "text": "La visibilitat decidix qui el veu. Amb Només jo, només el veiem nosaltres. Amb Per enllaç, no ix en el catàleg, però el pot jugar qui tinga l'enllaç. I amb Públic, apareix en el catàleg per a tots els docents. Mentre el preparem, el deixem en Només jo.",
+   "passos": [
+    {
+     "at": "La visibilitat",
+     "mark": [
+      "#visibility"
+     ]
+    },
+    {
+     "at": "La visibilitat",
+     "wait": 800
+    },
+    {
+     "at": "Amb Només jo",
+     "js": "()=>{const e=document.querySelector('#visibility'); e.value='private'; e.dispatchEvent(new Event('change',{bubbles:true}));}"
+    },
+    {
+     "at": "Amb Només jo",
+     "wait": 1200
+    },
+    {
+     "at": "Amb Per enllaç",
+     "js": "()=>{const e=document.querySelector('#visibility'); e.value='unlisted'; e.dispatchEvent(new Event('change',{bubbles:true}));}"
+    },
+    {
+     "at": "Amb Per enllaç",
+     "wait": 1500
+    },
+    {
+     "at": "I amb Públic",
+     "js": "()=>{const e=document.querySelector('#visibility'); e.value='public'; e.dispatchEvent(new Event('change',{bubbles:true}));}"
+    },
+    {
+     "at": "I amb Públic",
+     "wait": 1500
+    },
+    {
+     "at": "Mentre el preparem",
+     "js": "()=>{const e=document.querySelector('#visibility'); e.value='private'; e.dispatchEvent(new Event('change',{bubbles:true}));}"
+    },
+    {
+     "at": "Mentre el preparem",
+     "wait": 1200
+    }
+   ]
+  },
+  {
+   "text": "Si algun dia el fem públic, convé omplir les dades opcionals: l'idioma, la llicència i una descripció breu.",
+   "passos": [
+    {
+     "at": "Si algun dia",
+     "mark": [
+      "#language",
+      "#license",
+      "#description"
+     ]
+    },
+    {
+     "at": "Si algun dia",
+     "wait": 800
+    },
+    {
+     "at": "Si algun dia",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Ara, les preguntes. Escrivim l'enunciat: Quin d'estos animals és un mamífer?",
+   "passos": [
+    {
+     "at": "Escrivim l'enunciat",
+     "mark": [
+      "#q1"
+     ]
+    },
+    {
+     "at": "Escrivim l'enunciat",
+     "wait": 800
+    },
+    {
+     "at": "Escrivim l'enunciat",
+     "fill": "#q1",
+     "text": "Quin d'estos animals és un mamífer?"
+    },
+    {
+     "at": "Escrivim l'enunciat",
+     "wait": 500
+    }
+   ]
+  },
+  {
+   "text": "Escrivim les quatre respostes: dofí, tauró, pingüí i tortuga marina. Tots viuen en l'aigua, i això obliga a pensar. Marquem la correcta, el dofí, dins de la mateixa resposta.",
+   "passos": [
+    {
+     "at": "Escrivim les quatre",
+     "mark": [
+      "[id='1a1']"
+     ]
+    },
+    {
+     "at": "Escrivim les quatre",
+     "wait": 800
+    },
+    {
+     "at": "Escrivim les quatre",
+     "fill": "[id='1a1']",
+     "text": "Dofí"
+    },
+    {
+     "at": "Escrivim les quatre",
+     "wait": 200
+    },
+    {
+     "at": "Escrivim les quatre",
+     "mark": [
+      "[id='1a2']"
+     ]
+    },
+    {
+     "at": "Escrivim les quatre",
+     "wait": 800
+    },
+    {
+     "at": "Escrivim les quatre",
+     "fill": "[id='1a2']",
+     "text": "Tauró"
+    },
+    {
+     "at": "Escrivim les quatre",
+     "wait": 200
+    },
+    {
+     "at": "Escrivim les quatre",
+     "mark": [
+      "[id='1a3']"
+     ]
+    },
+    {
+     "at": "Escrivim les quatre",
+     "wait": 800
+    },
+    {
+     "at": "Escrivim les quatre",
+     "fill": "[id='1a3']",
+     "text": "Pingüí"
+    },
+    {
+     "at": "Escrivim les quatre",
+     "wait": 200
+    },
+    {
+     "at": "Escrivim les quatre",
+     "mark": [
+      "[id='1a4']"
+     ]
+    },
+    {
+     "at": "Escrivim les quatre",
+     "wait": 800
+    },
+    {
+     "at": "Escrivim les quatre",
+     "fill": "[id='1a4']",
+     "text": "Tortuga marina"
+    },
+    {
+     "at": "Escrivim les quatre",
+     "wait": 400
+    },
+    {
+     "at": "Marquem la correcta",
+     "mark": [
+      "input.answer-check[data-answer='1']"
+     ]
+    },
+    {
+     "at": "Marquem la correcta",
+     "wait": 800
+    },
+    {
+     "at": "Marquem la correcta",
+     "click": "input.answer-check[data-answer='1']"
+    },
+    {
+     "at": "Marquem la correcta",
+     "wait": 600
+    },
+    {
+     "at": "dins de la mateixa",
+     "mark": [
+      ".question-card[data-question='1'] .answers"
+     ]
+    },
+    {
+     "at": "dins de la mateixa",
+     "wait": 800
+    },
+    {
+     "at": "dins de la mateixa",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "El temps, per defecte, és de vint segons. Per a esta pregunta, n'hi ha prou.",
+   "passos": [
+    {
+     "at": "El temps",
+     "mark": [
+      "#time1"
+     ]
+    },
+    {
+     "at": "El temps",
+     "wait": 800
+    },
+    {
+     "at": "El temps",
+     "wait": 2200
+    }
+   ]
+  },
+  {
+   "text": "Afegim una segona pregunta, de cert o fals: Les aus tenen plomes.",
+   "passos": [
+    {
+     "at": "Afegim una segona",
+     "mark": [
+      "button:has-text('Afegir pregunta')"
+     ]
+    },
+    {
+     "at": "Afegim una segona",
+     "wait": 800
+    },
+    {
+     "at": "Afegim una segona",
+     "click": "button:has-text('Afegir pregunta')"
+    },
+    {
+     "at": "Afegim una segona",
+     "wait": 1200
+    },
+    {
+     "at": "de cert o fals",
+     "scroll": ".question-card[data-question='2']"
+    },
+    {
+     "at": "de cert o fals",
+     "mark": [
+      "#type2"
+     ]
+    },
+    {
+     "at": "de cert o fals",
+     "wait": 800
+    },
+    {
+     "at": "de cert o fals",
+     "js": "()=>{const e=document.querySelector('#type2'); e.value='true-false'; e.dispatchEvent(new Event('change',{bubbles:true}));}"
+    },
+    {
+     "at": "de cert o fals",
+     "wait": 1200
+    },
+    {
+     "at": "Les aus tenen plomes",
+     "mark": [
+      "#q2"
+     ]
+    },
+    {
+     "at": "Les aus tenen plomes",
+     "wait": 800
+    },
+    {
+     "at": "Les aus tenen plomes",
+     "fill": "#q2",
+     "text": "Les aus tenen plomes."
+    },
+    {
+     "at": "Les aus tenen plomes",
+     "wait": 500
+    }
+   ]
+  },
+  {
+   "text": "Abans de guardar, el provem. Jugar sense guardar l'obri directament per a jugar-lo, i podem comprovar com es veu en un mòbil.",
+   "passos": [
+    {
+     "at": "Abans de guardar",
+     "mark": [
+      "button:has-text('Jugar sense guardar')"
+     ]
+    },
+    {
+     "at": "Abans de guardar",
+     "wait": 800
+    },
+    {
+     "at": "podem comprovar",
+     "wait": 2000
+    }
+   ]
+  },
+  {
+   "text": "Quan estiga bé, premem Guardar quiz. Si faltara alguna cosa, un avís ens diria què.",
+   "passos": [
+    {
+     "at": "premem Guardar quiz",
+     "mark": [
+      "#save-bottom"
+     ]
+    },
+    {
+     "at": "premem Guardar quiz",
+     "wait": 800
+    },
+    {
+     "at": "premem Guardar quiz",
+     "click": "#save-bottom"
+    },
+    {
+     "at": "premem Guardar quiz",
+     "wait": 3500
+    }
+   ]
+  },
+  {
+   "text": "Ja el tenim en la biblioteca, amb la seua fila de botons: jugar, mode individual, targetes, multijugador, deures, exportar, editar, copiar i esborrar. Els anirem veient al llarg del curs.",
+   "passos": [
+    {
+     "at": "Ja el tenim",
+     "scroll": "#game-list .game-card"
+    },
+    {
+     "at": "amb la seua fila",
+     "zoom": "#game-list .game-card:first-child .game-actions",
+     "factor": 1.7
+    },
+    {
+     "at": "amb la seua fila",
+     "wait": 3500
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,710 @@
+{
+ "musica": true,
+ "veu": {
+  "motor": "matxa",
+  "veu": 7
+ },
+ "viewport": [
+  1280,
+  720
+ ],
+ "locale": "ca-ES",
+ "cursor": true,
+ "pronuncia": {
+  "eduhoot.edutictac.es": "eduhoot punt edutictac punt es",
+  "SCORM": "escorm",
+  "CSV": "ce ese ve",
+  "GIFT": "guift",
+  "XML": "ics eme ele",
+  "QR": "cu erra",
+  "PIN": "pin",
+  "PDF": "pe de efa",
+  "DOCX": "doc x",
+  "ODT": "o de te",
+  "DUA": "dua",
+  "IA": "i a",
+  "Time Attack": "tàim atac",
+  "Copilot": "Còupailot",
+  "LibreOffice": "Libre-Ofis",
+  "Word": "Güord",
+  "Quiz": "quis",
+  "quiz": "quis",
+  "Moodle": "Múdel"
+ },
+ "privacitat_js": "() => { try { (() => {\n  const st = document.getElementById('__cap_style') || Object.assign(document.createElement('style'), {id:'__cap_style'});\n  st.textContent = `[class*=stage-banner],[id*=stage-banner],.env-badge,.env-badge-tint,#stage-badge,#stage-notice,.stage-notice,#library-pagination-fixed,#creator-pager-fixed,.pagination-fixed{display:none!important}\n   .game-card:not(:has(a[href*=\"id=76\"])) .game-meta,.game-card:not(:has(a[href*=\"id=76\"])) .tag-wrap{filter:blur(7px)}`;\n  if (document.head && !st.parentNode) document.head.appendChild(st);\n  if (!document.body) return;\n  { const w2=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m; while((m=w2.nextNode())) if(/stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/.test(m.nodeValue)) m.nodeValue=m.nodeValue.replace(/\\s*·?\\s*stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/,''); }\n  { const w3=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m3; while((m3=w3.nextNode())) if(m3.nodeValue.includes('[Prova curs] ')) m3.nodeValue=m3.nodeValue.split('[Prova curs] ').join(''); }\n  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;\n  while ((n = w.nextNode())) if (n.nodeValue.includes('eduhoot-stage.edutictac.es')) n.nodeValue = n.nodeValue.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es');\n  document.querySelectorAll('input,textarea').forEach(i => { if (i.value && i.value.includes('eduhoot-stage.edutictac.es')) i.value = i.value.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  document.querySelectorAll('img').forEach(i => { if (i.src.includes('qrserver') && i.src.includes('eduhoot-stage')) i.src = i.src.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  { const OK = new Set(['1eso','2bat','2eso','3eso','4eso','angles','basica','biologia-geologia','catalan','ciencies-naturals','ciencies-socials','educacio-fisica','eso','espanol','fisica-quimica','geografia-historia','informatica','llengua-castellana','llengua-literatura','llengua-valenciana','matematiques','musica','primaria','secundaria','tecnologia','Tots']);\n    document.querySelectorAll('#tag-suggestions button.tag').forEach(b => { const t = b.textContent.trim(); if (!OK.has(t) && !/^Veure/.test(t)) b.style.display = 'none'; }); }\n})(); } catch (e) {} try { (() => { const amaga = e => e && e.style.setProperty('visibility','hidden','important');\n ['#nav-notification-popover-container','#nav-message-popover-container','.usermenu','.avatars','[data-region=courseindex]','#theme_boost-drawers-courseindex','.popover-region','[data-region=notifications]','[data-region=messages]','.userpicture','.theme-alert, .alert-info.alert-block'].forEach(s => document.querySelectorAll(s).forEach(amaga)); })(); } catch (e) {} }",
+ "blur": [],
+ "hide": [],
+ "portada": {
+  "titol": "Resultats, Aules i paper",
+  "subtitol": "Mòdul 5 · Curs obert d'EduHoot"
+ },
+ "final": {
+  "titol": "Curs d'EduHoot · CC BY-SA 4.0",
+  "subtitol": "Veu sintètica: Matxa-TTS (BSC · Projecte AINA)"
+ },
+ "blocs": [
+  {
+   "text": "Quan una partida acaba, les respostes de l'alumnat continuen sent útils. Si hem entrat amb el compte, les trobem en Partides.",
+   "passos": [
+    {
+     "at": "Quan una partida",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "a.nav-games"
+    },
+    {
+     "at": "Quan una partida",
+     "wait": 1200
+    },
+    {
+     "at": "Si hem entrat",
+     "mark": [
+      "a.nav-games"
+     ]
+    },
+    {
+     "at": "Si hem entrat",
+     "wait": 800
+    },
+    {
+     "at": "en Partides",
+     "mark": [
+      "a.nav-games"
+     ]
+    },
+    {
+     "at": "en Partides",
+     "wait": 800
+    },
+    {
+     "at": "en Partides",
+     "click": "a.nav-games"
+    },
+    {
+     "at": "en Partides",
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "text": "Cada targeta és una partida. Amb Resultats veiem el detall per alumne i per pregunta, i el podem descarregar. EduHoot les guarda noranta dies, però quan ja no les necessitem, convé esborrar-les.",
+   "passos": [
+    {
+     "at": "Cada targeta",
+     "mark": [
+      "#ptCards"
+     ]
+    },
+    {
+     "at": "Cada targeta",
+     "wait": 800
+    },
+    {
+     "at": "Cada targeta",
+     "wait": 1500
+    },
+    {
+     "at": "Amb Resultats",
+     "mark": [
+      "#ptCards .game-card:has-text('3r de Primària') button:has-text('Resultats') >> nth=0"
+     ]
+    },
+    {
+     "at": "Amb Resultats",
+     "wait": 800
+    },
+    {
+     "at": "Amb Resultats",
+     "mark": [
+      "#ptCards .game-card:has-text('3r de Primària') button:has-text('Resultats') >> nth=0"
+     ]
+    },
+    {
+     "at": "Amb Resultats",
+     "wait": 800
+    },
+    {
+     "at": "Amb Resultats",
+     "click": "#ptCards .game-card:has-text('3r de Primària') button:has-text('Resultats') >> nth=0"
+    },
+    {
+     "at": "Amb Resultats",
+     "wait": 3500
+    },
+    {
+     "at": "noranta dies",
+     "wait": 2500
+    },
+    {
+     "at": "convé esborrar-les",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Més que la classificació, mirem quines preguntes ha fallat més gent, i quina resposta incorrecta s'ha triat més. Eixa és la idea que cal tornar a treballar.",
+   "passos": [
+    {
+     "at": "Més que la classificació",
+     "wait": 3500
+    },
+    {
+     "at": "Eixa és la idea",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Un qüestionari d'EduHoot també es pot portar a altres llocs. El botó d'exportar té cinc grups d'opcions: CSV i Moodle, PDF, Word, LibreOffice i SCORM.",
+   "passos": [
+    {
+     "at": "Un qüestionari",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "#game-list .game-card"
+    },
+    {
+     "at": "Un qüestionari",
+     "wait": 1500
+    },
+    {
+     "at": "Un qüestionari",
+     "js": "()=>document.querySelector('#library').scrollIntoView({block:'start'})"
+    },
+    {
+     "at": "Un qüestionari",
+     "wait": 600
+    },
+    {
+     "at": "El botó d'exportar",
+     "mark": [
+      ".game-card:has(a[href*='id=76']) label.export-icon"
+     ]
+    },
+    {
+     "at": "El botó d'exportar",
+     "wait": 800
+    },
+    {
+     "at": "té cinc grups",
+     "js": "()=>{const c=document.querySelector(\".game-card:has(a[href*='id=76'])\");const s=c.querySelector('.export-icon__select');const r=c.querySelector('.export-icon').getBoundingClientRect();const d=document.createElement('div');d.id='__llista';d.style.cssText=`position:fixed;left:${Math.min(r.left,innerWidth-260)}px;top:${r.bottom+2}px;width:250px;background:#fff;color:#111;border:1px solid #888;box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:2147483600;font:15px system-ui;max-height:${innerHeight-r.bottom-10}px;overflow:hidden`;s.querySelectorAll('optgroup').forEach(g=>{const h=document.createElement('div');h.textContent=g.label;h.style.cssText='padding:5px 10px;font-weight:700;background:#eef;color:#223';d.appendChild(h);g.querySelectorAll('option').forEach(o=>{const x=document.createElement('div');x.textContent=o.text;x.style.cssText='padding:4px 18px';d.appendChild(x)})});document.body.appendChild(d)}"
+    },
+    {
+     "at": "té cinc grups",
+     "wait": 600
+    },
+    {
+     "at": "té cinc grups",
+     "wait": 3500
+    },
+    {
+     "at": "SCORM",
+     "js": "()=>{const d=document.getElementById('__llista'); if(d) d.remove()}"
+    },
+    {
+     "at": "SCORM",
+     "wait": 100
+    }
+   ]
+  },
+  {
+   "text": "Per a portar les preguntes al banc d'Aules, triem Exportar XML de Moodle.",
+   "passos": [
+    {
+     "at": "Per a portar",
+     "mark": [
+      ".game-card:has(a[href*='id=76']) label.export-icon"
+     ]
+    },
+    {
+     "at": "Per a portar",
+     "wait": 800
+    },
+    {
+     "at": "triem Exportar",
+     "wait": 900
+    },
+    {
+     "at": "triem Exportar",
+     "py": "exporta",
+     "valor": "moodle",
+     "nom": "xml"
+    },
+    {
+     "at": "triem Exportar",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "En Aules, obrim el banc de preguntes, triem Importa, el format XML de Moodle, i pugem el fitxer.",
+   "passos": [
+    {
+     "at": "En Aules",
+     "goto": "{AULES}/question/edit.php?cmid={AULES_XML}&lang=ca_valencia",
+     "until": "load",
+     "espera": "#region-main"
+    },
+    {
+     "at": "En Aules",
+     "wait": 2500
+    },
+    {
+     "at": "obrim el banc",
+     "mark": [
+      ".tertiary-navigation"
+     ]
+    },
+    {
+     "at": "obrim el banc",
+     "wait": 800
+    },
+    {
+     "at": "obrim el banc",
+     "wait": 1500
+    },
+    {
+     "at": "triem Importa",
+     "goto": "{AULES}/question/bank/importquestions/import.php?cmid={AULES_XML}&lang=ca_valencia",
+     "until": "load",
+     "espera": "#id_format_xml"
+    },
+    {
+     "at": "triem Importa",
+     "wait": 2500
+    },
+    {
+     "at": "el format XML",
+     "mark": [
+      "label:has(#id_format_xml)"
+     ]
+    },
+    {
+     "at": "el format XML",
+     "wait": 800
+    },
+    {
+     "at": "el format XML",
+     "click": "label:has(#id_format_xml)"
+    },
+    {
+     "at": "el format XML",
+     "wait": 900
+    },
+    {
+     "at": "pugem el fitxer",
+     "py": "aules_puja",
+     "boto": ".fp-btn-choose",
+     "fitxer": "{FITXERS}/vertebrats-moodle.xml"
+    },
+    {
+     "at": "Importa",
+     "mark": [
+      "#id_submitbutton"
+     ]
+    },
+    {
+     "at": "Importa",
+     "wait": 800
+    },
+    {
+     "at": "Importa",
+     "click": "#id_submitbutton"
+    },
+    {
+     "at": "Importa",
+     "wait": 3500
+    },
+    {
+     "at": "Importa",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "Les preguntes ja són en Aules, i les podem usar en qualsevol qüestionari, amb les opcions d'Aules.",
+   "passos": [
+    {
+     "at": "Les preguntes ja són",
+     "mark": [
+      "input[value='Continua'], button:has-text('Continua'), a:has-text('Continua')"
+     ]
+    },
+    {
+     "at": "Les preguntes ja són",
+     "wait": 800
+    },
+    {
+     "at": "Les preguntes ja són",
+     "mark": [
+      "input[value='Continua'], button:has-text('Continua'), a:has-text('Continua')"
+     ]
+    },
+    {
+     "at": "Les preguntes ja són",
+     "wait": 800
+    },
+    {
+     "at": "Les preguntes ja són",
+     "click": "input[value='Continua'], button:has-text('Continua'), a:has-text('Continua')"
+    },
+    {
+     "at": "Les preguntes ja són",
+     "wait": 4000
+    },
+    {
+     "at": "les podem usar",
+     "mark": [
+      "#region-main"
+     ]
+    },
+    {
+     "at": "les podem usar",
+     "wait": 800
+    },
+    {
+     "at": "les podem usar",
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "text": "L'altra opció és el paquet SCORM. L'alumnat juga dins d'Aules en el mode individual, i la nota passa al qualificador. El qüestionari ha de ser públic o per enllaç.",
+   "passos": [
+    {
+     "at": "L'altra opció",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "#game-list .game-card"
+    },
+    {
+     "at": "L'altra opció",
+     "wait": 1500
+    },
+    {
+     "at": "L'altra opció",
+     "js": "()=>document.querySelector('#library').scrollIntoView({block:'start'})"
+    },
+    {
+     "at": "L'altra opció",
+     "wait": 600
+    },
+    {
+     "at": "L'alumnat juga",
+     "mark": [
+      ".game-card:has(a[href*='id=76']) label.export-icon"
+     ]
+    },
+    {
+     "at": "L'alumnat juga",
+     "wait": 800
+    },
+    {
+     "at": "L'alumnat juga",
+     "js": "()=>{const c=document.querySelector(\".game-card:has(a[href*='id=76'])\");const s=c.querySelector('.export-icon__select');const r=c.querySelector('.export-icon').getBoundingClientRect();const d=document.createElement('div');d.id='__llista';d.style.cssText=`position:fixed;left:${Math.min(r.left,innerWidth-260)}px;top:${r.bottom+2}px;width:250px;background:#fff;color:#111;border:1px solid #888;box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:2147483600;font:15px system-ui;max-height:${innerHeight-r.bottom-10}px;overflow:hidden`;s.querySelectorAll('optgroup').forEach(g=>{const h=document.createElement('div');h.textContent=g.label;h.style.cssText='padding:5px 10px;font-weight:700;background:#eef;color:#223';d.appendChild(h);g.querySelectorAll('option').forEach(o=>{const x=document.createElement('div');x.textContent=o.text;x.style.cssText='padding:4px 18px';d.appendChild(x)})});document.body.appendChild(d)}"
+    },
+    {
+     "at": "L'alumnat juga",
+     "wait": 600
+    },
+    {
+     "at": "el mode individual",
+     "wait": 2500
+    },
+    {
+     "at": "El qüestionari ha de ser",
+     "js": "()=>{const d=document.getElementById('__llista'); if(d) d.remove()}"
+    },
+    {
+     "at": "El qüestionari ha de ser",
+     "wait": 100
+    },
+    {
+     "at": "El qüestionari ha de ser",
+     "py": "exporta",
+     "valor": "scorm-12",
+     "nom": "scorm"
+    },
+    {
+     "at": "El qüestionari ha de ser",
+     "wait": 2000
+    }
+   ]
+  },
+  {
+   "text": "En Aules afegim una activitat Paquet SCORM i hi pugem el fitxer.",
+   "passos": [
+    {
+     "at": "En Aules afegim",
+     "goto": "{AULES}/course/modedit.php?add=scorm&course={AULES_CURS}&section=0&return=0&lang=ca_valencia",
+     "until": "load",
+     "espera": "#id_name"
+    },
+    {
+     "at": "En Aules afegim",
+     "wait": 2500
+    },
+    {
+     "at": "En Aules afegim",
+     "mark": [
+      "#id_name"
+     ]
+    },
+    {
+     "at": "En Aules afegim",
+     "wait": 800
+    },
+    {
+     "at": "En Aules afegim",
+     "fill": "#id_name",
+     "text": "EduHoot SCORM — esborrar"
+    },
+    {
+     "at": "En Aules afegim",
+     "wait": 400
+    },
+    {
+     "at": "En Aules afegim",
+     "js": "()=>{document.querySelector('#id_visible').value='0'}"
+    },
+    {
+     "at": "En Aules afegim",
+     "wait": 200
+    },
+    {
+     "at": "hi pugem el fitxer",
+     "py": "aules_puja",
+     "boto": "#fitem_id_packagefile .fp-btn-add",
+     "fitxer": "{FITXERS}/vertebrats-scorm12.zip"
+    },
+    {
+     "at": "hi pugem el fitxer",
+     "mark": [
+      "#id_submitbutton"
+     ]
+    },
+    {
+     "at": "hi pugem el fitxer",
+     "wait": 800
+    },
+    {
+     "at": "hi pugem el fitxer",
+     "click": "#id_submitbutton"
+    },
+    {
+     "at": "hi pugem el fitxer",
+     "wait": 4500
+    },
+    {
+     "at": "hi pugem el fitxer",
+     "mark": [
+      "#region-main input[type=submit], #region-main button[type=submit]"
+     ]
+    },
+    {
+     "at": "hi pugem el fitxer",
+     "wait": 800
+    },
+    {
+     "at": "hi pugem el fitxer",
+     "click": "#region-main input[type=submit], #region-main button[type=submit]"
+    },
+    {
+     "at": "hi pugem el fitxer",
+     "wait": 12000
+    },
+    {
+     "at": "hi pugem el fitxer",
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "text": "I si a l'aula no hi ha dispositius per a l'alumnat? Tenim el mode paper. Primer, la plantilla. Triem Plantilla de paper.",
+   "passos": [
+    {
+     "at": "I si a l'aula",
+     "goto": "https://eduhoot-stage.edutictac.es/create/?lang=va",
+     "until": "load",
+     "espera": "#game-list .game-card"
+    },
+    {
+     "at": "I si a l'aula",
+     "wait": 1500
+    },
+    {
+     "at": "I si a l'aula",
+     "js": "()=>document.querySelector('#library').scrollIntoView({block:'start'})"
+    },
+    {
+     "at": "I si a l'aula",
+     "wait": 600
+    },
+    {
+     "at": "Tenim el mode paper",
+     "mark": [
+      ".game-card:has(a[href*='id=76']) label.export-icon"
+     ]
+    },
+    {
+     "at": "Tenim el mode paper",
+     "wait": 800
+    },
+    {
+     "at": "Triem Plantilla",
+     "py": "obri_paper"
+    },
+    {
+     "at": "Triem Plantilla",
+     "mark": [
+      ".paper-dialog"
+     ]
+    },
+    {
+     "at": "Triem Plantilla",
+     "wait": 800
+    },
+    {
+     "at": "Triem Plantilla",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Triem l'ordre del qüestionari, perquè coincidisca amb la projecció, i el marcatge: per exemple, per formes. Generem el PDF i l'imprimim.",
+   "passos": [
+    {
+     "at": "Triem l'ordre",
+     "mark": [
+      "#paper-order"
+     ]
+    },
+    {
+     "at": "Triem l'ordre",
+     "wait": 800
+    },
+    {
+     "at": "el marcatge",
+     "mark": [
+      "#paper-marking"
+     ]
+    },
+    {
+     "at": "el marcatge",
+     "wait": 800
+    },
+    {
+     "at": "per formes",
+     "js": "()=>{const e=document.querySelector('#paper-marking'); e.value='shape'; e.dispatchEvent(new Event('change',{bubbles:true}))}"
+    },
+    {
+     "at": "per formes",
+     "wait": 1200
+    },
+    {
+     "at": "Generem el PDF",
+     "mark": [
+      "#paper-generate"
+     ]
+    },
+    {
+     "at": "Generem el PDF",
+     "wait": 800
+    },
+    {
+     "at": "Generem el PDF",
+     "wait": 900
+    },
+    {
+     "at": "Generem el PDF",
+     "py": "genera_paper"
+    },
+    {
+     "at": "l'imprimim",
+     "py": "mostra_pdf"
+    },
+    {
+     "at": "l'imprimim",
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "text": "Després, en la sala, triem el mode Només projecció. No hi ha PIN: projectem les preguntes i l'alumnat respon en el paper. O alçant una targeta amb la forma de la resposta.",
+   "passos": [
+    {
+     "at": "Després, en la sala",
+     "py": "tanca_pdf"
+    },
+    {
+     "at": "Després, en la sala",
+     "goto": "https://eduhoot-stage.edutictac.es/host/?id=76&lang=va",
+     "until": "load",
+     "espera": "#gamePinText"
+    },
+    {
+     "at": "Després, en la sala",
+     "wait": 2000
+    },
+    {
+     "at": "el mode Només projecció",
+     "mark": [
+      "#opt-mode"
+     ]
+    },
+    {
+     "at": "el mode Només projecció",
+     "wait": 800
+    },
+    {
+     "at": "el mode Només projecció",
+     "js": "()=>{const e=document.querySelector('#opt-mode'); e.selectedIndex=2; e.dispatchEvent(new Event('change',{bubbles:true}));}"
+    },
+    {
+     "at": "el mode Només projecció",
+     "wait": 1800
+    },
+    {
+     "at": "No hi ha PIN",
+     "wait": 2500
+    },
+    {
+     "at": "projectem les preguntes",
+     "mark": [
+      "#start"
+     ]
+    },
+    {
+     "at": "projectem les preguntes",
+     "wait": 800
+    },
+    {
+     "at": "projectem les preguntes",
+     "mark": [
+      "#start"
+     ]
+    },
+    {
+     "at": "projectem les preguntes",
+     "wait": 800
+    },
+    {
+     "at": "projectem les preguntes",
+     "click": "#start"
+    },
+    {
+     "at": "projectem les preguntes",
+     "wait": 6000
+    },
+    {
+     "at": "una targeta amb la forma",
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "text": "Del mateix desplegable podem traure també un PDF sense respostes per a una prova escrita, o un document de Word o de LibreOffice per a editar-lo.",
+   "passos": []
+  }
+ ]
+}

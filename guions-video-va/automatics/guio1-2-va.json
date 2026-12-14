@@ -1,0 +1,781 @@
+{
+ "musica": true,
+ "veu": {
+  "motor": "matxa",
+  "veu": 7
+ },
+ "viewport": [
+  1280,
+  720
+ ],
+ "locale": "ca-ES",
+ "cursor": true,
+ "pronuncia": {
+  "eduhoot.edutictac.es": "eduhoot punt edutictac punt es",
+  "SCORM": "escorm",
+  "CSV": "ce ese ve",
+  "GIFT": "guift",
+  "XML": "ics eme ele",
+  "QR": "cu erra",
+  "PIN": "pin",
+  "PDF": "pe de efa",
+  "DOCX": "doc x",
+  "ODT": "o de te",
+  "DUA": "dua",
+  "IA": "i a",
+  "Time Attack": "tàim atac",
+  "Copilot": "Còupailot",
+  "LibreOffice": "Libre-Ofis",
+  "Word": "Güord",
+  "Quiz": "quis",
+  "quiz": "quis",
+  "Moodle": "Múdel"
+ },
+ "privacitat_js": "() => {\n  const st = document.getElementById('__cap_style') || Object.assign(document.createElement('style'), {id:'__cap_style'});\n  st.textContent = `[class*=stage-banner],[id*=stage-banner],.env-badge,.env-badge-tint,#stage-badge,#stage-notice,.stage-notice,#library-pagination-fixed,#creator-pager-fixed,.pagination-fixed{display:none!important}\n   .game-card:not(:has(a[href*=\"id=76\"])) .game-meta,.game-card:not(:has(a[href*=\"id=76\"])) .tag-wrap{filter:blur(7px)}`;\n  if (document.head && !st.parentNode) document.head.appendChild(st);\n  if (!document.body) return;\n  { const w2=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m; while((m=w2.nextNode())) if(/stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/.test(m.nodeValue)) m.nodeValue=m.nodeValue.replace(/\\s*·?\\s*stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/,''); }\n  { const w3=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m3; while((m3=w3.nextNode())) if(m3.nodeValue.includes('[Prova curs] ')) m3.nodeValue=m3.nodeValue.split('[Prova curs] ').join(''); }\n  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;\n  while ((n = w.nextNode())) if (n.nodeValue.includes('eduhoot-stage.edutictac.es')) n.nodeValue = n.nodeValue.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es');\n  document.querySelectorAll('input,textarea').forEach(i => { if (i.value && i.value.includes('eduhoot-stage.edutictac.es')) i.value = i.value.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  document.querySelectorAll('img').forEach(i => { if (i.src.includes('qrserver') && i.src.includes('eduhoot-stage')) i.src = i.src.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  { const OK = new Set(['1eso','2bat','2eso','3eso','4eso','angles','basica','biologia-geologia','catalan','ciencies-naturals','ciencies-socials','educacio-fisica','eso','espanol','fisica-quimica','geografia-historia','informatica','llengua-castellana','llengua-literatura','llengua-valenciana','matematiques','musica','primaria','secundaria','tecnologia','Tots']);\n    document.querySelectorAll('#tag-suggestions button.tag').forEach(b => { const t = b.textContent.trim(); if (!OK.has(t) && !/^Veure/.test(t)) b.style.display = 'none'; }); }\n}",
+ "blur": [],
+ "hide": [],
+ "portada": {
+  "titol": "Una partida de principi a fi",
+  "subtitol": "Mòdul 1 · Curs obert d'EduHoot"
+ },
+ "final": {
+  "titol": "Curs d'EduHoot · CC BY-SA 4.0",
+  "subtitol": "Veu sintètica: Matxa-TTS (BSC · Projecte AINA)"
+ },
+ "blocs": [
+  {
+   "text": "Tenim la sala oberta. Ara entrem com ho faria l'alumnat, des d'un mòbil.",
+   "passos": [
+    {
+     "at": "Tenim la sala",
+     "goto": "https://eduhoot-stage.edutictac.es/host/?id={QUIZ}&lang=va",
+     "until": "load",
+     "espera": "#gamePinText"
+    },
+    {
+     "at": "Tenim la sala",
+     "wait": 2000
+    },
+    {
+     "at": "Tenim la sala",
+     "py": "pin"
+    },
+    {
+     "at": "Tenim la sala",
+     "js": "()=>{const e=document.querySelector('#opt-time'); e.value='120'; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}"
+    },
+    {
+     "at": "Tenim la sala",
+     "wait": 100
+    },
+    {
+     "at": "Tenim la sala",
+     "mark": [
+      "#opt-name-mode label:has-text('Aleatori')"
+     ]
+    },
+    {
+     "at": "Tenim la sala",
+     "wait": 800
+    },
+    {
+     "at": "Tenim la sala",
+     "click": "#opt-name-mode label:has-text('Aleatori')"
+    },
+    {
+     "at": "Tenim la sala",
+     "wait": 800
+    },
+    {
+     "at": "Ara entrem",
+     "goto": "https://eduhoot-stage.edutictac.es/?lang=va",
+     "until": "load",
+     "espera": "a.btn.primary[href='/join.html']",
+     "on": "m"
+    },
+    {
+     "at": "Ara entrem",
+     "wait": 1000,
+     "on": "m"
+    },
+    {
+     "at": "Ara entrem",
+     "mobil_mostra": 1
+    }
+   ]
+  },
+  {
+   "text": "L'alumne obri eduhoot.edutictac.es, prem Jugar ara i escriu el PIN. També podria escanejar el codi QR.",
+   "passos": [
+    {
+     "at": "prem Jugar ara",
+     "mark": [
+      "a.btn.primary[href='/join.html']"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "prem Jugar ara",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "prem Jugar ara",
+     "mark": [
+      "a.btn.primary[href='/join.html']"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "prem Jugar ara",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "prem Jugar ara",
+     "click": "a.btn.primary[href='/join.html']",
+     "on": "m"
+    },
+    {
+     "at": "prem Jugar ara",
+     "wait": 1500,
+     "on": "m"
+    },
+    {
+     "at": "escriu el PIN",
+     "mark": [
+      "#pinModalInput"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "escriu el PIN",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "escriu el PIN",
+     "fill": "#pinModalInput",
+     "text": "{pin}",
+     "delay": 120,
+     "on": "m"
+    },
+    {
+     "at": "escanejar",
+     "mark": [
+      "#pinModalSubmit"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "escanejar",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "escanejar",
+     "click": "#pinModalSubmit",
+     "on": "m"
+    },
+    {
+     "at": "escanejar",
+     "wait": 2500,
+     "on": "m"
+    }
+   ]
+  },
+  {
+   "text": "Com que hem triat noms aleatoris, el nom ja ve posat. Només ha de triar una icona i prémer Entrar.",
+   "passos": [
+    {
+     "at": "el nom ja ve posat",
+     "wait": 1800
+    },
+    {
+     "at": "triar una icona",
+     "mark": [
+      "#icon-picker button >> nth=3"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "triar una icona",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "triar una icona",
+     "click": "#icon-picker button >> nth=3",
+     "on": "m"
+    },
+    {
+     "at": "triar una icona",
+     "wait": 900,
+     "on": "m"
+    },
+    {
+     "at": "prémer Entrar",
+     "mark": [
+      "#joinButton"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "prémer Entrar",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "prémer Entrar",
+     "click": "#joinButton",
+     "on": "m"
+    },
+    {
+     "at": "prémer Entrar",
+     "wait": 2500,
+     "on": "m"
+    }
+   ]
+  },
+  {
+   "text": "A la sala apareixen els noms a mesura que entren. Si algú posara un nom inadequat, el podríem expulsar.",
+   "passos": [
+    {
+     "at": "A la sala",
+     "mobil_amaga": 1
+    },
+    {
+     "at": "A la sala",
+     "py": "fons_entra",
+     "n": 2,
+     "icones": [
+      11,
+      20
+     ]
+    },
+    {
+     "at": "A la sala",
+     "mark": [
+      "#players"
+     ]
+    },
+    {
+     "at": "A la sala",
+     "wait": 800
+    },
+    {
+     "at": "a mesura que entren",
+     "wait": 1500
+    },
+    {
+     "at": "Si algú posara",
+     "zoom": "#players",
+     "factor": 1.5
+    },
+    {
+     "at": "Si algú posara",
+     "wait": 1500
+    },
+    {
+     "at": "el podríem expulsar",
+     "mark": [
+      "#players button:has-text('Expulsar') >> nth=0"
+     ]
+    },
+    {
+     "at": "el podríem expulsar",
+     "wait": 800
+    },
+    {
+     "at": "el podríem expulsar",
+     "wait": 1800
+    },
+    {
+     "at": "el podríem expulsar",
+     "zoom": ""
+    }
+   ]
+  },
+  {
+   "text": "Quan tothom ha entrat, premem Inicia partida.",
+   "passos": [
+    {
+     "at": "premem Inicia partida",
+     "mark": [
+      "#start"
+     ]
+    },
+    {
+     "at": "premem Inicia partida",
+     "wait": 800
+    },
+    {
+     "at": "premem Inicia partida",
+     "click": "#start"
+    },
+    {
+     "at": "premem Inicia partida",
+     "wait": 7000
+    }
+   ]
+  },
+  {
+   "text": "Després d'un compte enrere, apareix la pregunta. En la pantalla de la classe veiem l'enunciat i les quatre respostes, cada una amb un color i una forma. En el mòbil, l'alumnat veu els mateixos colors i formes.",
+   "passos": [
+    {
+     "at": "Després d'un compte",
+     "mobil_mostra": 1
+    },
+    {
+     "at": "En la pantalla de la classe",
+     "wait": 1500
+    },
+    {
+     "at": "En la pantalla de la classe",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #hostAnswers"
+     ]
+    },
+    {
+     "at": "En la pantalla de la classe",
+     "wait": 800
+    },
+    {
+     "at": "En el mòbil",
+     "mark": [
+      "#answerGrid"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "En el mòbil",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "En el mòbil",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Mentre responen, veiem quants han respost i el temps que queda. Podem posar en pausa el temps, afegir quinze segons o saltar la pregunta.",
+   "passos": [
+    {
+     "at": "Mentre responen",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #playersAnswered",
+      "iframe#host-game-frame >> internal:control=enter-frame >> #timerText"
+     ]
+    },
+    {
+     "at": "Mentre responen",
+     "wait": 800
+    },
+    {
+     "at": "Mentre responen",
+     "wait": 1500
+    },
+    {
+     "at": "pausa",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #timerPauseBtn"
+     ]
+    },
+    {
+     "at": "pausa",
+     "wait": 800
+    },
+    {
+     "at": "quinze segons",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #timerAddBtn"
+     ]
+    },
+    {
+     "at": "quinze segons",
+     "wait": 800
+    },
+    {
+     "at": "saltar la pregunta",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #skipQButton"
+     ]
+    },
+    {
+     "at": "saltar la pregunta",
+     "wait": 800
+    },
+    {
+     "at": "saltar la pregunta",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "L'alumne respon, i el mòbil li diu si ha encertat.",
+   "passos": [
+    {
+     "at": "L'alumne respon",
+     "espera_sel": {
+      "sel": "#answerGrid button:visible",
+      "max": 40
+     },
+     "on": "m"
+    },
+    {
+     "at": "L'alumne respon",
+     "wait": 4500
+    },
+    {
+     "at": "L'alumne respon",
+     "mark": [
+      "#answerGrid button:has-text('Dofí')"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "L'alumne respon",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "L'alumne respon",
+     "wait": 900
+    },
+    {
+     "at": "L'alumne respon",
+     "click": "#answerGrid button:has-text('Dofí')",
+     "on": "m"
+    },
+    {
+     "at": "L'alumne respon",
+     "py": "fons_respon",
+     "idx": [
+      1,
+      0
+     ]
+    },
+    {
+     "at": "li diu si ha encertat",
+     "wait": 800
+    },
+    {
+     "at": "li diu si ha encertat",
+     "mark": [
+      "#message"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "li diu si ha encertat",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "li diu si ha encertat",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Quan s'acaba el temps, apareix la gràfica amb el percentatge de cada resposta, i la correcta marcada. Este és el moment més valuós de la partida. Si molts han triat la mateixa resposta incorrecta, convé parar i preguntar per què semblava correcta.",
+   "passos": [
+    {
+     "at": "Quan s'acaba",
+     "mobil_amaga": 1
+    },
+    {
+     "at": "Quan s'acaba",
+     "espera_sel": {
+      "sel": "iframe#host-game-frame >> internal:control=enter-frame >> #resultsChart",
+      "max": 60
+     }
+    },
+    {
+     "at": "Quan s'acaba",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #resultsChart"
+     ]
+    },
+    {
+     "at": "Quan s'acaba",
+     "wait": 800
+    },
+    {
+     "at": "Quan s'acaba",
+     "wait": 2500
+    },
+    {
+     "at": "Este és el moment",
+     "wait": 3000
+    },
+    {
+     "at": "per què semblava",
+     "wait": 2000
+    }
+   ]
+  },
+  {
+   "text": "Després, el rànquing. Premem Següent pregunta quan vulguem continuar.",
+   "passos": [
+    {
+     "at": "Després, el rànquing",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #rankingNextBtn"
+     ]
+    },
+    {
+     "at": "Després, el rànquing",
+     "wait": 800
+    },
+    {
+     "at": "Després, el rànquing",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #rankingNextBtn"
+     ]
+    },
+    {
+     "at": "Després, el rànquing",
+     "wait": 800
+    },
+    {
+     "at": "Després, el rànquing",
+     "click": "iframe#host-game-frame >> internal:control=enter-frame >> #rankingNextBtn"
+    },
+    {
+     "at": "Després, el rànquing",
+     "wait": 2500
+    },
+    {
+     "at": "Premem Següent",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #rankingNextBtn"
+     ]
+    },
+    {
+     "at": "Premem Següent",
+     "wait": 800
+    },
+    {
+     "at": "Premem Següent",
+     "wait": 1200
+    },
+    {
+     "at": "Premem Següent",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #rankingNextBtn"
+     ]
+    },
+    {
+     "at": "Premem Següent",
+     "wait": 800
+    },
+    {
+     "at": "Premem Següent",
+     "click": "iframe#host-game-frame >> internal:control=enter-frame >> #rankingNextBtn"
+    },
+    {
+     "at": "Premem Següent",
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "text": "En esta pregunta, l'alumne té un dubte i alça la mà. A la pantalla del docent apareix una mà al costat del seu nom.",
+   "passos": [
+    {
+     "at": "En esta pregunta",
+     "mobil_mostra": 1
+    },
+    {
+     "at": "En esta pregunta",
+     "espera_sel": {
+      "sel": "#raiseHandBtn",
+      "max": 40
+     },
+     "on": "m"
+    },
+    {
+     "at": "En esta pregunta",
+     "wait": 3500
+    },
+    {
+     "at": "alça la mà",
+     "mark": [
+      "#raiseHandBtn"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "alça la mà",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "alça la mà",
+     "wait": 800
+    },
+    {
+     "at": "alça la mà",
+     "click": "#raiseHandBtn",
+     "on": "m"
+    },
+    {
+     "at": "alça la mà",
+     "wait": 1500
+    },
+    {
+     "at": "apareix una mà",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #answerStatus"
+     ]
+    },
+    {
+     "at": "apareix una mà",
+     "wait": 800
+    },
+    {
+     "at": "apareix una mà",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "Després tria una resposta, però s'equivoca. Fixa't que el missatge li diu que no és correcte.",
+   "passos": [
+    {
+     "at": "Després tria",
+     "mark": [
+      "#answerGrid button:has-text('Ratpenat')"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "Després tria",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "Després tria",
+     "wait": 900
+    },
+    {
+     "at": "Després tria",
+     "click": "#answerGrid button:has-text('Ratpenat')",
+     "on": "m"
+    },
+    {
+     "at": "Després tria",
+     "py": "fons_respon",
+     "idx": [
+      0,
+      1
+     ]
+    },
+    {
+     "at": "Fixa't",
+     "wait": 1200
+    },
+    {
+     "at": "Fixa't",
+     "mark": [
+      "#message"
+     ],
+     "on": "m"
+    },
+    {
+     "at": "Fixa't",
+     "wait": 800,
+     "on": "m"
+    },
+    {
+     "at": "Fixa't",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "text": "En acabar l'última pregunta, apareix el podi. L'alumnat veu una animació segons la posició.",
+   "passos": [
+    {
+     "at": "En acabar",
+     "py": "fins_podi"
+    },
+    {
+     "at": "L'alumnat veu",
+     "wait": 3500
+    }
+   ]
+  },
+  {
+   "text": "I ara, el més important per al docent: Descarregar informe. És un fitxer CSV que s'obri amb qualsevol full de càlcul.",
+   "passos": [
+    {
+     "at": "I ara",
+     "mobil_amaga": 1
+    },
+    {
+     "at": "I ara",
+     "mark": [
+      "iframe#host-game-frame >> internal:control=enter-frame >> #downloadReportBtn"
+     ]
+    },
+    {
+     "at": "I ara",
+     "wait": 800
+    },
+    {
+     "at": "Descarregar informe",
+     "wait": 1200
+    },
+    {
+     "at": "Descarregar informe",
+     "py": "descarrega_informe"
+    },
+    {
+     "at": "full de càlcul",
+     "py": "mostra_csv",
+     "nom": "informe"
+    }
+   ]
+  },
+  {
+   "text": "Té un resum per alumne, amb els encerts i els errors, i el detall de cada pregunta: què ha respost cada alumne i quant ha tardat. L'informe només es conserva unes hores, així que convé descarregar-lo en acabar.",
+   "passos": [
+    {
+     "at": "Té un resum",
+     "mark": [
+      "#__csv"
+     ]
+    },
+    {
+     "at": "Té un resum",
+     "wait": 800
+    },
+    {
+     "at": "Té un resum",
+     "wait": 3000
+    },
+    {
+     "at": "només es conserva",
+     "wait": 3000
+    },
+    {
+     "at": "convé descarregar-lo",
+     "py": "tanca_csv"
+    }
+   ]
+  },
+  {
+   "text": "Ja has jugat la primera partida. Ara et toca a tu: en la pràctica del mòdul ho faràs amb dos dispositius.",
+   "passos": []
+  }
+ ],
+ "mobil": {
+  "viewport": [
+   390,
+   844
+  ]
+ }
+}

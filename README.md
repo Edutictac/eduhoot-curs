@@ -42,19 +42,21 @@ Total: unes 10 hores.
 
 ## Vídeos
 
-| Vídeo | Mòdul | Guió | Duració | Tipus |
+| Vídeo | Mòdul | Guió | Duració | Tipus i estat |
 |---|---|---|---|---|
-| 0 · Benvinguda al curs | M0 | `guio-0-presentacio.md` | 3 min | Diapositives + plans |
-| 1.1 · La sala: el PIN i les opcions | M1 | `guio-1-1-la-sala.md` | 4–5 min | Demostració |
-| 1.2 · Una partida de principi a fi | M1 | `guio-1-2-una-partida.md` | 5–6 min | Docent + mòbil |
-| 2.1 · Entrar i crear el teu qüestionari | M2 | `guio-2-1-crear-questionari.md` | 5–6 min | Demostració |
-| 2.2 · Els tipus de pregunta, les imatges i els vídeos | M2 | `guio-2-2-tipus-de-pregunta.md` | 5–6 min | Demostració |
-| 3.1 · Generar un qüestionari amb IA i revisar-lo | M3 | `guio-3-1-generador-ia.md` | 6–7 min | EduHoot + Copilot |
-| 3.2 · Importar les preguntes que ja tens | M3 | `guio-3-2-importar.md` | 4 min | EduHoot + Aules |
-| 4.1 · Al seu ritme i deures | M4 | `guio-4-1-al-seu-ritme-i-deures.md` | 5–6 min | Docent + mòbil |
-| 4.2 · A soles, targetes i multijugador | M4 | `guio-4-2-a-soles-targetes-multijugador.md` | 4 min | Demostració |
-| 5.1 · Resultats, Aules i paper | M5 | `guio-5-1-resultats-aules-paper.md` | 6–7 min | EduHoot + Aules |
-| 6.1 · Bones preguntes i inclusió | M6 | `guio-6-1-bones-preguntes-i-inclusio.md` | 4–5 min | Diapositives + plans |
+| 0 · Benvinguda al curs | M0 | `guio-0-presentacio.md` | 2:07 | Diapositives + plans · gravat, pendent d'OK |
+| 1.1 · La sala: el PIN i les opcions | M1 | `guio-1-1-la-sala.md` | 3:08 | Demostració · gravat, pendent d'OK |
+| 1.2 · Una partida de principi a fi | M1 | `guio-1-2-una-partida.md` | 3:26 | Docent + mòbil · gravat, pendent d'OK |
+| 2.1 · Entrar i crear el teu qüestionari | M2 | `guio-2-1-crear-questionari.md` | 3:28 | Demostració · gravat, pendent d'OK |
+| 2.2 · Els tipus de pregunta, les imatges i els vídeos | M2 | `guio-2-2-tipus-de-pregunta.md` | 3:03 | Demostració · gravat, pendent d'OK |
+| 3.1 · Generar un qüestionari amb IA i revisar-lo | M3 | `guio-3-1-generador-ia.md` | 6–7 min | EduHoot + Copilot · pendent (cal la sessió de Copilot) |
+| 3.2 · Importar les preguntes que ja tens | M3 | `guio-3-2-importar.md` | 2:05 | EduHoot + Aules · gravat, pendent d'OK |
+| 4.1 · Al seu ritme i deures | M4 | `guio-4-1-al-seu-ritme-i-deures.md` | 2:54 | Docent + mòbil · gravat, pendent d'OK |
+| 4.2 · A soles, targetes i multijugador | M4 | `guio-4-2-a-soles-targetes-multijugador.md` | 2:13 | Demostració · gravat, pendent d'OK |
+| 5.1 · Resultats, Aules i paper | M5 | `guio-5-1-resultats-aules-paper.md` | 3:03 | EduHoot + Aules · gravat, pendent d'OK |
+| 6.1 · Bones preguntes i inclusió | M6 | `guio-6-1-bones-preguntes-i-inclusio.md` | 2:57 | Diapositives + plans · gravat, pendent d'OK |
+
+Els vídeos gravats viuen fora de git (`build/videos/`) i es graven amb els scripts de `guions-video-va/automatics/` (vegeu el `README` d'eixa carpeta).
 
 Com en el curs d'IA, els vídeos no porten cap número dins: la numeració només apareix en les pàgines del curs.
 

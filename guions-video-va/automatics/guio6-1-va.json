@@ -1,0 +1,508 @@
+{
+ "musica": true,
+ "veu": {
+  "motor": "matxa",
+  "veu": 7
+ },
+ "viewport": [
+  1280,
+  720
+ ],
+ "locale": "ca-ES",
+ "cursor": false,
+ "pronuncia": {
+  "eduhoot.edutictac.es": "eduhoot punt edutictac punt es",
+  "SCORM": "escorm",
+  "CSV": "ce ese ve",
+  "GIFT": "guift",
+  "XML": "ics eme ele",
+  "QR": "cu erra",
+  "PIN": "pin",
+  "PDF": "pe de efa",
+  "DOCX": "doc x",
+  "ODT": "o de te",
+  "DUA": "dua",
+  "IA": "i a",
+  "Time Attack": "tàim atac",
+  "Copilot": "Còupailot",
+  "LibreOffice": "Libre-Ofis",
+  "Word": "Güord",
+  "Quiz": "quis",
+  "quiz": "quis",
+  "Moodle": "Múdel"
+ },
+ "privacitat_js": "() => {\n  const st = document.getElementById('__cap_style') || Object.assign(document.createElement('style'), {id:'__cap_style'});\n  st.textContent = `[class*=stage-banner],[id*=stage-banner],.env-badge,.env-badge-tint,#stage-badge,#stage-notice,.stage-notice,#library-pagination-fixed,#creator-pager-fixed,.pagination-fixed{display:none!important}\n   .game-card:not(:has(a[href*=\"id=76\"])) .game-meta,.game-card:not(:has(a[href*=\"id=76\"])) .tag-wrap{filter:blur(7px)}`;\n  if (document.head && !st.parentNode) document.head.appendChild(st);\n  if (!document.body) return;\n  { const w2=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m; while((m=w2.nextNode())) if(/stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/.test(m.nodeValue)) m.nodeValue=m.nodeValue.replace(/\\s*·?\\s*stage-20\\d\\d\\.\\d\\d\\.\\d\\d-\\d/,''); }\n  { const w3=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let m3; while((m3=w3.nextNode())) if(m3.nodeValue.includes('[Prova curs] ')) m3.nodeValue=m3.nodeValue.split('[Prova curs] ').join(''); }\n  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;\n  while ((n = w.nextNode())) if (n.nodeValue.includes('eduhoot-stage.edutictac.es')) n.nodeValue = n.nodeValue.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es');\n  document.querySelectorAll('input,textarea').forEach(i => { if (i.value && i.value.includes('eduhoot-stage.edutictac.es')) i.value = i.value.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  document.querySelectorAll('img').forEach(i => { if (i.src.includes('qrserver') && i.src.includes('eduhoot-stage')) i.src = i.src.split('eduhoot-stage.edutictac.es').join('eduhoot.edutictac.es'); });\n  { const OK = new Set(['1eso','2bat','2eso','3eso','4eso','angles','basica','biologia-geologia','catalan','ciencies-naturals','ciencies-socials','educacio-fisica','eso','espanol','fisica-quimica','geografia-historia','informatica','llengua-castellana','llengua-literatura','llengua-valenciana','matematiques','musica','primaria','secundaria','tecnologia','Tots']);\n    document.querySelectorAll('#tag-suggestions button.tag').forEach(b => { const t = b.textContent.trim(); if (!OK.has(t) && !/^Veure/.test(t)) b.style.display = 'none'; }); }\n}",
+ "blur": [],
+ "hide": [],
+ "portada": {
+  "titol": "Bones preguntes i inclusió",
+  "subtitol": "Mòdul 6 · Curs obert d'EduHoot"
+ },
+ "final": {
+  "titol": "Curs d'EduHoot · CC BY-SA 4.0",
+  "subtitol": "Veu sintètica: Matxa-TTS (BSC · Projecte AINA)"
+ },
+ "blocs": [
+  {
+   "text": "Ja saps usar EduHoot. Ara, la pregunta important: com fem que una partida servisca per a aprendre?",
+   "passos": [
+    {
+     "at": "Ja saps",
+     "goto": "{DIAPOS}/v61.html#1",
+     "until": "load",
+     "espera": "section.on"
+    },
+    {
+     "at": "Ja saps",
+     "wait": 300
+    }
+   ]
+  },
+  {
+   "text": "Comencem per les preguntes. Una bona pregunta comprova una sola idea, té un enunciat curt i clar, i uns distractors que diagnostiquen. Què vol dir això? Que cada resposta incorrecta correspon a un error habitual.",
+   "passos": [
+    {
+     "at": "Comencem",
+     "goto": "{DIAPOS}/v61.html#2",
+     "until": "load",
+     "espera": "section.on"
+    },
+    {
+     "at": "Comencem",
+     "wait": 300
+    },
+    {
+     "at": "Comencem",
+     "js": "()=>diapo(2,0)"
+    },
+    {
+     "at": "Comencem",
+     "wait": 200
+    },
+    {
+     "at": "una sola idea",
+     "js": "()=>diapo(2,1)"
+    },
+    {
+     "at": "una sola idea",
+     "wait": 200
+    },
+    {
+     "at": "enunciat curt",
+     "js": "()=>diapo(2,2)"
+    },
+    {
+     "at": "enunciat curt",
+     "wait": 200
+    },
+    {
+     "at": "distractors que diagnostiquen",
+     "js": "()=>diapo(2,3)"
+    },
+    {
+     "at": "distractors que diagnostiquen",
+     "wait": 200
+    }
+   ]
+  },
+  {
+   "text": "Per exemple. Quina fracció és més gran, un terç o un quart? Si molta gent tria un quart, sabem exactament què pensa: que quatre és més gran que tres. I eixa és la idea que cal treballar.",
+   "passos": [
+    {
+     "at": "Per exemple",
+     "goto": "{DIAPOS}/v61.html#3",
+     "until": "load",
+     "espera": "section.on"
+    },
+    {
+     "at": "Per exemple",
+     "wait": 300
+    },
+    {
+     "at": "Per exemple",
+     "js": "()=>diapo(3,0)"
+    },
+    {
+     "at": "Per exemple",
+     "wait": 200
+    },
+    {
+     "at": "Si molta gent",
+     "js": "()=>diapo(3,2)"
+    },
+    {
+     "at": "Si molta gent",
+     "wait": 200
+    },
+    {
+     "at": "eixa és la idea",
+     "js": "()=>diapo(3,3)"
+    },
+    {
+     "at": "eixa és la idea",
+     "wait": 200
+    }
+   ]
+  },
+  {
+   "text": "Per això, el moment més important de la partida és la gràfica. Si gairebé tothom encerta, continuem. Si hi ha divisió, parem, i demanem que cada grup defenga la seua resposta. I si molts trien la mateixa resposta incorrecta, preguntem per què semblava correcta.",
+   "passos": [
+    {
+     "at": "Per això",
+     "goto": "{DIAPOS}/v61.html#4",
+     "until": "load",
+     "espera": "section.on"
+    },
+    {
+     "at": "Per això",
+     "wait": 300
+    }
+   ]
+  },
+  {
+   "text": "Una tècnica que funciona: votar, discutir en parelles dos minuts i tornar a votar. Si la resposta correcta puja, la discussió ha servit.",
+   "passos": [
+    {
+     "at": "Una tècnica",
+     "goto": "{DIAPOS}/v61.html#5",
+     "until": "load",
+     "espera": "section.on"
+    },
+    {
+     "at": "Una tècnica",
+     "wait": 300
+    },
+    {
+     "at": "Una tècnica",
+     "js": "()=>diapo(5,0)"
+    },
+    {
+     "at": "Una tècnica",
+     "wait": 200
+    },
+    {
+     "at": "votar,",
+     "js": "()=>diapo(5,1)"
+    },
+    {
+     "at": "votar,",
+     "wait": 200
+    },
+    {
+     "at": "discutir en parelles",
+     "js": "()=>diapo(5,2)"
+    },
+    {
+     "at": "discutir en parelles",
+     "wait": 200
+    },
+    {
+     "at": "tornar a votar",
+     "js": "()=>diapo(5,3)"
+    },
+    {
+     "at": "tornar a votar",
+     "wait": 200
+    },
+    {
+     "at": "Si la resposta",
+     "js": "()=>diapo(5,4)"
+    },
+    {
+     "at": "Si la resposta",
+     "wait": 200
+    }
+   ]
+  },
+  {
+   "text": "Sobre la competició. El rànquing motiva una part de l'alumnat i en desanima una altra. Quan no el vulguem, el podem llevar, usar noms aleatoris, jugar al seu ritme o en parelles, compartint un dispositiu.",
+   "passos": [
+    {
+     "at": "Sobre la competició",
+     "goto": "https://eduhoot-stage.edutictac.es/host/?id={QUIZ}&lang=va",
+     "until": "load",
+     "espera": "#gamePinText"
+    },
+    {
+     "at": "Sobre la competició",
+     "wait": 1500
+    },
+    {
+     "at": "Sobre la competició",
+     "py": "pin"
+    },
+    {
+     "at": "Quan no el vulguem",
+     "mark": [
+      "label:has(#opt-show-scores)"
+     ]
+    },
+    {
+     "at": "Quan no el vulguem",
+     "wait": 800
+    },
+    {
+     "at": "Quan no el vulguem",
+     "mark": [
+      "label:has(#opt-show-scores)"
+     ]
+    },
+    {
+     "at": "Quan no el vulguem",
+     "wait": 800
+    },
+    {
+     "at": "Quan no el vulguem",
+     "click": "label:has(#opt-show-scores)"
+    },
+    {
+     "at": "Quan no el vulguem",
+     "wait": 800
+    },
+    {
+     "at": "usar noms aleatoris",
+     "mark": [
+      "#opt-name-mode"
+     ]
+    },
+    {
+     "at": "usar noms aleatoris",
+     "wait": 800
+    },
+    {
+     "at": "usar noms aleatoris",
+     "mark": [
+      "#opt-name-mode label:has-text('Aleatori')"
+     ]
+    },
+    {
+     "at": "usar noms aleatoris",
+     "wait": 800
+    },
+    {
+     "at": "usar noms aleatoris",
+     "click": "#opt-name-mode label:has-text('Aleatori')"
+    },
+    {
+     "at": "usar noms aleatoris",
+     "wait": 800
+    },
+    {
+     "at": "compartint un dispositiu",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "text": "I perquè tothom hi puga participar, pensem en el Disseny Universal per a l'Aprenentatge. Diverses formes de representació: el botó d'altaveu llig la pregunta en veu alta, les respostes tenen forma i color, i podem afegir imatges i vídeo.",
+   "passos": [
+    {
+     "at": "I perquè tothom",
+     "goto": "{DIAPOS}/v61.html#6",
+     "until": "load",
+     "espera": "section.on"
+    },
+    {
+     "at": "I perquè tothom",
+     "wait": 300
+    },
+    {
+     "at": "I perquè tothom",
+     "js": "()=>diapo(6,0)"
+    },
+    {
+     "at": "I perquè tothom",
+     "wait": 200
+    },
+    {
+     "at": "el botó d'altaveu",
+     "js": "()=>diapo(6,1)"
+    },
+    {
+     "at": "el botó d'altaveu",
+     "wait": 200
+    },
+    {
+     "at": "les respostes tenen forma",
+     "js": "()=>diapo(6,2)"
+    },
+    {
+     "at": "les respostes tenen forma",
+     "wait": 200
+    },
+    {
+     "at": "imatges i vídeo",
+     "js": "()=>diapo(6,3)"
+    },
+    {
+     "at": "imatges i vídeo",
+     "wait": 200
+    }
+   ]
+  },
+  {
+   "text": "Diverses formes d'expressió: triar, escriure, relacionar, ordenar, o respondre en paper.",
+   "passos": [
+    {
+     "at": "Diverses formes d'expressió",
+     "goto": "{DIAPOS}/v61.html#7",
+     "until": "load",
+     "espera": "section.on"
+    },
+    {
+     "at": "Diverses formes d'expressió",
+     "wait": 300
+    },
+    {
+     "at": "Diverses formes d'expressió",
+     "js": "()=>diapo(7,0)"
+    },
+    {
+     "at": "Diverses formes d'expressió",
+     "wait": 200
+    },
+    {
+     "at": "triar,",
+     "js": "()=>diapo(7,1)"
+    },
+    {
+     "at": "triar,",
+     "wait": 200
+    },
+    {
+     "at": "escriure",
+     "js": "()=>diapo(7,2)"
+    },
+    {
+     "at": "escriure",
+     "wait": 200
+    },
+    {
+     "at": "relacionar",
+     "js": "()=>diapo(7,3)"
+    },
+    {
+     "at": "relacionar",
+     "wait": 200
+    },
+    {
+     "at": "respondre en paper",
+     "js": "()=>diapo(7,4)"
+    },
+    {
+     "at": "respondre en paper",
+     "wait": 200
+    }
+   ]
+  },
+  {
+   "text": "I diverses formes d'implicació: triar el mode segons el grup, repetir sense penalització amb els deures o les targetes, i donar veu al grup amb les enquestes.",
+   "passos": [
+    {
+     "at": "I diverses formes d'implicació",
+     "goto": "{DIAPOS}/v61.html#8",
+     "until": "load",
+     "espera": "section.on"
+    },
+    {
+     "at": "I diverses formes d'implicació",
+     "wait": 300
+    },
+    {
+     "at": "I diverses formes d'implicació",
+     "js": "()=>diapo(8,0)"
+    },
+    {
+     "at": "I diverses formes d'implicació",
+     "wait": 200
+    },
+    {
+     "at": "triar el mode",
+     "js": "()=>diapo(8,1)"
+    },
+    {
+     "at": "triar el mode",
+     "wait": 200
+    },
+    {
+     "at": "repetir sense",
+     "js": "()=>diapo(8,2)"
+    },
+    {
+     "at": "repetir sense",
+     "wait": 200
+    },
+    {
+     "at": "donar veu",
+     "js": "()=>diapo(8,3)"
+    },
+    {
+     "at": "donar veu",
+     "wait": 200
+    }
+   ]
+  },
+  {
+   "text": "Per últim, la privacitat. Que l'alumnat entre amb un sobrenom o amb noms aleatoris, que les preguntes no porten dades personals i que esborrem els resultats quan ja no els necessitem.",
+   "passos": [
+    {
+     "at": "Per últim",
+     "goto": "{DIAPOS}/v61.html#9",
+     "until": "load",
+     "espera": "section.on"
+    },
+    {
+     "at": "Per últim",
+     "wait": 300
+    },
+    {
+     "at": "Per últim",
+     "js": "()=>diapo(9,0)"
+    },
+    {
+     "at": "Per últim",
+     "wait": 200
+    },
+    {
+     "at": "sobrenom",
+     "js": "()=>diapo(9,1)"
+    },
+    {
+     "at": "sobrenom",
+     "wait": 200
+    },
+    {
+     "at": "no porten dades",
+     "js": "()=>diapo(9,2)"
+    },
+    {
+     "at": "no porten dades",
+     "wait": 200
+    },
+    {
+     "at": "esborrem els resultats",
+     "js": "()=>diapo(9,3)"
+    },
+    {
+     "at": "esborrem els resultats",
+     "wait": 200
+    }
+   ]
+  },
+  {
+   "text": "I si un qüestionari t'ha funcionat, comparteix-lo. Fes-lo públic, permet que el copien i posa-li una llicència. Així, el següent docent no haurà de començar de zero.",
+   "passos": [
+    {
+     "at": "I si un qüestionari",
+     "goto": "{DIAPOS}/v61.html#10",
+     "until": "load",
+     "espera": "section.on"
+    },
+    {
+     "at": "I si un qüestionari",
+     "wait": 300
+    }
+   ]
+  }
+ ]
+}
