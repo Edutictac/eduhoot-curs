@@ -150,7 +150,8 @@ def video_html(clau, lang, videos):
         return (f'<div class="avis-prep" role="note"><span class="ico" aria-hidden="true">🎬</span>'
                 f'<p><strong>{t["video"]} {clau}.</strong> {t["video_prep"]}</p></div>')
     titol = html.escape(v.get(f"titol_{lang}") or v.get("titol_va") or f'{t["video"]} {clau}')
-    sub = "va" if lang == "va" else "es"
+    # PeerTube guarda els subtítols en valencià amb el codi «ca»; la pàgina ES usa el vídeo VA mentre no n'hi haja en ES
+    sub = "es" if (lang == "es" and v.get("es")) else "ca"
     return (f'<figure class="video"><div class="marc-video">'
             f'<iframe title="{titol}" src="{PEERTUBE}/videos/embed/{uuid}?subtitle={sub}&amp;warningTitle=0&amp;peertubeLink=0" '
             f'allowfullscreen sandbox="allow-same-origin allow-scripts allow-popups allow-forms" loading="lazy"></iframe></div>'
