@@ -71,8 +71,10 @@ def corpus(base):
         except Exception:
             continue
         trossos.append(js)
-        try:   # à, \' … dins de les cadenes de les traduccions
-            trossos.append(js.encode("latin-1", "backslashreplace").decode("unicode_escape"))
+        try:   # seqüències d'escapament (à, \') dins de les cadenes de les traduccions
+            with warnings.catch_warnings():
+                warnings.simplefilter("ignore")
+                trossos.append(js.encode("latin-1", "backslashreplace").decode("unicode_escape"))
         except Exception:
             pass
     text = "\n".join(trossos)
@@ -125,13 +127,20 @@ def crea_referencia(entorn):
           f"{len(lits)} literals i {len(ids)} identificadors vigilats")
 
 
-def text_informe(r):
+def tupla(v):
+    return tuple(int(x) for x in re.findall(r"\d+", v or "0"))
+
+
+def text_informe(r, ref):
+    anterior = tupla(r["versio"]) < tupla(ref["versio"])
     linies = [f"{r['entorn']}: EduHoot {r['versio']} ({r['tag']}) · {r['literals_vigilats']} literals i "
-              f"{r['ids_vigilats']} identificadors vigilats"]
+              f"{r['ids_vigilats']} identificadors vigilats"
+              + (f" · versió ANTERIOR a la del curs ({ref['versio']})" if anterior else "")]
+    ja, ix, ex = ("encara no", "ix", "existix") if anterior else ("ja no", "ix", "existix")
     for l, fs in r["literals_que_falten"].items():
-        linies.append(f"  - literal «{l}» ja no ix en la interfície (en {', '.join(fs)})")
+        linies.append(f"  - literal «{l}» {ja} {ix} en la interfície (en {', '.join(fs)})")
     for s, fs in r["ids_que_falten"].items():
-        linies.append(f"  - identificador #{s} ja no existix (scripts de vídeo: {', '.join(fs)})")
+        linies.append(f"  - identificador #{s} {ja} {ex} (scripts de vídeo: {', '.join(fs)})")
     if not r["literals_que_falten"] and not r["ids_que_falten"]:
         linies.append("  sense diferències")
     return "\n".join(linies)
@@ -154,7 +163,8 @@ def main():
         return 2
     print(f"Referència: EduHoot {ref['versio']} ({ref['tag']}, {ref['data']})")
     for r in res:
-        print(text_informe(r))
+        r["anterior_a_la_referencia"] = tupla(r["versio"]) < tupla(ref["versio"])
+        print(text_informe(r, ref))
     if a.json:
         Path(a.json).write_text(json.dumps({"referencia": {k: ref[k] for k in ("versio", "tag", "data")},
                                             "entorns": res}, ensure_ascii=False, indent=1), encoding="utf-8")
