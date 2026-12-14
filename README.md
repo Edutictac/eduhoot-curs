@@ -28,6 +28,7 @@ Total: unes 10 hores.
 - `web/`: full d'estil i identificadors dels vídeos (`videos.json`) i de les autoavaluacions (`autoavaluacions.json`).
 - `CHANGELOG.md`: registre de canvis del curs. Afig-hi una línia en cada canvi que es publique.
 - `contenido/novetats.va.md` i `novetats.es.md`: la pàgina «Novetats» de la web, per al professorat.
+- `comprova/`: comprovació diària de si el curs continua d'acord amb EduHoot (literals de la interfície i identificadors dels vídeos). Vegeu el seu `README`.
 - `deploy/`: `publica.sh`, que genera la web i la publica en el servidor amb versions i marxa enrere. Vegeu `deploy/README.md`.
 
 ## Decisions
